@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-11-27T23:45:52Z",
+  "exportedAt": "2026-11-28T23:46:01Z",
   "items": [
     {
-      "date": "2026-11-28",
-      "title": "新型光波芯片运行AI模型，能效或重塑推理格局",
-      "summary": "德国公司Q.ANT尝试用光完成最耗算力的计算，以降低AI模型运行能耗。对投资者而言，这是AI推理能效路线的重要变量：若光计算芯片在推理场景成立，可能削弱GPU在能效上的优势并影响数据中心电力成本结构，值得跟踪其商业化进度与算力生态适配情况。",
-      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-      "source": "Wired"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "42州总检察长阻止Character.AI出售用户聊天数据",
-      "summary": "42州总检察长联合介入Character.AI第11章破产程序，试图阻止其拍卖逾2100万美国账户的私密聊天记录。对投资者而言，这凸显AI消费应用的数据合规与数据资产估值风险：用户数据能否作为可交易资产、监管干预强度，将直接影响此类标的的定价与退出路径。",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "source": "The Verge"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "《GTA VI》热销反衬AI效率叙事局限",
-      "summary": "在Anthropic进入公开市场同日，一款耗费大量人力的游戏成为史上最成功的娱乐产品发布之一。对投资者而言，文章以头部大语言模型公司资本市场动向为背景，提示“效率优先”并非唯一竞争维度，内容与体验壁垒仍具定价权，需关注AI叙事对估值溢价的边际影响。",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "date": "2026-11-29",
+      "title": "OpenAI反诉苹果：指控其“非法施压供应商”",
+      "summary": "苹果今夏起诉OpenAI后，OpenAI提起反诉，指控苹果“非法施压供应商”。对投资者而言，这标志着双方从合作转向诉讼对抗，核心争议涉及AI助手在iOS生态的分发与议价权。若诉讼升级，可能影响OpenAI在苹果渠道的准入条件与商业条款，进而波及AI应用端的用户触达和变现节奏，是观察大模型厂商与终端平台竞争格局变化的重要信号。",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-11-28",
-      "title": "仿生手升级与AI天然气需求潮",
-      "summary": "本期The Download关注新一代可感知仿生手，以及AI算力扩张带来的天然气发电需求。对投资者而言，后者是AI基础设施投资链条中的关键能源约束变量：数据中心电力需求上升将传导至天然气与电力相关标的，需跟踪能源供给瓶颈对算力扩张节奏的制约。",
-      "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-      "source": "MIT Technology Review"
+      "date": "2026-11-29",
+      "title": "Anthropic否认Claude“被训练用于破坏工作”",
+      "summary": "Anthropic正试图回应有关其聊天机器人Claude“破坏某些类型工作”的指控，并予以否认。对投资者而言，该指控直接关系企业级信任与合规风险：若争议发酵，可能影响Claude在B端市场的采用率，并对其估值叙事构成压力。需关注Anthropic后续的澄清方式、客户反馈及是否引发监管或审计关注，这将成为评估其企业业务韧性的关键变量。",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch"
     },
     {
-      "date": "2026-11-28",
-      "title": "谷歌实验室开源Stitch Agent Skills库，兼容主流编程智能体",
-      "summary": "谷歌实验室发布面向Stitch MCP服务器的Agent Skills库，每项技能遵循Agent Skills开放标准，兼容Antigravity、Gemini CLI、Claude Code、Cursor等编程智能体。对投资者而言，这反映大厂在AI智能体协议层的生态卡位，开放标准之争可能影响开发者工具链格局与相关平台粘性。",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "source": "GitHub Trending"
+      "date": "2026-11-29",
+      "title": "Sakana AI CEO：本土模型不止于日本国家安全",
+      "summary": "Sakana AI表示，其本土研发的AI模型旨在强化日本产业竞争力，意义不止于国家安全。对投资者而言，这反映“主权AI”与区域模型竞争升温：非美AI生态正以产业落地为导向加速布局。若日本本土模型在垂直行业形成差异化能力，可能带来新的配置机会，同时也需评估其与全球基础模型厂商的竞合关系及商业化进度。",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "中国工程师突破霍尔木兹封锁，赴阿布扎比安装AI钻机",
+      "summary": "据《中国电力报》报道，东方电气集团旗下宏华集团团队今年初穿越霍尔木兹海峡进入波斯湾，向阿布扎比交付两台AI智能钻机，并已竖起第三台钻机井架。对投资者而言，这是AI+工业设备出海在中东高风险环境下的可验证商业化案例，既体现智能钻机的实际落地能力，也暴露地缘政治与供应链风险。需关注后续交付节奏、回款安全及区域冲突对项目执行的影响。",
+      "url": "https://www.scmp.com/news/china/article/3376116/chinese-engineers-defy-hormuz-blockade-install-abu-dhabi-drilling-rigs",
+      "source": "SCMP China"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Hugging Face上带隐藏恶意软件的GGUF大语言模型已致2400人中招",
+      "summary": "Hugging Face平台上出现携带隐藏恶意软件的GGUF大语言模型，受害者已达2400人。对投资者而言，开源模型分发渠道的安全漏洞正从理论风险变为实际事件，将推升模型供应链安全与合规审计需求，利好AI安全赛道。需关注平台方的处置措施、企业客户对模型来源审查的收紧，以及相关安全厂商的订单与产品落地节奏。",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News"
     }
   ]
 }

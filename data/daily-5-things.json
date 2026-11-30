@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-11-29T23:46:00Z",
+  "exportedAt": "2026-11-30T23:46:09Z",
   "items": [
     {
-      "date": "2026-11-30",
-      "title": "黄仁勋本周将赴国会作证",
-      "summary": "英伟达CEO黄仁勋本周将在国会两院作证，总法律顾问Tim Teter亦将于周三出席众议院闭门听证。周二，众议院情报、外交等三个委员会将联合质询黄仁勋。听证焦点预计涉及AI芯片出口管制与地缘政策风险，直接关系到英伟达营收预期及半导体供应链估值，投资者需关注政策信号对 $NVDA 英伟达的潜在影响。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "date": "2026-12-01",
+      "title": "OpenAI反诉苹果窃取商业秘密",
+      "summary": "OpenAI就苹果此前提起的商业秘密诉讼作出反击，在加州反诉苹果通过前员工获取机密信息，并指控其以“威胁和胁迫”手段阻碍竞争、破坏供应商关系。两家巨头互诉可能影响AI合作与竞争格局，构成估值与供应链叙事的重大法律风险，投资者需关注诉讼进展及潜在和解对双方AI战略的影响。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
       "source": "The Verge"
     },
     {
-      "date": "2026-11-30",
-      "title": "四起联邦案件追踪9.74亿美元英伟达芯片流向中国",
-      "summary": "四起联邦案件显示价值9.74亿美元的英伟达芯片及服务器流入中国，强化了出口管制执法风险。投资者需警惕更严格的合规审查与供应链调查可能对 $NVDA 英伟达及渠道商估值产生实质影响，相关执法动态或成为半导体板块的政策风险变量。",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "source": "Hacker News"
+      "date": "2026-12-01",
+      "title": "亚马逊推AI办公套件挑战微软谷歌",
+      "summary": "AWS发布Quick Docs、Quick Sheets和Quick Slides三款AI办公应用，专为云端人机协作设计，直接对标Microsoft 365与Google Workspace。此举标志云厂商向AI智能体办公入口扩张，竞争格局或生变。投资者需关注AWS能否借AI办公套件提升企业客户粘性，以及对微软、谷歌办公业务收入的潜在分流。",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "source": "The Verge"
     },
     {
-      "date": "2026-11-30",
-      "title": "印度AI编程创企Rocket关停，曾获Accel与Salesforce Ventures投资",
-      "summary": "获Accel和Salesforce Ventures投资的印度AI编程初创公司Rocket宣布关停，因投资者取消计划融资轮，公司仅剩数月运营资金。该事件反映AI应用层融资环境收紧与竞争出清信号，投资者需关注AI编程赛道估值分化及初创企业现金流风险。",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "date": "2026-12-01",
+      "title": "黄仁勋称英伟达将强化AI出口管制合规",
+      "summary": "英伟达CEO黄仁勋宣布将“强化”合规、培训与运营流程，防止受限国家获取最先进AI芯片，并新设首席合规官、首席安全官及全球情报/国家安全副总裁三个高管职位。此举直接影响对华AI芯片供应链与地缘风险定价，投资者需评估出口管制收紧对英伟达中国区收入的冲击及合规成本上升。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "source": "The Verge"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Anthropic推迟下一代模型预训练",
+      "summary": "Anthropic将下一代模型预训练推迟六周，同时CEO Amodei呼吁立法放缓前沿AI发展。批评者指出其游说活动与泄露的法案草案另有玄机。头部实验室节奏与监管博弈交织，影响前沿模型竞争预期。投资者需关注推迟是否削弱Anthropic竞争力，以及监管立法对AI行业整体发展速度与资本开支的潜在影响。",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-11-30",
-      "title": "MIT密码学研讨会设专题讨论Anthropic成果",
-      "summary": "MIT密码学研讨会专门设置“理解Anthropic成果”小组讨论，暗示Anthropic在可解释性或安全方向或有重要技术突破。投资者需关注该进展对前沿大语言模型竞争格局的潜在影响，以及对齐与安全技术商业化路径的变化。",
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "source": "Hacker News"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "AI隐蔽录音约会引隐私争议，对冲基金经理遭曝光",
-      "summary": "一名对冲基金经理为优化恋爱追求而秘密录制约会过程，引发AI隐蔽录音的隐私合规争议。该事件预示AI消费应用面临监管与法律责任风险，对AI硬件及录音类产品投资具有警示意义，投资者需关注隐私合规成本对相关产品商业化的影响。",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "source": "TechCrunch"
+      "date": "2026-12-01",
+      "title": "苹果与多家新闻出版商达成Siri AI内容授权",
+      "summary": "苹果宣布与多家新闻出版商建立“商业合作伙伴关系”，使Siri AI能引用全球新闻机构的“过往及实时报道”，提供准确、最新的网络信息。继Meta、Anthropic和OpenAI之后，苹果此举补强AI内容合规与生态，利好内容授权商业模式。投资者需关注授权成本及对Siri竞争力与苹果AI战略的支撑作用。",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "source": "The Verge"
     }
   ]
 }

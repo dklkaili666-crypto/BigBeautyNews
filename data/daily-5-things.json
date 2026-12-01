@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-11-30T23:46:09Z",
+  "exportedAt": "2026-12-01T23:45:55Z",
   "items": [
     {
-      "date": "2026-12-01",
-      "title": "OpenAI反诉苹果窃取商业秘密",
-      "summary": "OpenAI就苹果此前提起的商业秘密诉讼作出反击，在加州反诉苹果通过前员工获取机密信息，并指控其以“威胁和胁迫”手段阻碍竞争、破坏供应商关系。两家巨头互诉可能影响AI合作与竞争格局，构成估值与供应链叙事的重大法律风险，投资者需关注诉讼进展及潜在和解对双方AI战略的影响。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "date": "2026-12-02",
+      "title": "亚马逊发布开源权重模型Ergo，称迄今“最强”",
+      "summary": "亚马逊首次推出自研开源权重模型Ergo，宣称是迄今“最强”模型，为美国提供可与中美闭源及开源实验室竞争的本土选项。投资者需关注：大厂开源竞争升级，可能改变企业AI采购与模型供应链格局，对云厂商AI差异化及定价权构成边际影响。",
+      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "source": "Wired"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "英伟达推出为SpaceX卫星设计的太空AI服务器，明年发射",
+      "summary": "英伟达与SpaceX联合设计Kyber Galaxy AI服务器，可在太空连接72颗Rubin GPU和36颗Vera CPU，以约三分之一空间实现地面服务器同等算力密度，采用无缆设计。投资者需关注：算力基础设施向太空延伸，为英伟达长期需求开辟新场景，并催生卫星数据中心赛道。",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-01",
-      "title": "亚马逊推AI办公套件挑战微软谷歌",
-      "summary": "AWS发布Quick Docs、Quick Sheets和Quick Slides三款AI办公应用，专为云端人机协作设计，直接对标Microsoft 365与Google Workspace。此举标志云厂商向AI智能体办公入口扩张，竞争格局或生变。投资者需关注AWS能否借AI办公套件提升企业客户粘性，以及对微软、谷歌办公业务收入的潜在分流。",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "date": "2026-12-02",
+      "title": "谷歌允许用户退出AI训练而不必关闭搜索历史",
+      "summary": "谷歌推出新设置，用户可阻止其AI模型利用活动数据训练，同时保留搜索历史，逆转了今年早些时候要求关闭“搜索服务历史”才能阻止AI训练的政策。投资者需关注：监管与用户压力正重塑大厂数据护城河与AI产品策略，或影响搜索AI化路线图及数据资产价值。",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-01",
-      "title": "黄仁勋称英伟达将强化AI出口管制合规",
-      "summary": "英伟达CEO黄仁勋宣布将“强化”合规、培训与运营流程，防止受限国家获取最先进AI芯片，并新设首席合规官、首席安全官及全球情报/国家安全副总裁三个高管职位。此举直接影响对华AI芯片供应链与地缘风险定价，投资者需评估出口管制收紧对英伟达中国区收入的冲击及合规成本上升。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "source": "The Verge"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Anthropic推迟下一代模型预训练",
-      "summary": "Anthropic将下一代模型预训练推迟六周，同时CEO Amodei呼吁立法放缓前沿AI发展。批评者指出其游说活动与泄露的法案草案另有玄机。头部实验室节奏与监管博弈交织，影响前沿模型竞争预期。投资者需关注推迟是否削弱Anthropic竞争力，以及监管立法对AI行业整体发展速度与资本开支的潜在影响。",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "date": "2026-12-02",
+      "title": "OpenAI呼应Anthropic放缓AI呼吁，但未提细节",
+      "summary": "在Anthropic的Dario Amodei提出为AI发展节奏立法的数小时后，OpenAI的Sam Altman与Greg Brockman呼吁对超级智能设限，但未提出政府角色或执行机制。投资者需关注：头部实验室政策立场趋同，可能预示行业自律与监管框架变化，影响AI估值叙事。",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-01",
-      "title": "苹果与多家新闻出版商达成Siri AI内容授权",
-      "summary": "苹果宣布与多家新闻出版商建立“商业合作伙伴关系”，使Siri AI能引用全球新闻机构的“过往及实时报道”，提供准确、最新的网络信息。继Meta、Anthropic和OpenAI之后，苹果此举补强AI内容合规与生态，利好内容授权商业模式。投资者需关注授权成本及对Siri竞争力与苹果AI战略的支撑作用。",
-      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "source": "The Verge"
+      "date": "2026-12-02",
+      "title": "别慌，Anthropic大概率未破解加密，但或构成后量子威胁",
+      "summary": "尽管有末日传言，Anthropic即将发布的研究似乎影响的是可能支撑后量子密码学的系统，而非当前广泛使用的加密。投资者需关注：多源报道已澄清该研究指向后量子密码体系，对安全与量子计算相关投资主题有边际影响。",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "source": "Wired"
     }
   ]
 }

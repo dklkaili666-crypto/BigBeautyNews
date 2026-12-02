@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-01T23:45:55Z",
+  "exportedAt": "2026-12-02T23:46:07Z",
   "items": [
     {
-      "date": "2026-12-02",
-      "title": "亚马逊发布开源权重模型Ergo，称迄今“最强”",
-      "summary": "亚马逊首次推出自研开源权重模型Ergo，宣称是迄今“最强”模型，为美国提供可与中美闭源及开源实验室竞争的本土选项。投资者需关注：大厂开源竞争升级，可能改变企业AI采购与模型供应链格局，对云厂商AI差异化及定价权构成边际影响。",
-      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "source": "Wired"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "英伟达推出为SpaceX卫星设计的太空AI服务器，明年发射",
-      "summary": "英伟达与SpaceX联合设计Kyber Galaxy AI服务器，可在太空连接72颗Rubin GPU和36颗Vera CPU，以约三分之一空间实现地面服务器同等算力密度，采用无缆设计。投资者需关注：算力基础设施向太空延伸，为英伟达长期需求开辟新场景，并催生卫星数据中心赛道。",
-      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-      "source": "The Verge"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "谷歌允许用户退出AI训练而不必关闭搜索历史",
-      "summary": "谷歌推出新设置，用户可阻止其AI模型利用活动数据训练，同时保留搜索历史，逆转了今年早些时候要求关闭“搜索服务历史”才能阻止AI训练的政策。投资者需关注：监管与用户压力正重塑大厂数据护城河与AI产品策略，或影响搜索AI化路线图及数据资产价值。",
-      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "source": "The Verge"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "OpenAI呼应Anthropic放缓AI呼吁，但未提细节",
-      "summary": "在Anthropic的Dario Amodei提出为AI发展节奏立法的数小时后，OpenAI的Sam Altman与Greg Brockman呼吁对超级智能设限，但未提出政府角色或执行机制。投资者需关注：头部实验室政策立场趋同，可能预示行业自律与监管框架变化，影响AI估值叙事。",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "date": "2026-12-03",
+      "title": "AWS首次将Anthropic Claude引入客户本地数据中心",
+      "summary": "AWS将Claude纳入其全托管AI Factories基础设施选项，使Anthropic首次得以进入客户自有数据中心。对投资者而言，这标志着云厂商与模型厂商在企业私有化部署上的深度协同，企业AI采购或从公有云API向本地化、合规化部署分流，AWS有望借此巩固企业客户黏性，Anthropic则获得进入受监管行业的通道。",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-02",
-      "title": "别慌，Anthropic大概率未破解加密，但或构成后量子威胁",
-      "summary": "尽管有末日传言，Anthropic即将发布的研究似乎影响的是可能支撑后量子密码学的系统，而非当前广泛使用的加密。投资者需关注：多源报道已澄清该研究指向后量子密码体系，对安全与量子计算相关投资主题有边际影响。",
-      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-      "source": "Wired"
+      "date": "2026-12-03",
+      "title": "亚马逊发布首个开源权重模型Ergo，保护企业数据不外流",
+      "summary": "这是AWS首个内部自研的开源权重模型，定位为美国（而非中国）模型，旨在让企业无需将提示词和数据交给闭源模型厂商。投研视角看，云巨头以开源权重切入企业市场，既是对闭源模型商的制衡，也是数据主权竞争的关键信号，可能压低企业级模型API的定价权，并强化AWS在合规敏感客户中的吸引力。",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "谷歌发布Gemini 4 Live语音模型，响应速度提升三倍",
+      "summary": "谷歌推出新一代语音AI模型Gemini 4 Live，称响应速度较上代快三倍，并向开发者开放“主动式视频”选项，使聊天机器人可分析实时摄像头画面或屏幕。对投资者而言，这是谷歌在多模态实时交互上的重要产品迭代，直接关系语音AI入口的竞争格局，也意味着开发者生态与实时多模态应用场景的进一步打开。",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "红杉、Index、Bessemer押注Ora 7500万美元，布局AI智能体基础设施",
+      "summary": "Ora成立仅六个月估值即达4.35亿美元，正与谷歌、Anthropic和OpenAI合作开展AI智能体研究。顶级VC集中押注智能体基础设施层，反映资本对agent生态层的高估值热度；投资者需关注该赛道估值与实际商业化进度的匹配度，以及智能体协议标准之争对上下游价值分配的影响。",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "黄仁勋听证会承认芯片流向中国，并称董事会曾受施压",
+      "summary": "在长达12小时的闭门作证中，英伟达CEO黄仁勋承认存在芯片流向中国的情况，并作证称JD Vance曾施压英伟达董事会要求其复职。对投资者而言，该事件对英伟达公司治理与出口合规风险构成实质影响，可能加剧监管审查与法律不确定性，是本周最重大的大厂风险事件，需关注后续合规成本与潜在处罚。",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch"
     }
   ]
 }

@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-02T23:46:07Z",
+  "exportedAt": "2026-12-03T23:45:56Z",
   "items": [
     {
-      "date": "2026-12-03",
-      "title": "AWS首次将Anthropic Claude引入客户本地数据中心",
-      "summary": "AWS将Claude纳入其全托管AI Factories基础设施选项，使Anthropic首次得以进入客户自有数据中心。对投资者而言，这标志着云厂商与模型厂商在企业私有化部署上的深度协同，企业AI采购或从公有云API向本地化、合规化部署分流，AWS有望借此巩固企业客户黏性，Anthropic则获得进入受监管行业的通道。",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "date": "2026-12-04",
+      "title": "黄仁勋解释英伟达为何2025年6月断供Megaspeed",
+      "summary": "英伟达CEO黄仁勋向议员表示，因担心芯片走私至中国，英伟达于2025年6月停止向马来西亚数据中心运营商Megaspeed供应AI芯片，此前该公司拒绝接受设备检查。这是英伟达首次承认芯片经第三方流向中国并主动断供，直接触及出口管制与供应链合规风险，是评估英伟达中国收入敞口的关键事件。",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-03",
-      "title": "亚马逊发布首个开源权重模型Ergo，保护企业数据不外流",
-      "summary": "这是AWS首个内部自研的开源权重模型，定位为美国（而非中国）模型，旨在让企业无需将提示词和数据交给闭源模型厂商。投研视角看，云巨头以开源权重切入企业市场，既是对闭源模型商的制衡，也是数据主权竞争的关键信号，可能压低企业级模型API的定价权，并强化AWS在合规敏感客户中的吸引力。",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "谷歌发布Gemini 4 Live语音模型，响应速度提升三倍",
-      "summary": "谷歌推出新一代语音AI模型Gemini 4 Live，称响应速度较上代快三倍，并向开发者开放“主动式视频”选项，使聊天机器人可分析实时摄像头画面或屏幕。对投资者而言，这是谷歌在多模态实时交互上的重要产品迭代，直接关系语音AI入口的竞争格局，也意味着开发者生态与实时多模态应用场景的进一步打开。",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "date": "2026-12-04",
+      "title": "Anthropic、OpenAI等联合呼吁紧急升级高级加密",
+      "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文发表联合声明，呼吁各组织迅速采用高级加密标准，支持美国政府关于加强防护以应对AI演变威胁的指导。此举意味着AI安全合规将转化为新一轮企业IT与安全支出。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-03",
-      "title": "红杉、Index、Bessemer押注Ora 7500万美元，布局AI智能体基础设施",
-      "summary": "Ora成立仅六个月估值即达4.35亿美元，正与谷歌、Anthropic和OpenAI合作开展AI智能体研究。顶级VC集中押注智能体基础设施层，反映资本对agent生态层的高估值热度；投资者需关注该赛道估值与实际商业化进度的匹配度，以及智能体协议标准之争对上下游价值分配的影响。",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "date": "2026-12-04",
+      "title": "AI最重要指标尚未亮红灯：GPU租赁价格持稳",
+      "summary": "备受关注的GPU租赁价格在算力市场评估英伟达状况之际保持稳定。GPU租赁价格是AI算力需求最直接的高频指标，其持稳缓解了市场对算力过剩与英伟达订单下修的担忧。",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-03",
-      "title": "黄仁勋听证会承认芯片流向中国，并称董事会曾受施压",
-      "summary": "在长达12小时的闭门作证中，英伟达CEO黄仁勋承认存在芯片流向中国的情况，并作证称JD Vance曾施压英伟达董事会要求其复职。对投资者而言，该事件对英伟达公司治理与出口合规风险构成实质影响，可能加剧监管审查与法律不确定性，是本周最重大的大厂风险事件，需关注后续合规成本与潜在处罚。",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "date": "2026-12-04",
+      "title": "Aikido估值翻四倍至40亿美元，成欧洲最有价值网络安全初创",
+      "summary": "Aikido收入在10个月内增长400%至约1亿美元，估值翻四倍至40亿美元，成为欧洲最有价值的网络安全初创公司。这是AI安全赛道估值重估的强信号。",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
       "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "谷歌推出新AI游戏创作工具，主打“与AI共创”",
+      "summary": "谷歌宣布实验性AI游戏创作工具Pillowfort，由Gemini 4模型系列驱动，支持用户构建、迭代和发布2D与3D游戏，主打“与AI共创”。这体现大厂把模型能力向创作者经济与内容生产工具链延伸。",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "source": "The Verge"
     }
   ]
 }

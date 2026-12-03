@@ -1,101 +1,49 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-02T23:46:07Z",
-  "dailyTheme": "今日主线是企业级AI部署与数据主权之争：AWS借Claude本地化与自研开源模型Ergo强化企业护城河，同时英伟达出口合规风波与AI代理基础设施融资升温，资本持续押注agent生态。",
-  "geopoliticsTheme": "今日焦点集中在东北亚：金正恩访华推动中朝关系升温并牵动朝美峰会预期，同时中美围绕AI芯片与军事技术优势的竞争持续，东海军事摩擦与乌克兰战争外溢风险亦构成全球安全压力。",
+  "exportedAt": "2026-12-03T23:45:56Z",
+  "dailyTheme": "今日主线是英伟达芯片走私与出口管制的合规冲击，叠加AI安全与后量子加密的产业级共识；算力价格与AI安全融资显示需求端仍稳，大厂继续向创作工具等应用层扩张。",
+  "geopoliticsTheme": "今日主线为中美在关键矿产与出口管制上的供应链博弈升级，同时美欧协调对华政策、俄乌冲突外溢风险与中欧产业政策摩擦共同推高地缘不确定性。",
   "items": [
     {
-      "id": "312a9c65-2f91-59b7-97d2-e7c1cd0f2aa3",
-      "date": "2026-12-03",
-      "title": "AWS首次将Anthropic Claude引入客户本地数据中心",
-      "summary": "AWS将Claude纳入其全托管AI Factories基础设施选项，使Anthropic首次得以进入客户自有数据中心。对投资者而言，这标志着云厂商与模型厂商在企业私有化部署上的深度协同，企业AI采购或从公有云API向本地化、合规化部署分流，AWS有望借此巩固企业客户黏性，Anthropic则获得进入受监管行业的通道。",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "canonicalUrl": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "id": "3cb32fac-3c56-5839-91ca-c92d835357ea",
+      "date": "2026-12-04",
+      "title": "黄仁勋解释英伟达为何2025年6月断供Megaspeed",
+      "summary": "英伟达CEO黄仁勋向议员表示，因担心芯片走私至中国，英伟达于2025年6月停止向马来西亚数据中心运营商Megaspeed供应AI芯片，此前该公司拒绝接受设备检查。这是英伟达首次承认芯片经第三方流向中国并主动断供，直接触及出口管制与供应链合规风险，是评估英伟达中国收入敞口的关键事件。",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "canonicalUrl": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
       "source": "TechCrunch",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
-        "大厂战略",
-        "Anthropic",
-        "AWS",
-        "企业AI"
+        "英伟达",
+        "芯片供应链",
+        "出口管制"
       ],
       "rank": 1,
-      "eventId": "8d820f1ba0d2a4f084c793006684d68ec462effb",
-      "eventType": "model_release",
+      "eventId": "2e99186c57fdd02b0d94af025c87d7c8874b256d",
+      "eventType": "capex",
       "entities": [
-        "Anthropic",
-        "Amazon"
+        "NVIDIA"
       ],
       "tickers": [],
       "sourceCredibilityScore": 3.0,
-      "marketImpactScore": 3.0,
-      "noveltyScore": 4.0,
-      "timelinessScore": 5.0,
-      "entityImportanceScore": 4.0,
-      "confidenceScore": 3.0,
-      "totalScore": 3.55,
-      "whyItMatters": "",
-      "investmentImplication": "",
-      "riskNote": "",
-      "originalTitle": "AWS is making Anthropic Claude available on-premises for the first time",
-      "published": "2026-12-02T14:00:00Z",
-      "mergedSources": [
-        "TechCrunch"
-      ],
-      "relatedUrls": [],
-      "primarySource": "TechCrunch",
-      "selectionReason": "AWS首次将Claude引入客户本地数据中心，标志云厂商与模型厂商在企业私有化部署上的重大战略协同，直接影响企业AI采购格局。",
-      "promptVersion": "",
-      "modelUsed": "",
-      "rawPayloadHash": "",
-      "warnings": [],
-      "regions": [],
-      "geopoliticsEventTypes": [],
-      "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-02T23:46:07Z"
-    },
-    {
-      "id": "d18b7367-4491-5fad-97f3-31bf14e6c426",
-      "date": "2026-12-03",
-      "title": "亚马逊发布首个开源权重模型Ergo，保护企业数据不外流",
-      "summary": "这是AWS首个内部自研的开源权重模型，定位为美国（而非中国）模型，旨在让企业无需将提示词和数据交给闭源模型厂商。投研视角看，云巨头以开源权重切入企业市场，既是对闭源模型商的制衡，也是数据主权竞争的关键信号，可能压低企业级模型API的定价权，并强化AWS在合规敏感客户中的吸引力。",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "canonicalUrl": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
-      "source": "TechCrunch",
-      "sourceTier": "tier2",
-      "isPrimarySource": false,
-      "tags": [
-        "大模型",
-        "亚马逊",
-        "开源",
-        "企业AI"
-      ],
-      "rank": 2,
-      "eventId": "26d8306cb61855cd0b880ca9bc019801ba8635e0",
-      "eventType": "model_release",
-      "entities": [
-        "Amazon"
-      ],
-      "tickers": [],
-      "sourceCredibilityScore": 3.0,
-      "marketImpactScore": 2.0,
+      "marketImpactScore": 5.0,
       "noveltyScore": 4.0,
       "timelinessScore": 5.0,
       "entityImportanceScore": 3.0,
       "confidenceScore": 3.0,
-      "totalScore": 3.05,
+      "totalScore": 4.1,
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "published": "2026-12-01T17:45:00Z",
+      "originalTitle": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "published": "2026-12-03T16:40:08Z",
       "mergedSources": [
         "TechCrunch"
       ],
       "relatedUrls": [],
       "primarySource": "TechCrunch",
-      "selectionReason": "亚马逊发布首个自研开源权重模型，意在防止企业数据外流给闭源模型商，是云巨头自研模型与数据主权竞争的关键信号。",
+      "selectionReason": "英伟达首次承认芯片经第三方流向中国并主动断供，直接触及出口管制与供应链合规风险，是评估英伟达中国收入敞口的关键事件。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -103,80 +51,34 @@
       "regions": [],
       "geopoliticsEventTypes": [],
       "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-02T23:46:07Z"
+      "createdAt": "2026-12-03T23:45:56Z"
     },
     {
-      "id": "169687de-bb85-5f63-8aef-2fbf66aff91d",
-      "date": "2026-12-03",
-      "title": "谷歌发布Gemini 4 Live语音模型，响应速度提升三倍",
-      "summary": "谷歌推出新一代语音AI模型Gemini 4 Live，称响应速度较上代快三倍，并向开发者开放“主动式视频”选项，使聊天机器人可分析实时摄像头画面或屏幕。对投资者而言，这是谷歌在多模态实时交互上的重要产品迭代，直接关系语音AI入口的竞争格局，也意味着开发者生态与实时多模态应用场景的进一步打开。",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "canonicalUrl": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "id": "50ccdcf2-7c79-5b21-ba22-9f61e8902db6",
+      "date": "2026-12-04",
+      "title": "Anthropic、OpenAI等联合呼吁紧急升级高级加密",
+      "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文发表联合声明，呼吁各组织迅速采用高级加密标准，支持美国政府关于加强防护以应对AI演变威胁的指导。此举意味着AI安全合规将转化为新一轮企业IT与安全支出。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "canonicalUrl": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
       "source": "The Verge",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
-        "大模型",
-        "谷歌",
-        "多模态",
-        "产品发布"
+        "大厂联盟",
+        "AI安全",
+        "后量子加密"
       ],
-      "rank": 3,
-      "eventId": "c1d85e2164a3f08a137592e925992be7644da661",
-      "eventType": "model_release",
-      "entities": [
-        "Google"
-      ],
-      "tickers": [],
-      "sourceCredibilityScore": 3.0,
-      "marketImpactScore": 2.0,
-      "noveltyScore": 4.0,
-      "timelinessScore": 5.0,
-      "entityImportanceScore": 3.0,
-      "confidenceScore": 3.0,
-      "totalScore": 3.05,
-      "whyItMatters": "",
-      "investmentImplication": "",
-      "riskNote": "",
-      "originalTitle": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "published": "2026-12-02T19:01:43Z",
-      "mergedSources": [
-        "The Verge"
-      ],
-      "relatedUrls": [],
-      "primarySource": "The Verge",
-      "selectionReason": "谷歌发布Gemini 4 Live语音模型并开放主动式视频能力，是其在多模态实时交互上的重大产品迭代，关乎语音AI入口竞争。",
-      "promptVersion": "",
-      "modelUsed": "",
-      "rawPayloadHash": "",
-      "warnings": [],
-      "regions": [],
-      "geopoliticsEventTypes": [],
-      "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-02T23:46:07Z"
-    },
-    {
-      "id": "1d20e05c-cbea-5006-9b33-b62487e5c890",
-      "date": "2026-12-03",
-      "title": "红杉、Index、Bessemer押注Ora 7500万美元，布局AI智能体基础设施",
-      "summary": "Ora成立仅六个月估值即达4.35亿美元，正与谷歌、Anthropic和OpenAI合作开展AI智能体研究。顶级VC集中押注智能体基础设施层，反映资本对agent生态层的高估值热度；投资者需关注该赛道估值与实际商业化进度的匹配度，以及智能体协议标准之争对上下游价值分配的影响。",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "canonicalUrl": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
-      "source": "TechCrunch",
-      "sourceTier": "tier2",
-      "isPrimarySource": false,
-      "tags": [
-        "融资",
-        "AI Agent",
-        "估值"
-      ],
-      "rank": 4,
-      "eventId": "1d0d609ef5be71940bbf52bb008cab79c7ec379b",
+      "rank": 2,
+      "eventId": "b5ea2c4017daa7046c12ed4a875c262717dff7be",
       "eventType": "unknown",
       "entities": [
         "OpenAI",
         "Anthropic",
-        "Google"
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "Apple",
+        "Oracle"
       ],
       "tickers": [],
       "sourceCredibilityScore": 3.0,
@@ -189,14 +91,14 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "published": "2026-12-02T13:00:00Z",
+      "originalTitle": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "published": "2026-12-03T10:28:30Z",
       "mergedSources": [
-        "TechCrunch"
+        "The Verge"
       ],
       "relatedUrls": [],
-      "primarySource": "TechCrunch",
-      "selectionReason": "Ora成立仅六个月估值达4.35亿美元，顶级VC押注AI代理基础设施，反映资本对agent生态层的估值热度。",
+      "primarySource": "The Verge",
+      "selectionReason": "亚马逊、Anthropic、苹果、谷歌、微软、OpenAI、甲骨文联合背书后量子加密迁移，意味着AI安全合规将转化为新一轮企业IT与安全支出。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -204,25 +106,25 @@
       "regions": [],
       "geopoliticsEventTypes": [],
       "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-02T23:46:07Z"
+      "createdAt": "2026-12-03T23:45:56Z"
     },
     {
-      "id": "2a7df703-8f7b-5078-826a-9afc9f258a8d",
-      "date": "2026-12-03",
-      "title": "黄仁勋听证会承认芯片流向中国，并称董事会曾受施压",
-      "summary": "在长达12小时的闭门作证中，英伟达CEO黄仁勋承认存在芯片流向中国的情况，并作证称JD Vance曾施压英伟达董事会要求其复职。对投资者而言，该事件对英伟达公司治理与出口合规风险构成实质影响，可能加剧监管审查与法律不确定性，是本周最重大的大厂风险事件，需关注后续合规成本与潜在处罚。",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "canonicalUrl": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
+      "id": "bc2ad3c1-3e51-5058-8c69-3f904ec618b6",
+      "date": "2026-12-04",
+      "title": "AI最重要指标尚未亮红灯：GPU租赁价格持稳",
+      "summary": "备受关注的GPU租赁价格在算力市场评估英伟达状况之际保持稳定。GPU租赁价格是AI算力需求最直接的高频指标，其持稳缓解了市场对算力过剩与英伟达订单下修的担忧。",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "canonicalUrl": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
       "source": "TechCrunch",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
-        "大厂战略",
-        "英伟达",
-        "监管风险"
+        "算力",
+        "GPU租赁",
+        "英伟达"
       ],
-      "rank": 5,
-      "eventId": "788296e37e9465826e3f90cf01d006632cec7ee1",
+      "rank": 3,
+      "eventId": "7321bb0412928421159eb19e578e762661ed5b43",
       "eventType": "unknown",
       "entities": [
         "NVIDIA"
@@ -238,14 +140,14 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "published": "2026-12-02T16:55:23Z",
+      "originalTitle": "The most important indicator in AI hasn’t turned red yet",
+      "published": "2026-12-03T19:59:55Z",
       "mergedSources": [
         "TechCrunch"
       ],
       "relatedUrls": [],
       "primarySource": "TechCrunch",
-      "selectionReason": "黄仁勋听证会承认芯片流向中国并涉及董事会施压，对英伟达治理与出口合规风险构成实质影响，是本周最重大的大厂风险事件。",
+      "selectionReason": "GPU租赁价格是AI算力需求最直接的高频指标，其持稳缓解了市场对算力过剩与英伟达订单下修的担忧。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -253,28 +155,26 @@
       "regions": [],
       "geopoliticsEventTypes": [],
       "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-02T23:46:07Z"
-    }
-  ],
-  "geopoliticsItems": [
+      "createdAt": "2026-12-03T23:45:56Z"
+    },
     {
-      "id": "334939bd-0cd6-59d4-a969-10efcb8a6e16",
-      "date": "2026-12-03",
-      "title": "习近平高规格接待金正恩，中国塑造全球调解者角色",
-      "summary": "习近平在北京人民大会堂以高规格礼仪接待金正恩，双方强调共产主义意识形态与外交同盟关系。报道指出，若中国能促成特朗普与金正恩会晤，将被视为重大外交成果。主要参与方为中国、朝鲜及潜在的美方。潜在市场影响集中于东北亚地缘风险溢价、朝鲜半岛无核化谈判预期，以及中美朝三角关系变化对区域资产和避险情绪的影响。",
-      "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
-      "canonicalUrl": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
-      "source": "The Guardian World",
+      "id": "01c37f10-a945-5b2b-b777-7f523a7f534d",
+      "date": "2026-12-04",
+      "title": "Aikido估值翻四倍至40亿美元，成欧洲最有价值网络安全初创",
+      "summary": "Aikido收入在10个月内增长400%至约1亿美元，估值翻四倍至40亿美元，成为欧洲最有价值的网络安全初创公司。这是AI安全赛道估值重估的强信号。",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "canonicalUrl": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+      "source": "TechCrunch",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
-        "中美关系",
-        "朝鲜半岛",
-        "地缘政治"
+        "融资",
+        "网络安全",
+        "欧洲独角兽"
       ],
-      "rank": 1,
-      "eventId": "18cc6769de704b7724e48ea0fc3d1c9151821735",
-      "eventType": "unknown",
+      "rank": 4,
+      "eventId": "b05b887b7baf2eda725ff97954db6a5010a83631",
+      "eventType": "funding",
       "entities": [],
       "tickers": [],
       "sourceCredibilityScore": 3.0,
@@ -287,99 +187,92 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
-      "published": "2026-12-02T06:28:52Z",
+      "originalTitle": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "published": "2026-12-03T16:27:49Z",
       "mergedSources": [
-        "The Guardian World"
+        "TechCrunch"
       ],
       "relatedUrls": [],
-      "primarySource": "The Guardian World",
-      "selectionReason": "习近平以高规格接待金正恩，中国借机塑造全球调解者角色，牵动中美朝三角关系与东北亚安全秩序。",
+      "primarySource": "TechCrunch",
+      "selectionReason": "10个月收入增长400%至约1亿美元、估值翻四倍至40亿美元，是AI安全赛道估值重估的强信号。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
       "warnings": [],
-      "regions": [
-        "china",
-        "us"
-      ],
-      "geopoliticsEventTypes": [
-        "geopolitics"
-      ],
-      "geopoliticsRuleScore": 6.0,
-      "createdAt": "2026-12-02T23:46:07Z"
+      "regions": [],
+      "geopoliticsEventTypes": [],
+      "geopoliticsRuleScore": 0.0,
+      "createdAt": "2026-12-03T23:45:56Z"
     },
     {
-      "id": "fa5c8807-5fd0-50f4-8d29-44a6aff4bff9",
-      "date": "2026-12-03",
-      "title": "专家称英伟达AI芯片对华流向关乎美军技术优势",
-      "summary": "曾参与美国国防部AI武器研发的Gregory Allen表示，先进美国芯片流入中国可能威胁美军技术优势。事件核心为英伟达AI芯片对华出口及其军事应用潜力，涉及美国出口管制政策与中美科技、军事竞争。潜在市场影响包括AI芯片出口限制收紧预期、英伟达等半导体企业对华营收前景，以及中美科技脱钩风险对相关产业链估值的影响。",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
-      "canonicalUrl": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
-      "source": "NPR Politics",
+      "id": "b5d774a6-c23e-59bc-981b-55e8a805b4e1",
+      "date": "2026-12-04",
+      "title": "谷歌推出新AI游戏创作工具，主打“与AI共创”",
+      "summary": "谷歌宣布实验性AI游戏创作工具Pillowfort，由Gemini 4模型系列驱动，支持用户构建、迭代和发布2D与3D游戏，主打“与AI共创”。这体现大厂把模型能力向创作者经济与内容生产工具链延伸。",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "canonicalUrl": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "source": "The Verge",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
-        "中美关系",
-        "出口管制",
-        "AI芯片"
+        "谷歌",
+        "Gemini",
+        "AI应用"
       ],
-      "rank": 2,
-      "eventId": "e311a2a101e54e4b709b2245976649f9ab890b2f",
-      "eventType": "unknown",
+      "rank": 5,
+      "eventId": "8811187104ce0e57593406b83ecbb2a946636689",
+      "eventType": "model_release",
       "entities": [
-        "NVIDIA"
+        "Google"
       ],
       "tickers": [],
       "sourceCredibilityScore": 3.0,
-      "marketImpactScore": 3.0,
+      "marketImpactScore": 2.0,
       "noveltyScore": 4.0,
       "timelinessScore": 5.0,
       "entityImportanceScore": 3.0,
       "confidenceScore": 3.0,
-      "totalScore": 3.4,
+      "totalScore": 3.05,
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "Why Nvidia's AI chips matter to China's military, according to an expert",
-      "published": "2026-12-02T09:42:54Z",
+      "originalTitle": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "published": "2026-12-03T18:00:00Z",
       "mergedSources": [
-        "NPR Politics"
+        "The Verge"
       ],
       "relatedUrls": [],
-      "primarySource": "NPR Politics",
-      "selectionReason": "英伟达AI芯片流向中国可能威胁美军技术优势，直接涉及出口管制与中美科技军事竞争。",
+      "primarySource": "The Verge",
+      "selectionReason": "谷歌基于Gemini 4推出实验性AI游戏创作工具，体现大厂把模型能力向创作者经济与内容生产工具链延伸。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
       "warnings": [],
-      "regions": [
-        "china",
-        "us"
-      ],
-      "geopoliticsEventTypes": [
-        "geopolitics"
-      ],
-      "geopoliticsRuleScore": 6.0,
-      "createdAt": "2026-12-02T23:46:07Z"
-    },
+      "regions": [],
+      "geopoliticsEventTypes": [],
+      "geopoliticsRuleScore": 0.0,
+      "createdAt": "2026-12-03T23:45:56Z"
+    }
+  ],
+  "geopoliticsItems": [
     {
-      "id": "de4833a8-b2f3-5348-8c08-af086b5c810e",
-      "date": "2026-12-03",
-      "title": "鲁比奥称特朗普不急于与金正恩会晤",
-      "summary": "美国国务卿Marco Rubio表示，特朗普并非急于与金正恩会晤，但若有就会晤持开放态度，类似其第一任期做法。此番表态出现在金正恩与习近平会晤后，外界猜测朝美峰会预期升温。主要参与方为美国与朝鲜。潜在市场影响在于朝鲜半岛外交进展对区域风险偏好、避险资产及东北亚相关市场的边际影响。",
-      "url": "https://www.scmp.com/news/us/diplomacy/article/3376634/rubio-claims-trump-not-desperate-schedule-meeting-kim-jong-un",
-      "canonicalUrl": "https://www.scmp.com/news/us/diplomacy/article/3376634/rubio-claims-trump-not-desperate-schedule-meeting-kim-jong-un",
+      "id": "17ac7efa-d0b2-576c-9236-cf03bc40968f",
+      "date": "2026-12-04",
+      "title": "五角大楼收紧中国来源关键矿产限制，或扰动美国武器供应链",
+      "summary": "五角大楼拟自1月1日起扩大对用于美国军事装备的特定稀土磁体及部分钨、钽的采购限制，覆盖在中国开采、精炼或分离的材料，即使后续在第三国加工。此举正值北京出口管制已令美国供应链承压，收紧规则可能干扰武器生产。主要参与方为美国国防部与相关供应链企业，潜在影响集中在关键矿产供应安全、军工生产节奏及中美出口管制博弈。",
+      "url": "https://www.scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply",
+      "canonicalUrl": "https://www.scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply",
       "source": "SCMP China",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
         "中美关系",
-        "朝鲜半岛",
-        "外交"
+        "出口管制",
+        "供应链",
+        "关键矿产"
       ],
-      "rank": 3,
-      "eventId": "3fb5356edd986f0b2b6d74263b865531ca5ac3bd",
+      "rank": 1,
+      "eventId": "4ef73a8d1baf7a63e5d3e69ae56b298923ad13cf",
       "eventType": "unknown",
       "entities": [],
       "tickers": [],
@@ -393,14 +286,14 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "Rubio claims Trump ‘not desperate’ to schedule meeting with Kim Jong-un",
-      "published": "2026-12-02T21:51:58Z",
+      "originalTitle": "Pentagon’s tougher China mineral rules risk disrupting US weapons supply",
+      "published": "2026-12-03T15:00:07Z",
       "mergedSources": [
         "SCMP China"
       ],
       "relatedUrls": [],
       "primarySource": "SCMP China",
-      "selectionReason": "鲁比奥就特朗普与金正恩会晤表态，叠加金正恩访华，朝美峰会预期升温，影响地区外交格局。",
+      "selectionReason": "五角大楼收紧中国来源关键矿产限制，直接冲击美国武器供应链并加剧中美出口管制博弈，是供应链安全与地缘竞争的核心事件。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -410,19 +303,128 @@
         "us"
       ],
       "geopoliticsEventTypes": [
+        "geopolitics",
+        "supply_chain"
+      ],
+      "geopoliticsRuleScore": 7.0,
+      "createdAt": "2026-12-03T23:45:56Z"
+    },
+    {
+      "id": "5dff3c3b-0168-5f91-a0d6-9057b29fdf84",
+      "date": "2026-12-04",
+      "title": "美欧重启对华政策对话，特朗普任内双方角色反转",
+      "summary": "美国与欧盟官员将于周四在布鲁塞尔举行两年多来首次正式对华政策对话。与上次会晤时相比，地缘背景已明显变化：在上月中美俄领导人深圳三边会晤后，欧洲担忧华盛顿在乌克兰战争中与莫斯科走近，并关注美方是否重提对丹麦相关领土的意图。事件涉及美欧跨大西洋协调与对华战略，潜在影响包括盟友关系走向及全球安全秩序预期。",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376678/eu-and-us-revive-china-talks-roles-reversed-under-trump",
+      "canonicalUrl": "https://www.scmp.com/news/china/diplomacy/article/3376678/eu-and-us-revive-china-talks-roles-reversed-under-trump",
+      "source": "SCMP China",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "中美关系",
+        "美欧关系",
+        "地缘政治"
+      ],
+      "rank": 2,
+      "eventId": "21590eebcb8f76cbb2fc3c2290f7bbc4e884a3c7",
+      "eventType": "unknown",
+      "entities": [],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 2.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 2.0,
+      "confidenceScore": 3.0,
+      "totalScore": 2.9,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "EU and US revive China talks with roles reversed under Trump",
+      "published": "2026-12-03T06:00:12Z",
+      "mergedSources": [
+        "SCMP China"
+      ],
+      "relatedUrls": [],
+      "primarySource": "SCMP China",
+      "selectionReason": "美欧重启对华政策对话且角色在特朗普任内反转，涉及跨大西洋协调与对华战略，是全球安全秩序与中美关系的重要信号。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [
+        "china",
+        "us",
+        "global"
+      ],
+      "geopoliticsEventTypes": [
         "geopolitics"
       ],
       "geopoliticsRuleScore": 6.0,
-      "createdAt": "2026-12-02T23:46:07Z"
+      "createdAt": "2026-12-03T23:45:56Z"
     },
     {
-      "id": "cf3174a8-685b-5c03-b937-a2e6c3876a89",
-      "date": "2026-12-03",
-      "title": "鲁比奥警告乌克兰战争存在外溢至他国风险",
-      "summary": "美国国务卿Marco Rubio在布鲁塞尔北约峰会上警告，乌克兰战争风险可能蔓延至其他国家。盟友日益担忧敌对行动可能扩散至北约领土。主要参与方为美国、北约及乌克兰冲突相关方。潜在市场影响包括欧洲安全风险溢价上升、防务支出预期变化，以及冲突升级对能源价格和全球避险情绪的扰动。",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
+      "id": "74082d5d-2167-5193-a9cc-2d7726b3ab0f",
+      "date": "2026-12-04",
+      "title": "中国央行行长警示债务驱动AI投资的全球金融风险",
+      "summary": "中国人民银行行长潘功胜在PBOC与IMF合办的会议上警告，债务驱动的人工智能投资可能放大全球金融风险并引发跨境溢出，同时表示中国AI模型开发者融资结构稳健。他承诺央行将加强对科技创新的金融支持，并评估AI相关影响。事件涉及中国货币政策立场与全球金融稳定，潜在影响包括AI投资融资环境、跨境风险传导及监管关注度上升。",
+      "url": "https://www.scmp.com/economy/global-economy/article/3376723/pboc-chief-warns-global-financial-risks-debt-driven-ai-investment",
+      "canonicalUrl": "https://www.scmp.com/economy/global-economy/article/3376723/pboc-chief-warns-global-financial-risks-debt-driven-ai-investment",
+      "source": "SCMP Global Economy",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "中国",
+        "央行",
+        "金融风险",
+        "AI投资"
+      ],
+      "rank": 3,
+      "eventId": "4fd0fc8da545a8c444aae6657fd451b346367877",
+      "eventType": "model_release",
+      "entities": [
+        "Intel"
+      ],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 2.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 3.0,
+      "confidenceScore": 3.0,
+      "totalScore": 3.05,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "PBOC chief warns of global financial risks from debt-driven AI investment",
+      "published": "2026-12-03T11:00:13Z",
+      "mergedSources": [
+        "SCMP Global Economy"
+      ],
+      "relatedUrls": [],
+      "primarySource": "SCMP Global Economy",
+      "selectionReason": "中国央行行长警示债务驱动AI投资的全球金融风险，兼具中国货币政策立场与全球金融稳定含义。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [
+        "china",
+        "global"
+      ],
+      "geopoliticsEventTypes": [
+        "policy"
+      ],
+      "geopoliticsRuleScore": 3.5,
+      "createdAt": "2026-12-03T23:45:56Z"
+    },
+    {
+      "id": "d9788eef-f894-5d3c-985b-901bef57ca0b",
+      "date": "2026-12-04",
+      "title": "鲁比奥称俄乌战争可能外溢至其他国家",
+      "summary": "美国国务卿鲁比奥在布鲁塞尔北约峰会上表示，俄乌战争可能外溢至其他国家。此前盟友对敌对行动可能在北约领土上扩散的担忧上升。事件涉及美国、北约与俄罗斯，潜在影响包括冲突升级风险、北约安全态势及全球地缘风险定价。",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+      "canonicalUrl": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+      "source": "NPR World",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
@@ -431,7 +433,7 @@
         "北约"
       ],
       "rank": 4,
-      "eventId": "c62347ff0ec8cd7e5dd1e6890872160daf0206ea",
+      "eventId": "86dab7a8b5fe272bcd92a550ef260fe1b6018d8e",
       "eventType": "unknown",
       "entities": [],
       "tickers": [],
@@ -445,14 +447,15 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "Rubio warns Ukraine war risks spreading into other countries",
-      "published": "2026-12-02T23:41:16Z",
+      "originalTitle": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+      "published": "2026-12-03T11:44:42Z",
       "mergedSources": [
+        "NPR World",
         "BBC World"
       ],
       "relatedUrls": [],
-      "primarySource": "BBC World",
-      "selectionReason": "鲁比奥警告乌克兰战争可能外溢至北约成员国，涉及全球安全秩序与冲突升级风险。",
+      "primarySource": "NPR World",
+      "selectionReason": "美国国务卿警告俄乌战争可能外溢至北约领土，涉及全球安全秩序与冲突升级风险。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -465,26 +468,27 @@
         "geopolitics"
       ],
       "geopoliticsRuleScore": 4.0,
-      "createdAt": "2026-12-02T23:46:07Z"
+      "createdAt": "2026-12-03T23:45:56Z"
     },
     {
-      "id": "2f1ff0f4-7952-5b3e-bacc-a6b8e850ab23",
-      "date": "2026-12-03",
-      "title": "解放军在东海实施战备巡逻回应日本“挑衅”",
-      "summary": "中国人民解放军东部战区在东海组织战机战备巡逻，称这是对日方近期一系列侵权挑衅的必要回应，并强调部队保持高度戒备。主要参与方为中国与日本，涉及东海及台海方向安全。潜在市场影响包括东亚军事紧张升级、中日关系波动，以及区域风险溢价与避险情绪变化对相关资产的影响。",
-      "url": "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations",
-      "canonicalUrl": "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations",
-      "source": "SCMP China",
+      "id": "b26c66a2-07f0-5f26-ae97-610141ccd6f1",
+      "date": "2026-12-04",
+      "title": "中欧面临产业政策军备竞赛风险，报告呼吁加强对话",
+      "summary": "一份新报告称，中欧应加强对话以避免“产业政策军备竞赛”，广泛经济限制可能给双方带来高成本，并呼吁以针对性措施回应合理关切。报告发布之际，欧盟准备本月推出新贸易工具，包括供应链多元化工具及可快速限制单一市场准入的“kill switch”。事件涉及中国、欧盟及贸易政策，潜在影响包括供应链中断与市场准入风险。",
+      "url": "https://www.scmp.com/economy/global-economy/article/3376691/china-and-eu-risk-industrial-policy-arms-race-how-can-they-avoid-it",
+      "canonicalUrl": "https://www.scmp.com/economy/global-economy/article/3376691/china-and-eu-risk-industrial-policy-arms-race-how-can-they-avoid-it",
+      "source": "SCMP Global Economy",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
-        "中国",
-        "军事",
-        "中日关系"
+        "中欧关系",
+        "产业政策",
+        "贸易",
+        "供应链"
       ],
       "rank": 5,
-      "eventId": "50eb8a566cc58d39db2d8b251c02f9b15ff3f4a1",
-      "eventType": "unknown",
+      "eventId": "9c16a28a8842d4c904527b00b831783b1c93fd4d",
+      "eventType": "product_launch",
       "entities": [],
       "tickers": [],
       "sourceCredibilityScore": 3.0,
@@ -497,14 +501,14 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "PLA mounts East China Sea air patrols in response to Japanese ‘provocations’",
-      "published": "2026-12-02T14:28:20Z",
+      "originalTitle": "China and the EU risk an ‘industrial policy arms race’. How can they avoid it?",
+      "published": "2026-12-03T07:00:16Z",
       "mergedSources": [
-        "SCMP China"
+        "SCMP Global Economy"
       ],
       "relatedUrls": [],
-      "primarySource": "SCMP China",
-      "selectionReason": "解放军在东海针对日本实施战备巡逻，东亚军事紧张升级，涉及区域安全与中日关系。",
+      "primarySource": "SCMP Global Economy",
+      "selectionReason": "中欧面临产业政策军备竞赛风险，欧盟即将推出供应链多元化与市场准入工具，关乎贸易与供应链中断。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -514,11 +518,10 @@
         "global"
       ],
       "geopoliticsEventTypes": [
-        "geopolitics",
-        "supply_chain"
+        "policy"
       ],
-      "geopoliticsRuleScore": 5.0,
-      "createdAt": "2026-12-02T23:46:07Z"
+      "geopoliticsRuleScore": 3.5,
+      "createdAt": "2026-12-03T23:45:56Z"
     }
   ]
 }

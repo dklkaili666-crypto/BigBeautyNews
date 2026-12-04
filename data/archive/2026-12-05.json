@@ -1,0 +1,522 @@
+{
+  "project": "daily-ai-5",
+  "exportedAt": "2026-12-04T23:45:47Z",
+  "dailyTheme": "今日主线是AI算力供应链的再布局与地缘博弈：台积电千亿美元赴美扩产、英伟达芯片走私听证持续发酵；同时前沿模型公司加速向制药等垂直行业渗透，并面临能耗与治理层面的监管压力。",
+  "geopoliticsTheme": "今日主线为中美战略叙事与军事准备同步升温，叠加中东冲突外溢风险；美国劳动力市场与能源价格分化则构成宏观政策与通胀的关键变量。",
+  "items": [
+    {
+      "id": "8ebbf86d-636e-5af5-8243-48e930bf9499",
+      "date": "2026-12-05",
+      "title": "特朗普称美国在AI竞赛领先，台积电追加1000亿美元投资",
+      "summary": "台积电（$TSM）宣布追加1000亿美元在美投资，用于扩建亚利桑那州晶圆厂，美国总统特朗普出席动工仪式并称“谁赢得超级智能谁就赢，我们领先”。此举直接改变AI芯片供应链地理格局，是本周对算力供给与地缘风险定价影响最大的事件。投资者需关注：美国本土先进制程产能扩张将缓解AI芯片供给瓶颈，但同时也推高资本开支与地缘政治不确定性。",
+      "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+      "canonicalUrl": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+      "source": "SCMP China",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "芯片供应链",
+        "台积电",
+        "地缘政治"
+      ],
+      "rank": 1,
+      "eventId": "a5169038a68425ec23e30c6e69fa2888448547bc",
+      "eventType": "supply_chain",
+      "entities": [
+        "Intel",
+        "TSMC"
+      ],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 4.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 4.0,
+      "confidenceScore": 3.0,
+      "totalScore": 3.9,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+      "published": "2026-12-04T21:52:05Z",
+      "mergedSources": [
+        "SCMP China"
+      ],
+      "relatedUrls": [],
+      "primarySource": "SCMP China",
+      "selectionReason": "台积电追加1000亿美元在美扩产，直接改变AI芯片供应链地理格局，是本周对算力供给与地缘风险定价影响最大的事件。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [
+        "china",
+        "us"
+      ],
+      "geopoliticsEventTypes": [
+        "supply_chain"
+      ],
+      "geopoliticsRuleScore": 5.0,
+      "createdAt": "2026-12-04T23:45:47Z"
+    },
+    {
+      "id": "80a1e8ab-0008-5c17-981e-3dedfdfee943",
+      "date": "2026-12-05",
+      "title": "台积电追加1000亿美元扩建亚利桑那工厂，芯片需求旺盛",
+      "summary": "台积电（$TSM）将再向亚利桑那州芯片工厂投入1000亿美元，多家媒体报道印证AI芯片需求持续超预期。对投资者而言，先进制程扩产利好半导体设备与材料产业链，但需关注产能落地节奏及美国工厂盈利能力对台积电整体毛利率的潜在稀释。",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "canonicalUrl": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "source": "TechCrunch",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "芯片供应链",
+        "台积电",
+        "资本开支"
+      ],
+      "rank": 2,
+      "eventId": "3452476a552a7911bca4fe408af369d71207e515",
+      "eventType": "supply_chain",
+      "entities": [
+        "TSMC"
+      ],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 4.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 3.0,
+      "confidenceScore": 3.0,
+      "totalScore": 3.75,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "published": "2026-12-04T22:07:35Z",
+      "mergedSources": [
+        "TechCrunch"
+      ],
+      "relatedUrls": [],
+      "primarySource": "TechCrunch",
+      "selectionReason": "与SCMP同源事件的多家媒体报道，印证AI芯片需求持续超预期，利好设备与先进制程产业链。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [],
+      "geopoliticsEventTypes": [],
+      "geopoliticsRuleScore": 0.0,
+      "createdAt": "2026-12-04T23:45:47Z"
+    },
+    {
+      "id": "1958adc2-1c97-578b-92e2-0c44d7597e58",
+      "date": "2026-12-05",
+      "title": "AI正从内部颠覆制药业：Anthropic加速切入",
+      "summary": "前沿AI实验室Anthropic以史上最大IPO上市后，正加速切入制药行业，其CEO Dario表示要像“船长”一样主导这一领域。这标志着前沿模型公司从通用能力向垂直行业变现，重塑AI制药竞争格局。投资者需关注：AI制药赛道竞争加剧，传统药企与AI公司的合作/竞争关系将影响行业估值逻辑。",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "canonicalUrl": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside",
+      "source": "MIT Technology Review",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "大模型",
+        "AI制药",
+        "IPO"
+      ],
+      "rank": 3,
+      "eventId": "8bcf57d3d7d991843bb802fb22eeca9992c745f8",
+      "eventType": "unknown",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 3.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 3.0,
+      "confidenceScore": 3.0,
+      "totalScore": 3.4,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "Here’s how AI is hijacking the drug industry from the inside",
+      "published": "2026-12-04T10:00:00Z",
+      "mergedSources": [
+        "MIT Technology Review"
+      ],
+      "relatedUrls": [],
+      "primarySource": "MIT Technology Review",
+      "selectionReason": "Anthropic以史上最大IPO上市并加速切入制药业，标志前沿模型公司向垂直行业变现，重塑AI制药竞争格局。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [],
+      "geopoliticsEventTypes": [],
+      "geopoliticsRuleScore": 0.0,
+      "createdAt": "2026-12-04T23:45:47Z"
+    },
+    {
+      "id": "a08db88b-3694-52e7-92d7-a2cabf3b6345",
+      "date": "2026-12-05",
+      "title": "OpenAI与SpaceX达成新合作后反转Cursor断供决定",
+      "summary": "OpenAI决定不再切断对AI编程工具Cursor的模型供应，此前双方关系一度紧张，新协议还牵出与SpaceX的合作。这反映模型厂商与AI编程工具生态的竞合博弈，影响开发者入口价值分配。投资者需关注：模型厂商与下游应用层的绑定关系变化，可能影响AI编程工具市场格局及相关公司估值。",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "canonicalUrl": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+      "source": "TechCrunch",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "OpenAI",
+        "AI编程",
+        "生态竞争"
+      ],
+      "rank": 4,
+      "eventId": "0df7ebec5c7b34d8d08263fdbd536ac115b7b2e0",
+      "eventType": "unknown",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 3.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 3.0,
+      "confidenceScore": 3.0,
+      "totalScore": 3.4,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "published": "2026-12-03T02:10:36Z",
+      "mergedSources": [
+        "TechCrunch"
+      ],
+      "relatedUrls": [],
+      "primarySource": "TechCrunch",
+      "selectionReason": "OpenAI与Cursor关系反转并牵出SpaceX合作，反映模型厂商与AI编程工具生态的竞合博弈，影响开发者入口价值分配。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [],
+      "geopoliticsEventTypes": [],
+      "geopoliticsRuleScore": 0.0,
+      "createdAt": "2026-12-04T23:45:47Z"
+    },
+    {
+      "id": "472797a5-92e6-5ac5-b431-bef9d04fbd66",
+      "date": "2026-12-05",
+      "title": "新的人权投诉针对OpenAI的排放问题",
+      "summary": "一份提交给联合国的投诉估计，到2030年OpenAI的排放量可能相当于一个中等规模国家的水平。这将OpenAI的能耗与气候外部性推上台面，可能抬升数据中心监管与合规成本，是AI基建投资的隐性风险变量。投资者需关注：AI算力扩张带来的环境外部性可能引发更严格的监管，影响数据中心运营商及AI公司的长期成本结构。",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "canonicalUrl": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions",
+      "source": "Wired",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "OpenAI",
+        "监管",
+        "数据中心"
+      ],
+      "rank": 5,
+      "eventId": "313a602ac6340b02e4b3fdd5e0b2fe37c6b24334",
+      "eventType": "unknown",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 3.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 3.0,
+      "confidenceScore": 3.0,
+      "totalScore": 3.4,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "published": "2026-12-03T00:00:00Z",
+      "mergedSources": [
+        "Wired"
+      ],
+      "relatedUrls": [],
+      "primarySource": "Wired",
+      "selectionReason": "联合国人权投诉将OpenAI能耗与气候外部性推上台面，可能抬升数据中心监管与合规成本，是AI基建投资的隐性风险变量。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [],
+      "geopoliticsEventTypes": [],
+      "geopoliticsRuleScore": 0.0,
+      "createdAt": "2026-12-04T23:45:47Z"
+    }
+  ],
+  "geopoliticsItems": [
+    {
+      "id": "7210c74d-efb9-5526-b367-465a001497ed",
+      "date": "2026-12-05",
+      "title": "解放军时隔十余年全面修订军语，逾八成内容更新",
+      "summary": "中国人民解放军对其军语体系进行了自2011年以来的首次全面修订，超过80%的内容被修改，旨在为部队提供统一的命令传达与作战协同语言。此举反映解放军在信息化、情报主导和联合作战方向上加紧提升战备水平。主要参与方为解放军及相关军事术语编制机构。潜在影响在于，军语更新是研判中国军事现代化进程及台海与区域安全态势的重要信号，可能影响地缘风险溢价与国防相关板块的市场情绪。",
+      "url": "https://www.scmp.com/news/china/military/article/3376834/chinas-revised-military-glossary-gives-troops-language-prepare-new-era-warfare",
+      "canonicalUrl": "https://www.scmp.com/news/china/military/article/3376834/chinas-revised-military-glossary-gives-troops-language-prepare-new-era-warfare",
+      "source": "SCMP China",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "中国军事",
+        "全球安全秩序"
+      ],
+      "rank": 1,
+      "eventId": "7b9440c70890ba891c9fdc702e33341fc0d6f580",
+      "eventType": "unknown",
+      "entities": [
+        "Intel"
+      ],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 2.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 3.0,
+      "confidenceScore": 3.0,
+      "totalScore": 3.05,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "China’s revised military glossary gives troops language to prepare for new-era warfare",
+      "published": "2026-12-04T08:00:12Z",
+      "mergedSources": [
+        "SCMP China"
+      ],
+      "relatedUrls": [],
+      "primarySource": "SCMP China",
+      "selectionReason": "解放军时隔十余年全面修订军语，超八成内容更新，直接反映信息化联合作战备战方向，是研判中国军事现代化与台海/区域安全的重要信号。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [
+        "china"
+      ],
+      "geopoliticsEventTypes": [
+        "geopolitics"
+      ],
+      "geopoliticsRuleScore": 4.0,
+      "createdAt": "2026-12-04T23:45:47Z"
+    },
+    {
+      "id": "94f83175-7a81-5f24-bbad-712f75f76ded",
+      "date": "2026-12-05",
+      "title": "《经济学人》推“恶意轴心”封面，SCMP发文反驳",
+      "summary": "《经济学人》11月21日封面以“恶意轴心”为题，副标题称“威胁西方的四个搅局者”，并以朝鲜、中国、伊朗和俄罗斯国旗装饰的攻击无人机作图。SCMP刊发评论文章对此提出反驳，指该表述令人联想到美国前总统布什用于为伊拉克战争辩护的“邪恶轴心”。事件主要参与方为《经济学人》与SCMP。潜在影响在于，此类叙事对抗升级可能推升地缘风险溢价，并影响全球投资情绪与资产配置。",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3376576/western-media-malice-and-real-axis-menace",
+      "canonicalUrl": "https://www.scmp.com/opinion/world-opinion/article/3376576/western-media-malice-and-real-axis-menace",
+      "source": "SCMP China",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "中美关系",
+        "地缘叙事"
+      ],
+      "rank": 2,
+      "eventId": "737dfbe004dfc156f7053de5fa6a2bba6743b4cb",
+      "eventType": "unknown",
+      "entities": [],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 2.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 2.0,
+      "confidenceScore": 3.0,
+      "totalScore": 2.9,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "The Western media of malice and the real axis of menace",
+      "published": "2026-12-04T12:30:10Z",
+      "mergedSources": [
+        "SCMP China"
+      ],
+      "relatedUrls": [],
+      "primarySource": "SCMP China",
+      "selectionReason": "《经济学人》以“恶意轴心”封面将中俄朝伊并列，SCMP反驳文章折射中美叙事对抗升级，影响地缘风险溢价与投资情绪。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [
+        "china",
+        "global",
+        "us"
+      ],
+      "geopoliticsEventTypes": [
+        "geopolitics"
+      ],
+      "geopoliticsRuleScore": 6.0,
+      "createdAt": "2026-12-04T23:45:47Z"
+    },
+    {
+      "id": "ec3f331d-7545-51bb-be7b-eb1bb8d73bc5",
+      "date": "2026-12-05",
+      "title": "美参议员要求传唤英伟达董事会，中东冲突或扩大",
+      "summary": "美国参议员对英伟达CEO黄仁勋的证词不满，决定加大对该公司的调查力度，要求传唤其董事会以查明公司知情情况。同时，叙利亚军官遇袭身亡后，伊朗相关战事存在扩大风险。主要参与方包括美国国会参议员、英伟达及中东相关各方。潜在影响涉及科技行业监管风险与中东地缘安全风险双重叠加，可能影响半导体板块估值及能源市场波动。",
+      "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "canonicalUrl": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "source": "NPR World",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "美国监管",
+        "中东安全",
+        "半导体"
+      ],
+      "rank": 3,
+      "eventId": "bee031eff9d5d79d2e0a314fc93996d8a394909c",
+      "eventType": "unknown",
+      "entities": [
+        "NVIDIA"
+      ],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 3.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 3.0,
+      "confidenceScore": 3.0,
+      "totalScore": 3.4,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+      "published": "2026-12-04T11:40:42Z",
+      "mergedSources": [
+        "NPR World",
+        "NPR Politics"
+      ],
+      "relatedUrls": [],
+      "primarySource": "NPR World",
+      "selectionReason": "美参议员就英伟达董事会发起传票调查，叠加叙利亚军官遇袭令伊朗战事可能扩大，涉及科技监管与中东安全双重风险。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [
+        "global"
+      ],
+      "geopoliticsEventTypes": [
+        "geopolitics"
+      ],
+      "geopoliticsRuleScore": 3.0,
+      "createdAt": "2026-12-04T23:45:47Z"
+    },
+    {
+      "id": "eb27e3fa-c3f2-58b1-b134-9bbdfa87bdbe",
+      "date": "2026-12-05",
+      "title": "美国11月裁员人数超过招聘人数",
+      "summary": "美国11月雇主裁员数量多于新增招聘，但新申请失业救济人数降至数十年来最低水平，劳动力市场信号出现分化。美国劳工部将于周五公布11月招聘数据。主要参与方为美国劳工部及美国劳动力市场相关主体。潜在影响在于，就业数据分化将直接影响市场对Fed政策路径的预期，进而影响美股与美债定价。",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
+      "canonicalUrl": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
+      "source": "NPR Politics",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "美国经济",
+        "就业",
+        "货币政策"
+      ],
+      "rank": 4,
+      "eventId": "ef3cef98aac59ee16a9f63ddc07f15016b54fc36",
+      "eventType": "unknown",
+      "entities": [],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 2.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 2.0,
+      "confidenceScore": 3.0,
+      "totalScore": 2.9,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "U.S. employers cut more jobs in November than they added",
+      "published": "2026-12-04T09:43:48Z",
+      "mergedSources": [
+        "NPR Politics"
+      ],
+      "relatedUrls": [],
+      "primarySource": "NPR Politics",
+      "selectionReason": "美国11月裁员多于招聘、失业申请降至数十年低位，劳动力市场信号分化，直接影响美联储政策路径与美股美债定价。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [
+        "us"
+      ],
+      "geopoliticsEventTypes": [
+        "macro"
+      ],
+      "geopoliticsRuleScore": 3.25,
+      "createdAt": "2026-12-04T23:45:47Z"
+    },
+    {
+      "id": "d15011b9-2dcd-5886-bda3-829bcb3cbe1d",
+      "date": "2026-12-05",
+      "title": "英国11月汽油价格创纪录下跌16便士",
+      "summary": "英国11月汽油价格下跌16便士，创下有记录以来最大月度跌幅。尽管如此，汽油和柴油价格仍远高于美以与伊朗冲突前的水平。主要参与方为英国能源零售市场及相关消费者。潜在影响在于，能源价格波动及其对通胀的传导效应仍是研判英国货币政策与消费前景的重要变量，地缘冲突对价格的抬升作用尚未完全消退。",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "能源",
+        "通胀",
+        "中东冲突"
+      ],
+      "rank": 5,
+      "eventId": "9300133d4ff0de9f5266246823b00db30d762d01",
+      "eventType": "unknown",
+      "entities": [],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 2.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 2.0,
+      "confidenceScore": 3.0,
+      "totalScore": 2.9,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "published": "2026-12-03T07:12:58Z",
+      "mergedSources": [
+        "BBC Business"
+      ],
+      "relatedUrls": [],
+      "primarySource": "BBC Business",
+      "selectionReason": "英国汽油价格创纪录月度下跌16便士，但仍高于美以伊冲突前水平，反映能源价格波动与地缘冲突对通胀的传导。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [
+        "global",
+        "us"
+      ],
+      "geopoliticsEventTypes": [
+        "geopolitics"
+      ],
+      "geopoliticsRuleScore": 4.0,
+      "createdAt": "2026-12-04T23:45:47Z"
+    }
+  ]
+}

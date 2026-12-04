@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-03T23:45:56Z",
+  "exportedAt": "2026-12-04T23:45:47Z",
   "items": [
     {
-      "date": "2026-12-04",
-      "title": "黄仁勋解释英伟达为何2025年6月断供Megaspeed",
-      "summary": "英伟达CEO黄仁勋向议员表示，因担心芯片走私至中国，英伟达于2025年6月停止向马来西亚数据中心运营商Megaspeed供应AI芯片，此前该公司拒绝接受设备检查。这是英伟达首次承认芯片经第三方流向中国并主动断供，直接触及出口管制与供应链合规风险，是评估英伟达中国收入敞口的关键事件。",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "date": "2026-12-05",
+      "title": "特朗普称美国在AI竞赛领先，台积电追加1000亿美元投资",
+      "summary": "台积电（$TSM）宣布追加1000亿美元在美投资，用于扩建亚利桑那州晶圆厂，美国总统特朗普出席动工仪式并称“谁赢得超级智能谁就赢，我们领先”。此举直接改变AI芯片供应链地理格局，是本周对算力供给与地缘风险定价影响最大的事件。投资者需关注：美国本土先进制程产能扩张将缓解AI芯片供给瓶颈，但同时也推高资本开支与地缘政治不确定性。",
+      "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+      "source": "SCMP China"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "台积电追加1000亿美元扩建亚利桑那工厂，芯片需求旺盛",
+      "summary": "台积电（$TSM）将再向亚利桑那州芯片工厂投入1000亿美元，多家媒体报道印证AI芯片需求持续超预期。对投资者而言，先进制程扩产利好半导体设备与材料产业链，但需关注产能落地节奏及美国工厂盈利能力对台积电整体毛利率的潜在稀释。",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-04",
-      "title": "Anthropic、OpenAI等联合呼吁紧急升级高级加密",
-      "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文发表联合声明，呼吁各组织迅速采用高级加密标准，支持美国政府关于加强防护以应对AI演变威胁的指导。此举意味着AI安全合规将转化为新一轮企业IT与安全支出。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "source": "The Verge"
+      "date": "2026-12-05",
+      "title": "AI正从内部颠覆制药业：Anthropic加速切入",
+      "summary": "前沿AI实验室Anthropic以史上最大IPO上市后，正加速切入制药行业，其CEO Dario表示要像“船长”一样主导这一领域。这标志着前沿模型公司从通用能力向垂直行业变现，重塑AI制药竞争格局。投资者需关注：AI制药赛道竞争加剧，传统药企与AI公司的合作/竞争关系将影响行业估值逻辑。",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Technology Review"
     },
     {
-      "date": "2026-12-04",
-      "title": "AI最重要指标尚未亮红灯：GPU租赁价格持稳",
-      "summary": "备受关注的GPU租赁价格在算力市场评估英伟达状况之际保持稳定。GPU租赁价格是AI算力需求最直接的高频指标，其持稳缓解了市场对算力过剩与英伟达订单下修的担忧。",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "date": "2026-12-05",
+      "title": "OpenAI与SpaceX达成新合作后反转Cursor断供决定",
+      "summary": "OpenAI决定不再切断对AI编程工具Cursor的模型供应，此前双方关系一度紧张，新协议还牵出与SpaceX的合作。这反映模型厂商与AI编程工具生态的竞合博弈，影响开发者入口价值分配。投资者需关注：模型厂商与下游应用层的绑定关系变化，可能影响AI编程工具市场格局及相关公司估值。",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-04",
-      "title": "Aikido估值翻四倍至40亿美元，成欧洲最有价值网络安全初创",
-      "summary": "Aikido收入在10个月内增长400%至约1亿美元，估值翻四倍至40亿美元，成为欧洲最有价值的网络安全初创公司。这是AI安全赛道估值重估的强信号。",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "谷歌推出新AI游戏创作工具，主打“与AI共创”",
-      "summary": "谷歌宣布实验性AI游戏创作工具Pillowfort，由Gemini 4模型系列驱动，支持用户构建、迭代和发布2D与3D游戏，主打“与AI共创”。这体现大厂把模型能力向创作者经济与内容生产工具链延伸。",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "source": "The Verge"
+      "date": "2026-12-05",
+      "title": "新的人权投诉针对OpenAI的排放问题",
+      "summary": "一份提交给联合国的投诉估计，到2030年OpenAI的排放量可能相当于一个中等规模国家的水平。这将OpenAI的能耗与气候外部性推上台面，可能抬升数据中心监管与合规成本，是AI基建投资的隐性风险变量。投资者需关注：AI算力扩张带来的环境外部性可能引发更严格的监管，影响数据中心运营商及AI公司的长期成本结构。",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "source": "Wired"
     }
   ]
 }

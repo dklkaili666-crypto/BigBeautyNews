@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-05T23:45:51Z",
+  "exportedAt": "2026-12-06T23:45:50Z",
   "items": [
     {
-      "date": "2026-12-06",
-      "title": "英伟达SEC文件归咎高层基调，黄仁勋调查持续",
-      "summary": "英伟达在SEC文件中解释季报延迟原因，指向“高层基调”问题，叠加黄仁勋被调查，直接冲击这家全球AI算力核心供应商的治理与估值信心。投资者需关注治理风险对估值溢价的潜在压制，以及后续调查进展对股价的扰动。",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "OpenAI年化收入约500亿美元，季度增长停滞",
-      "summary": "OpenAI年化收入据报约500亿美元，但该季度收入停滞，公司称两款新前沿模型存在计费问题，广告收入可能改善。这是判断AI应用层变现斜率与头部独角兽估值的关键财务信号，投资者需关注收入增长可持续性及商业化瓶颈。",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "OpenAI与Anthropic发现互联网加密弱点",
-      "summary": "OpenAI与Anthropic联合声明称分别发现互联网安全所依赖的加密技术存在弱点，这些缺陷根植于当前加密系统的数学基础。两家公司称已立即向美国政府披露，并承认是所指的“前沿SI公司”。此举可能引发安全合规与后量子加密投资的连锁反应，投资者需关注加密技术升级带来的市场机会。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "date": "2026-12-07",
+      "title": "苹果或为AI智能体打造专属应用商店",
+      "summary": "苹果正加速将Siri升级为具备完整智能体能力的AI聊天机器人，并推动其接入第三方服务。此前市场猜测第三方扩展或将在App Store获得独立分区，但彭博社Mark Gurman最新消息显示，苹果可能走得更远，实质上将相关能力打包整合。对投资者而言，这意味着苹果AI平台化战略升级，若落地将重塑移动端AI的分发入口与变现模式，并强化其对开发者生态的控制力，需关注后续对App Store抽成结构与服务收入的潜在影响。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-06",
-      "title": "AI智能体规模化最大障碍：算力支付",
-      "summary": "一个看似平凡的障碍可能阻碍AI智能体无限制扩散：寻找并支付其生存所需的算力。算力支付成为AI智能体规模化的现实瓶颈，指向算力金融、云计费与推理成本这条投资主线，投资者可关注相关基础设施与成本优化机会。",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "date": "2026-12-07",
+      "title": "卢特尼克深度干预英伟达调查，副手亲赴FBI",
+      "summary": "报道称美国商务部长卢特尼克对英伟达相关调查的干预程度之深，已致其副手直接向FBI反映情况。对投资者而言，此事标志监管与政治因素正实质性介入半导体执法流程，英伟达面临的合规与地缘不确定性上升，可能影响其估值预期及供应链安排，需持续跟踪调查进展与政策风险外溢。",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "source": "Hacker News"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "OpenAI与Anthropic称新发现加密漏洞“并非迫在眉睫的威胁”",
+      "summary": "OpenAI与Anthropic发布联合声明，回应近期一项据称已引发联邦安全机构警觉的密码学研究。两大头部模型厂商共同淡化风险，称相关漏洞不构成即时威胁。对投资者而言，该表态意在稳定AI安全与合规叙事，缓解监管收紧预期，但AI安全事件的信任成本仍是影响行业估值与政策走向的关键变量，需关注后续官方评估。",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-06",
-      "title": "Strata推理引擎：任意消费硬件一键运行大模型",
-      "summary": "GitHub项目Strata提供一键安装，支持Windows/Linux/Mac，其推理引擎兼容所有Intel、AMD、英伟达和苹果硬件，可在任意消费硬件上运行大模型。单日获787星，主打跨平台本地大模型推理，是端侧AI与推理去中心化的强社区信号，投资者可关注端侧AI生态发展。",
-      "url": "https://github.com/Niko1221/Strata",
-      "source": "GitHub Trending"
+      "date": "2026-12-07",
+      "title": "YouTube取消AI生成音乐的变现资格",
+      "summary": "YouTube宣布在其各平台取消AI生成音乐的变现资格，此前Tidal、Deezer等流媒体已着手将大部分完全由AI生成的音乐移出版税池。同时YouTube推出新的肖像检测工具，用于标记盗用艺术家声音的AI模仿者，此前该能力已用于视频。对投资者而言，平台侧AI内容治理正全面收紧，AI音乐与内容赛道的商业化路径和投资逻辑将受直接影响。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "估值达1亿美元一年后，AI编程初创Anything关停应用构建器",
+      "summary": "AI“氛围编程”初创公司Anything宣布关停其AI应用构建器，并建议其应用构建客户迁移至竞争对手Replit。该公司曾于一年前达到1亿美元估值。对投资者而言，此案例反映AI应用层竞争激烈、同质化严重，以及高估值回调风险，头部平台如Replit的聚合效应或进一步增强，需警惕应用层创业公司的存活率与估值可持续性。",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch"
     }
   ]
 }

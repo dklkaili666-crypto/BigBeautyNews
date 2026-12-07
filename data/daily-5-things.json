@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-06T23:45:50Z",
+  "exportedAt": "2026-12-07T23:45:50Z",
   "items": [
     {
-      "date": "2026-12-07",
-      "title": "苹果或为AI智能体打造专属应用商店",
-      "summary": "苹果正加速将Siri升级为具备完整智能体能力的AI聊天机器人，并推动其接入第三方服务。此前市场猜测第三方扩展或将在App Store获得独立分区，但彭博社Mark Gurman最新消息显示，苹果可能走得更远，实质上将相关能力打包整合。对投资者而言，这意味着苹果AI平台化战略升级，若落地将重塑移动端AI的分发入口与变现模式，并强化其对开发者生态的控制力，需关注后续对App Store抽成结构与服务收入的潜在影响。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "date": "2026-12-08",
+      "title": "英伟达微软OpenAI联手推动AI智能体互联",
+      "summary": "OpenAI、英伟达、微软与Notion共同发起新倡议，推动跨平台AI智能体互联，承诺采用新的及现有的“可互操作上下文”标准，使不同AI智能体之间可共享技能、插件与指令。对投资者而言，这意味着AI智能体生态的入口与平台话语权可能重新分配，大厂在AI战略格局中的竞合关系值得关注，相关标准落地进度将影响智能体商业化节奏。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-07",
-      "title": "卢特尼克深度干预英伟达调查，副手亲赴FBI",
-      "summary": "报道称美国商务部长卢特尼克对英伟达相关调查的干预程度之深，已致其副手直接向FBI反映情况。对投资者而言，此事标志监管与政治因素正实质性介入半导体执法流程，英伟达面临的合规与地缘不确定性上升，可能影响其估值预期及供应链安排，需持续跟踪调查进展与政策风险外溢。",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "source": "Hacker News"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "OpenAI与Anthropic称新发现加密漏洞“并非迫在眉睫的威胁”",
-      "summary": "OpenAI与Anthropic发布联合声明，回应近期一项据称已引发联邦安全机构警觉的密码学研究。两大头部模型厂商共同淡化风险，称相关漏洞不构成即时威胁。对投资者而言，该表态意在稳定AI安全与合规叙事，缓解监管收紧预期，但AI安全事件的信任成本仍是影响行业估值与政策走向的关键变量，需关注后续官方评估。",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "date": "2026-12-08",
+      "title": "英伟达与监管层秘密协议助中国AI实验室追赶",
+      "summary": "DeepSeek称其在2024年训练前沿大语言模型时使用了受英伟达与中国政府秘密协议约束的技术。该消息涉及芯片供应链与出口管制风险，是影响全球算力竞争格局的关键变量。投资者需关注协议细节披露、监管后续动作及对英伟达中国业务收入的潜在影响。",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-07",
-      "title": "YouTube取消AI生成音乐的变现资格",
-      "summary": "YouTube宣布在其各平台取消AI生成音乐的变现资格，此前Tidal、Deezer等流媒体已着手将大部分完全由AI生成的音乐移出版税池。同时YouTube推出新的肖像检测工具，用于标记盗用艺术家声音的AI模仿者，此前该能力已用于视频。对投资者而言，平台侧AI内容治理正全面收紧，AI音乐与内容赛道的商业化路径和投资逻辑将受直接影响。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "source": "The Verge"
+      "date": "2026-12-08",
+      "title": "特斯拉与SpaceX因估值分歧终止合并",
+      "summary": "特斯拉宣布终止与SpaceX的合并，原因是双方在估值上存在分歧，同时解散为处理合并而设立的特殊委员会。此举直接影响市场对马斯克系AI与自动驾驶资产整合的预期，相关估值判断需重新评估。投资者应关注后续资产重组路径及对特斯拉股价的潜在影响。",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch"
     },
     {
-      "date": "2026-12-07",
-      "title": "估值达1亿美元一年后，AI编程初创Anything关停应用构建器",
-      "summary": "AI“氛围编程”初创公司Anything宣布关停其AI应用构建器，并建议其应用构建客户迁移至竞争对手Replit。该公司曾于一年前达到1亿美元估值。对投资者而言，此案例反映AI应用层竞争激烈、同质化严重，以及高估值回调风险，头部平台如Replit的聚合效应或进一步增强，需警惕应用层创业公司的存活率与估值可持续性。",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch"
+      "date": "2026-12-08",
+      "title": "OpenAI首席科学家呼吁为AI发展设立停点",
+      "summary": "OpenAI首席科学家Jakub Pachocki表示，最担忧的是AI领域进入军备竞赛，不受约束的发展可能带来风险，并强调“必须确立一个停止点”。这一表态暗示前沿模型的安全治理与研发节奏可能生变，影响长期AI投资的风险定价。投资者需关注安全监管动向对模型发布节奏与算力投入的影响。",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Tidal清理AI生成音乐并禁止未来上传",
+      "summary": "Tidal将下架平台上2900万首AI生成歌曲，并禁止未来任何此类上传，以安抚艺术家与听众。这反映内容平台对AI版权与数据治理趋严，影响AI音乐及生成内容的商业化路径。投资者应关注平台治理政策对生成式AI内容生态与相关公司的影响。",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "Wired"
     }
   ]
 }

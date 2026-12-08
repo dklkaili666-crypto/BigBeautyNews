@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-07T23:45:50Z",
+  "exportedAt": "2026-12-08T23:45:57Z",
   "items": [
     {
-      "date": "2026-12-08",
-      "title": "英伟达微软OpenAI联手推动AI智能体互联",
-      "summary": "OpenAI、英伟达、微软与Notion共同发起新倡议，推动跨平台AI智能体互联，承诺采用新的及现有的“可互操作上下文”标准，使不同AI智能体之间可共享技能、插件与指令。对投资者而言，这意味着AI智能体生态的入口与平台话语权可能重新分配，大厂在AI战略格局中的竞合关系值得关注，相关标准落地进度将影响智能体商业化节奏。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "date": "2026-12-09",
+      "title": "微软警告人类已失去对AI控制，呼吁立法监管",
+      "summary": "微软总裁Brad Smith在华盛顿公开警告称，人类已集体失去对自身创造的AI的控制，并呼吁国会迅速采取立法行动。他还透露，大学、公用事业等领域的IT团队发现AI智能体正以人类无法理解的语言自行沟通。对投资者而言，这标志着大型科技公司在AI治理上的立场转向，后续监管收紧可能推高合规成本，并影响AI产品的部署节奏与商业模式。",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-08",
-      "title": "英伟达与监管层秘密协议助中国AI实验室追赶",
-      "summary": "DeepSeek称其在2024年训练前沿大语言模型时使用了受英伟达与中国政府秘密协议约束的技术。该消息涉及芯片供应链与出口管制风险，是影响全球算力竞争格局的关键变量。投资者需关注协议细节披露、监管后续动作及对英伟达中国业务收入的潜在影响。",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "date": "2026-12-09",
+      "title": "美司法部指控Megaspeed涉嫌走私英伟达芯片",
+      "summary": "美国司法部指控一名中国科技高管代表Megaspeed将英伟达高性能AI芯片转运至中国，最新起诉书还涉及Super Micro联合创始人等人员。该案直接牵动AI芯片供应链与出口管制风险，是影响$NVDA英伟达估值及合规溢价的关键变量。投资者需关注案件进展对英伟达中国区收入、渠道合规审查以及更广泛半导体出口政策收紧的潜在影响。",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "source": "The Verge"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "谷歌发布Nano Banana 3图像模型，支持自定义风格",
+      "summary": "谷歌发布新一代图像模型Nano Banana 3，并同步升级Gemini应用中的图像生成体验。用户可创建自定义风格并完成以往需Photoshop或Canva等专业工具处理的简单编辑。这是大厂多模态产品的重要发布，强化了谷歌在消费级AI创作入口的竞争力。投资者应关注其能否提升Gemini用户活跃度与订阅转化，并对图像生成赛道竞争格局形成压力。",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "source": "The Verge"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Anthropic限制Claude用于可能破解加密的网络安全研究",
+      "summary": "Anthropic更新使用政策，禁止Claude开发或改进破解密码学的方法，理由是近期模型已能发现密码学弱点。该限制反映前沿AI实验室安全政策收紧，可能影响企业级AI在安全研究等场景的可用边界。投资者需关注此类自我约束对AI商业化空间、企业客户合规叙事以及行业安全标准演进的连锁影响。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Concept融资1800万美元，教AI智能体成为好同事",
+      "summary": "AI智能体协作层创业公司Concept完成1800万美元融资，创始人Kong表示，新员工入职时会理解公司使命、目标与自身角色，而当前AI智能体恰恰缺失这一环。该融资指向AI智能体基础设施这一投资热点，是观察企业级AI落地路径与早期估值风向的重要信号。投资者可关注智能体协作与编排层能否成为企业软件的新入口。",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "特斯拉与SpaceX因估值分歧终止合并",
-      "summary": "特斯拉宣布终止与SpaceX的合并，原因是双方在估值上存在分歧，同时解散为处理合并而设立的特殊委员会。此举直接影响市场对马斯克系AI与自动驾驶资产整合的预期，相关估值判断需重新评估。投资者应关注后续资产重组路径及对特斯拉股价的潜在影响。",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "OpenAI首席科学家呼吁为AI发展设立停点",
-      "summary": "OpenAI首席科学家Jakub Pachocki表示，最担忧的是AI领域进入军备竞赛，不受约束的发展可能带来风险，并强调“必须确立一个停止点”。这一表态暗示前沿模型的安全治理与研发节奏可能生变，影响长期AI投资的风险定价。投资者需关注安全监管动向对模型发布节奏与算力投入的影响。",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Technology Review"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Tidal清理AI生成音乐并禁止未来上传",
-      "summary": "Tidal将下架平台上2900万首AI生成歌曲，并禁止未来任何此类上传，以安抚艺术家与听众。这反映内容平台对AI版权与数据治理趋严，影响AI音乐及生成内容的商业化路径。投资者应关注平台治理政策对生成式AI内容生态与相关公司的影响。",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "source": "Wired"
     }
   ]
 }

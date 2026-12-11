@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-10T23:46:03Z",
+  "exportedAt": "2026-12-11T23:45:48Z",
   "items": [
     {
-      "date": "2026-12-11",
-      "title": "黄仁勋：英伟达将保留AI云系统所有权以打击芯片走私",
-      "summary": "英伟达CEO黄仁勋表示，公司将采取新的合规政策应对芯片走私担忧。在向美国众议院情报委员会闭门听证会准备的发言中，黄仁勋称英伟达将对其供应给区域云提供商的计算机系统“保留所有权”。此举直接改变英伟达的销售与客户管控模式，影响芯片供应链及云算力商业模式，投资者需关注其对英伟达营收确认方式和客户关系的影响。",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "date": "2026-12-12",
+      "title": "OpenAI称GPT-6.3 Astra原生理解视频与音频",
+      "summary": "OpenAI推出更高效的新旗舰模型GPT-6.3 Astra，首次实现原生音视频感知，无需先将动态画面与声音拆解为静态图像和文字转录再处理。对投资者而言，这意味着多模态能力从“拼接式工具链”转向端到端原生处理，可能重塑多模态竞争格局，并影响API生态与推理算力需求结构；需关注其对竞品定价权及云厂商算力采购节奏的传导。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-11",
-      "title": "英伟达紧缩波及：Nscale为Anthropic建数据中心停工",
-      "summary": "英伟达的紧缩时代似乎正冲击Nscale，该公司表示已停止为Anthropic建设的数据中心施工。这是AI算力资本开支降温的早期信号，对云与模型公司估值有实质影响。投资者需警惕AI基础设施投资放缓的连锁反应，以及其对相关算力租赁和模型公司资本开支计划的潜在冲击。",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "date": "2026-12-12",
+      "title": "英伟达如何试图影响美国国会监管",
+      "summary": "英伟达CEO黄仁勋周四再赴国会，在众议院情报委员会作闭门机密听证。结合出口管制与芯片走私议题，此事直接关系英伟达中国收入前景与供应链风险定价；投资者应关注听证后是否出现新的许可限制或合规要求，以及其对数据中心GPU出货指引的潜在影响。",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
+      "source": "NPR Politics"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "英伟达风波正在重塑其商业模式",
+      "summary": "黄仁勋向美国议员表示，英伟达将停止向部分客户直接出售先进AI系统，转而对其运营获得前所未有的监督权。若落地，英伟达商业模式将从单纯卖芯片转向带合规审查的系统交付，长期利润率与合规成本结构可能变化；投资者需评估该模式对客户黏性、收入确认方式及监管风险溢价的综合影响。",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "source": "Wired"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "英伟达10-Q集中警示业务风险",
+      "summary": "英伟达最新10-Q充斥风险提示与业务问题披露，涵盖出口合规、中国销售及neocloud客户困境。这是评估其业绩下修风险的关键一手信号：投资者应重点核对合规成本、中国收入敞口及新兴云客户信用风险，判断其对毛利率与订单可见度的边际影响。",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-11",
-      "title": "中国威胁若美国通过全面科技管制将采取反制措施",
-      "summary": "中国威胁称，若美国推进包含进一步限制中国获取先进芯片和AI技术措施的全面国防法案，将采取报复行动。中国商务部表示将“密切关注”美国最新《国防授权法案》(NDAA)进展，并可能在该法案成为法律后反击。地缘政策风险上升将影响半导体与AI硬件供应链定价，投资者需关注中美科技摩擦对相关板块的潜在冲击。",
-      "url": "https://www.scmp.com/economy/china-economy/article/3377635/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls",
-      "source": "SCMP Global Economy"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Palantir前员工创办的Conduct估值达13.5亿美元，押注AI编码工具盲区",
-      "summary": "Conduct估值在不到六个月内跃升4.5倍，投资者加倍押注企业AI驱动的软件现代化。这显示企业AI软件现代化赛道融资热度，是AI应用层估值风向标。投资者可关注该赛道后续融资和商业化进展，以判断AI应用层估值趋势。",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "date": "2026-12-12",
+      "title": "受SpaceX启发的热泵初创融资3.2亿美元，瞄准数据中心散热",
+      "summary": "Karman称其HPU可搬运10兆瓦热量，替代五台传统冷水机组且功耗低10%，并完成3.2亿美元融资。该交易指向AI数据中心散热瓶颈，反映算力基建投资正从GPU向配套能源与冷却环节扩散；投资者可关注液冷/热管理供应链的订单外溢与估值重估机会。",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "谷歌新Gemini转录模型直接内置于应用",
-      "summary": "谷歌推出两款音频转录AI模型Gemini Transcribe Live 1和Gemini Transcribe 1，可直接在Gemini应用内使用。谷歌称这些模型“提供更高准确性”，并允许用户添加多达1000个自定义术语。这是大厂产品化落地，强化其AI应用生态与商业化能力，投资者需关注谷歌在AI应用层的竞争力和变现进展。",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge"
     }
   ]
 }

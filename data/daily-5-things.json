@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-11T23:45:48Z",
+  "exportedAt": "2026-12-12T23:45:46Z",
   "items": [
     {
-      "date": "2026-12-12",
-      "title": "OpenAI称GPT-6.3 Astra原生理解视频与音频",
-      "summary": "OpenAI推出更高效的新旗舰模型GPT-6.3 Astra，首次实现原生音视频感知，无需先将动态画面与声音拆解为静态图像和文字转录再处理。对投资者而言，这意味着多模态能力从“拼接式工具链”转向端到端原生处理，可能重塑多模态竞争格局，并影响API生态与推理算力需求结构；需关注其对竞品定价权及云厂商算力采购节奏的传导。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "date": "2026-12-13",
+      "title": "OpenAI 11月收入大幅不及目标，估值叙事承压",
+      "summary": "据报道，OpenAI 11月收入远低于内部目标，多数指标未达成。对投资者而言，这一信号直接冲击其高估值叙事，并可能影响市场对 AI 基础设施资本开支的预期。若头部大语言模型厂商商业化不及预期，上游 GPU 与数据中心需求节奏或面临重新评估，需关注后续融资与定价策略变化。",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "英伟达回吐黄仁勋演讲后全部涨幅",
+      "summary": "英伟达股价已基本回吐11月23日黄仁勋公开亮相后带来的全部涨幅，不到三周内完成逆转。投研视角看，这反映市场对 AI 算力需求持续性与当前估值的重新定价，是判断 AI 板块情绪的关键信号。投资者需关注后续订单能见度、数据中心资本开支指引及竞争格局变化对 $NVDA 英伟达估值中枢的影响。",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "谷歌 SynthID 检测器接入 C2PA 元数据",
+      "summary": "谷歌 SynthID 检测器现已支持识别 C2PA 内容凭证，可标记更多 AI 生成或编辑的媒体，并提供制作背景信息。SynthID 是谷歌开发的水印方案，目前仅少数公司支持。对投资者而言，此举强化谷歌在 AI 内容溯源标准上的话语权，影响生成式 AI 合规成本与平台生态竞争格局，值得关注相关标准联盟的扩展进度。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-12",
-      "title": "英伟达如何试图影响美国国会监管",
-      "summary": "英伟达CEO黄仁勋周四再赴国会，在众议院情报委员会作闭门机密听证。结合出口管制与芯片走私议题，此事直接关系英伟达中国收入前景与供应链风险定价；投资者应关注听证后是否出现新的许可限制或合规要求，以及其对数据中心GPU出货指引的潜在影响。",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
-      "source": "NPR Politics"
-    },
-    {
-      "date": "2026-12-12",
-      "title": "英伟达风波正在重塑其商业模式",
-      "summary": "黄仁勋向美国议员表示，英伟达将停止向部分客户直接出售先进AI系统，转而对其运营获得前所未有的监督权。若落地，英伟达商业模式将从单纯卖芯片转向带合规审查的系统交付，长期利润率与合规成本结构可能变化；投资者需评估该模式对客户黏性、收入确认方式及监管风险溢价的综合影响。",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "source": "Wired"
-    },
-    {
-      "date": "2026-12-12",
-      "title": "英伟达10-Q集中警示业务风险",
-      "summary": "英伟达最新10-Q充斥风险提示与业务问题披露，涵盖出口合规、中国销售及neocloud客户困境。这是评估其业绩下修风险的关键一手信号：投资者应重点核对合规成本、中国收入敞口及新兴云客户信用风险，判断其对毛利率与订单可见度的边际影响。",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "date": "2026-12-13",
+      "title": "OpenAI 与 Anthropic 前安全人员推动立法监管前沿 AI",
+      "summary": "OpenAI 与 Anthropic 前安全员工正推动立法，以放缓前沿 AI 开发，理由是实验室内部的竞争压力削弱了 AI 安全与对齐工作。投研视角看，监管风险上升将影响头部实验室的研发节奏与合规成本，并可能改变前沿基础模型的发布节奏与竞争格局，需持续跟踪立法进展及其对相关公司估值的影响。",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-12",
-      "title": "受SpaceX启发的热泵初创融资3.2亿美元，瞄准数据中心散热",
-      "summary": "Karman称其HPU可搬运10兆瓦热量，替代五台传统冷水机组且功耗低10%，并完成3.2亿美元融资。该交易指向AI数据中心散热瓶颈，反映算力基建投资正从GPU向配套能源与冷却环节扩散；投资者可关注液冷/热管理供应链的订单外溢与估值重估机会。",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "source": "TechCrunch"
+      "date": "2026-12-13",
+      "title": "Cloudflare 开源编码代理安全审计技能登顶 Trending",
+      "summary": "Cloudflare 在 GitHub 开源面向编码代理的安全审计技能，支持多阶段安全审计并输出可独立验证、机器可读的发现结果，登上 Trending 榜首。投研视角看，这显示大厂正将 AI 智能体能力嵌入安全运维流程，是 AI 智能体落地的重要社区信号，可关注企业安全自动化与代理工具链的商业化机会。",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "source": "GitHub Trending"
     }
   ]
 }

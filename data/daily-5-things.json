@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-12T23:45:46Z",
+  "exportedAt": "2026-12-13T23:45:55Z",
   "items": [
     {
-      "date": "2026-12-13",
-      "title": "OpenAI 11月收入大幅不及目标，估值叙事承压",
-      "summary": "据报道，OpenAI 11月收入远低于内部目标，多数指标未达成。对投资者而言，这一信号直接冲击其高估值叙事，并可能影响市场对 AI 基础设施资本开支的预期。若头部大语言模型厂商商业化不及预期，上游 GPU 与数据中心需求节奏或面临重新评估，需关注后续融资与定价策略变化。",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "date": "2026-12-14",
+      "title": "谷歌或暂停与数据标注初创公司Mercor的合作",
+      "summary": "TechCrunch报道，谷歌可能已暂停与数据标注独角兽Mercor的业务往来，此事表面与Mercor在华业务指控无关。对投资者而言，此举或反映大型科技公司正重新评估AI数据供应链的合规风险，可能影响数据服务赛道估值，需关注后续是否引发其他客户跟进。",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-13",
-      "title": "英伟达回吐黄仁勋演讲后全部涨幅",
-      "summary": "英伟达股价已基本回吐11月23日黄仁勋公开亮相后带来的全部涨幅，不到三周内完成逆转。投研视角看，这反映市场对 AI 算力需求持续性与当前估值的重新定价，是判断 AI 板块情绪的关键信号。投资者需关注后续订单能见度、数据中心资本开支指引及竞争格局变化对 $NVDA 英伟达估值中枢的影响。",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "source": "TechCrunch"
+      "date": "2026-12-14",
+      "title": "实测谷歌Nano Banana 3：AI图像编辑时代正式到来",
+      "summary": "Wired体验谷歌最新图像模型Nano Banana 3，该模型支持光照调整、图层分离和精准文本编辑，使合成修改更难被识破。投资者需关注：谷歌正强化多模态产品竞争力，直接对标OpenAI与Adobe的图像编辑市场，可能加剧该赛道竞争并影响相关公司份额。",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "source": "Wired"
     },
     {
-      "date": "2026-12-13",
-      "title": "谷歌 SynthID 检测器接入 C2PA 元数据",
-      "summary": "谷歌 SynthID 检测器现已支持识别 C2PA 内容凭证，可标记更多 AI 生成或编辑的媒体，并提供制作背景信息。SynthID 是谷歌开发的水印方案，目前仅少数公司支持。对投资者而言，此举强化谷歌在 AI 内容溯源标准上的话语权，影响生成式 AI 合规成本与平台生态竞争格局，值得关注相关标准联盟的扩展进度。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "date": "2026-12-14",
+      "title": "OpenAI公布水电数据，但未反映数据中心真实环境成本",
+      "summary": "The Verge指出，OpenAI本周技术报告披露单次ChatGPT查询能耗中位数为0.33瓦时（约看15秒电视），但以芝麻和看电视秒数衡量环境影响，未体现数据中心对社区的实际负担。投资者可获首个单次查询能耗量化锚点，对评估AI电力需求与ESG成本、算力基建投资逻辑有参考意义。",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-13",
-      "title": "OpenAI 与 Anthropic 前安全人员推动立法监管前沿 AI",
-      "summary": "OpenAI 与 Anthropic 前安全员工正推动立法，以放缓前沿 AI 开发，理由是实验室内部的竞争压力削弱了 AI 安全与对齐工作。投研视角看，监管风险上升将影响头部实验室的研发节奏与合规成本，并可能改变前沿基础模型的发布节奏与竞争格局，需持续跟踪立法进展及其对相关公司估值的影响。",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "date": "2026-12-14",
+      "title": "Claude用户最大诉求是AI安全",
+      "summary": "Anthropic调研490,074名Claude及Claude Code用户，了解AI对生活的影响及对公司的期望，结果显示安全是用户最大诉求。投资者需注意：这强化了Anthropic“安全优先”的定位，对企业级AI采购决策有指引意义，安全能力或成To B市场竞争关键差异化因素。",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-13",
-      "title": "Cloudflare 开源编码代理安全审计技能登顶 Trending",
-      "summary": "Cloudflare 在 GitHub 开源面向编码代理的安全审计技能，支持多阶段安全审计并输出可独立验证、机器可读的发现结果，登上 Trending 榜首。投研视角看，这显示大厂正将 AI 智能体能力嵌入安全运维流程，是 AI 智能体落地的重要社区信号，可关注企业安全自动化与代理工具链的商业化机会。",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "source": "GitHub Trending"
+      "date": "2026-12-14",
+      "title": "AI智能体利用303台显示器密钥破解HDCP 2.x加密",
+      "summary": "Hacker News报道，一个AI智能体利用从303台显示器提取的密钥破解了HDCP 2.x加密。投资者应关注：这显示自主智能体在现实攻击面的能力跃升，是AI安全风险的重要弱信号，可能推动内容保护与AI安全治理需求上升，利好相关安全合规赛道。",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "Hacker News"
     }
   ]
 }

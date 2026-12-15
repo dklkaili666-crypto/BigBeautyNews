@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-14T23:45:52Z",
+  "exportedAt": "2026-12-15T23:46:05Z",
   "items": [
     {
-      "date": "2026-12-15",
-      "title": "Perplexity 以 350 亿美元估值融资，英伟达参投",
-      "summary": "Perplexity 转向企业级 AI 的策略正在见效。此轮融资获 $NVDA 英伟达参投，显示企业级 AI 搜索的商业化获得验证，是 AI 应用层估值与资本流向的重要信号。投资者需关注其企业客户增长、收入转化能力及高估值下的竞争压力。",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "date": "2026-12-16",
+      "title": "英伟达据报暂停对华AI芯片出货",
+      "summary": "英伟达据报暂停向中国出货多款AI芯片，尽管按现行美国出口管制法规其技术上仍被允许销售。投资者需关注此举对其中国收入预期的直接冲击，以及全球AI算力供应链格局可能受到的牵动。",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-15",
-      "title": "谷歌 Gemini 升级为类 Muse 的 AI 智能体形态",
-      "summary": "谷歌将对 Gemini 进行大幅改版，使其外观与功能更接近 Meta 的 Muse 等热门 AI 智能体，并在多国开放。这标志大厂正从聊天机器人转向代理式 AI，可能重塑 AI 助手竞争格局。投资者需关注谷歌能否借此缩小与 Meta 的差距，以及智能体产品的用户留存与商业化路径。",
-      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "source": "The Verge"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "出版商称 Meta 计划扫描数百万图书训练 AI",
-      "summary": "据 Politico 报道，Meta 为规避图书盗版争议，计划购买数百万册实体书并通过工业扫描仪数字化，过程中可能销毁原书。版权诉讼披露的内部文件显示该项目名为“Project Vellum”。投资者需关注版权诉讼风险对 Meta 数据获取策略与合规成本的影响，以及对 AI 数据供应链的实质冲击。",
-      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-      "source": "The Verge"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "OpenAI 推出 Skydive，支持高速语音控制电脑",
-      "summary": "Skydive 允许用户通过语音直接控制电脑并调用 OpenAI 模型。这意味着 OpenAI 正从模型层向终端交互入口延伸，可能加剧与操作系统厂商的入口竞争。投资者需关注该产品对 OpenAI 生态粘性、企业部署意愿及与微软等合作伙伴关系的潜在影响。",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "date": "2026-12-16",
+      "title": "谷歌新Gemini智能体正面迎战Muse与Instinct",
+      "summary": "谷歌面向美国、加拿大、澳大利亚和韩国用户推出新Gemini智能体，与Meta的Muse、Instinct正面竞争。投资者需关注大厂AI智能体入口争夺战升级对流量分配与生态格局的影响。",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-15",
-      "title": "黄仁勋风波酝酿多年，特朗普因素不可或缺",
-      "summary": "报道梳理了 $NVDA 英伟达与特朗普政府如何构建对华芯片渠道并从中获利。事件涉及出口管制与供应链合规风险，对英伟达估值和芯片供应链判断有直接影响。投资者需关注政策博弈升级、合规审查及潜在制裁对英伟达中国业务收入与全球供应链的冲击。",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-      "source": "Wired"
+      "date": "2026-12-16",
+      "title": "Meta为Muse AI推出Windows应用",
+      "summary": "Meta开始为旗下热门AI智能体Muse推出Windows应用，用户可从Microsoft Store下载。Meta此前于10月预告该应用，而Mac版已于9月发布。投资者需关注大厂加速抢占操作系统级AI助手分发入口。",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "source": "The Verge"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "OpenAI安全审计方Goodfire融资2亿美元，估值21亿美元",
+      "summary": "2024年成立的Goodfire是OpenAI新近聘请的少数安全审计方之一，助其更好理解并控制所构建的强大模型。投资者需关注AI可解释性与安全赛道正获得头部客户背书和资本重估。",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "前微软高管Joe Belfiore携新AI应用回归",
+      "summary": "前微软高管Joe Belfiore与其子Alexander推出实验性AI聊天应用Galileo，并不试图取代ChatGPT、Claude、Copilot或Gemini，而是聚合分散在各平台的聊天记录，形成可调用的信息数据库。投资者需关注多模型时代AI应用层的差异化竞争。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "source": "The Verge"
     }
   ]
 }

@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-15T23:46:05Z",
+  "exportedAt": "2026-12-16T23:45:55Z",
   "items": [
     {
-      "date": "2026-12-16",
-      "title": "英伟达据报暂停对华AI芯片出货",
-      "summary": "英伟达据报暂停向中国出货多款AI芯片，尽管按现行美国出口管制法规其技术上仍被允许销售。投资者需关注此举对其中国收入预期的直接冲击，以及全球AI算力供应链格局可能受到的牵动。",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "date": "2026-12-17",
+      "title": "黄仁勋辞职复职风波时间线：英伟达治理风险浮现",
+      "summary": "英伟达联合创始人兼CEO黄仁勋辞职后又复职，事件时间线持续更新。对投资者而言，这不仅是公司治理层面的突发风险，更直接牵动全球AI算力龙头与供应链信心。需关注管理层稳定性、董事会决策机制及后续战略执行是否受影响。",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-16",
-      "title": "谷歌新Gemini智能体正面迎战Muse与Instinct",
-      "summary": "谷歌面向美国、加拿大、澳大利亚和韩国用户推出新Gemini智能体，与Meta的Muse、Instinct正面竞争。投资者需关注大厂AI智能体入口争夺战升级对流量分配与生态格局的影响。",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Meta为Muse AI推出Windows应用",
-      "summary": "Meta开始为旗下热门AI智能体Muse推出Windows应用，用户可从Microsoft Store下载。Meta此前于10月预告该应用，而Mac版已于9月发布。投资者需关注大厂加速抢占操作系统级AI助手分发入口。",
-      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "date": "2026-12-17",
+      "title": "四州起诉OpenAI等AI巨头，要求叫停“超危险”模型研发",
+      "summary": "四州联合起诉OpenAI、Anthropic、谷歌、Meta和SpaceX等前沿AI公司，试图阻止其开发被认为威胁公共安全的更强模型。该诉讼可能抬高高性能模型研发的合规成本、改变竞争节奏，并强化监管对前沿AI开发的约束预期，属于监管格局级事件。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-16",
-      "title": "OpenAI安全审计方Goodfire融资2亿美元，估值21亿美元",
-      "summary": "2024年成立的Goodfire是OpenAI新近聘请的少数安全审计方之一，助其更好理解并控制所构建的强大模型。投资者需关注AI可解释性与安全赛道正获得头部客户背书和资本重估。",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "source": "TechCrunch"
+      "date": "2026-12-17",
+      "title": "谷歌在FTC和解后允许学校关闭搜索AI摘要功能",
+      "summary": "谷歌在与FTC达成10亿美元和解后，撤销要求学校产品启用AI概览等功能的政策，将允许学校管理员选择不含AI摘要的搜索版本。此举反映大厂AI产品与监管、教育渠道之间的博弈，可能影响谷歌AI功能的分发范围与商业化路径。",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge"
     },
     {
-      "date": "2026-12-16",
-      "title": "前微软高管Joe Belfiore携新AI应用回归",
-      "summary": "前微软高管Joe Belfiore与其子Alexander推出实验性AI聊天应用Galileo，并不试图取代ChatGPT、Claude、Copilot或Gemini，而是聚合分散在各平台的聊天记录，形成可调用的信息数据库。投资者需关注多模型时代AI应用层的差异化竞争。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "source": "The Verge"
+      "date": "2026-12-17",
+      "title": "Meta数据中心扩张开局不顺：2026算力目标或承压",
+      "summary": "Meta内部文件显示其2026年一项算力容量目标可能不达标，同时前亚马逊高管涌入引发部分员工不安；公司称仍在正轨。对投资者而言，这关系到Meta的AI资本开支节奏及超大规模数据中心供应链预期，需关注目标兑现与组织稳定性。",
+      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "source": "Wired"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "英伟达发布首个开放权重决策模型，挑战Jev",
+      "summary": "在黄仁勋风波持续发酵之际，英伟达员工仍在推进产品交付，包括其首个决策模型。该模型采用开放权重，标志英伟达从芯片层向模型层延伸，可能改变开源模型竞争格局及推理算力需求结构，值得关注其生态与商业化影响。",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch"
     }
   ]
 }

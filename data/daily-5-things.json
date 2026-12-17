@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-16T23:45:55Z",
+  "exportedAt": "2026-12-17T23:45:57Z",
   "items": [
     {
-      "date": "2026-12-17",
-      "title": "黄仁勋辞职复职风波时间线：英伟达治理风险浮现",
-      "summary": "英伟达联合创始人兼CEO黄仁勋辞职后又复职，事件时间线持续更新。对投资者而言，这不仅是公司治理层面的突发风险，更直接牵动全球AI算力龙头与供应链信心。需关注管理层稳定性、董事会决策机制及后续战略执行是否受影响。",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "date": "2026-12-18",
+      "title": "美商务部长拟强制芯片加装远程失效软件，阻断对华走私",
+      "summary": "美国商务部长卢特尼克表示，将要求芯片制造商在出口管制芯片中加入软件，使其流入被禁地点后无法使用。此举直接改变 $NVDA 英伟达等 GPU 供应链的合规成本与出口风险，投资者需关注芯片厂商的软件附加义务、潜在客户流失及中美科技摩擦升级对估值的压制。",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-17",
-      "title": "四州起诉OpenAI等AI巨头，要求叫停“超危险”模型研发",
-      "summary": "四州联合起诉OpenAI、Anthropic、谷歌、Meta和SpaceX等前沿AI公司，试图阻止其开发被认为威胁公共安全的更强模型。该诉讼可能抬高高性能模型研发的合规成本、改变竞争节奏，并强化监管对前沿AI开发的约束预期，属于监管格局级事件。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "source": "The Verge"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "谷歌在FTC和解后允许学校关闭搜索AI摘要功能",
-      "summary": "谷歌在与FTC达成10亿美元和解后，撤销要求学校产品启用AI概览等功能的政策，将允许学校管理员选择不含AI摘要的搜索版本。此举反映大厂AI产品与监管、教育渠道之间的博弈，可能影响谷歌AI功能的分发范围与商业化路径。",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "source": "The Verge"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Meta数据中心扩张开局不顺：2026算力目标或承压",
-      "summary": "Meta内部文件显示其2026年一项算力容量目标可能不达标，同时前亚马逊高管涌入引发部分员工不安；公司称仍在正轨。对投资者而言，这关系到Meta的AI资本开支节奏及超大规模数据中心供应链预期，需关注目标兑现与组织稳定性。",
-      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-      "source": "Wired"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "英伟达发布首个开放权重决策模型，挑战Jev",
-      "summary": "在黄仁勋风波持续发酵之际，英伟达员工仍在推进产品交付，包括其首个决策模型。该模型采用开放权重，标志英伟达从芯片层向模型层延伸，可能改变开源模型竞争格局及推理算力需求结构，值得关注其生态与商业化影响。",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "date": "2026-12-18",
+      "title": "Mistral 推出两款新模型，挑战中国开源 AI 主导地位",
+      "summary": "法国 AI 初创公司 Mistral 发布两款更小但能力较强的开源权重模型，在性能与效率上对标中国竞争对手，并瞄准 AI 前沿领导地位。对投资者而言，这意味着开源大语言模型竞争格局与定价基准可能被重塑，低价高性能模型或压缩闭源厂商的溢价空间，需关注其对 API 定价和企业采用率的影响。",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "前 AI 研究员指控 OpenAI 与 Anthropic 为竞争放松安全标准",
+      "summary": "前 OpenAI 与 Anthropic 研究员的宣誓证词引发质疑：商业压力、员工财务激励与激烈竞争是否削弱了公司自我监管 AI 安全实践的能力。对投资者而言，这可能带来监管审查与诉讼风险，并影响两家公司的估值与合规叙事，需关注后续调查进展及对融资、企业客户信任的潜在冲击。",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Muse 登陆美国 Meta AI 眼镜，支持跨设备对话",
+      "summary": "Meta 在美国市场为 AI 眼镜推送 Muse 升级，用户可访问 Muse 连接的应用与服务、跨设备延续对话，并设置自定义唤醒词。这是消费级 AI 硬件商业化的重要进展，投资者可关注智能眼镜出货量、AI 智能体使用频次及 Meta 在可穿戴 AI 生态中的变现路径。",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "OpenAI 认为 AI 智能体需要走向简化",
+      "summary": "随着 AI 智能体热度上升，行业逐年主题从构思、实验、部署转向真正处理现实任务。OpenAI 智能体负责人 Thibault Sottiaux 表示智能体需要更简单。对投资者而言，这反映行业重心从复杂演示转向可靠落地，Agent 赛道的投资逻辑将更看重稳定性、成本与可规模化交付能力。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge"
     }
   ]
 }

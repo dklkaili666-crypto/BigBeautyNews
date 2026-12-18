@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-17T23:45:57Z",
+  "exportedAt": "2026-12-18T23:45:54Z",
   "items": [
     {
-      "date": "2026-12-18",
-      "title": "美商务部长拟强制芯片加装远程失效软件，阻断对华走私",
-      "summary": "美国商务部长卢特尼克表示，将要求芯片制造商在出口管制芯片中加入软件，使其流入被禁地点后无法使用。此举直接改变 $NVDA 英伟达等 GPU 供应链的合规成本与出口风险，投资者需关注芯片厂商的软件附加义务、潜在客户流失及中美科技摩擦升级对估值的压制。",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "source": "TechCrunch"
+      "date": "2026-12-19",
+      "title": "数据中心热潮背后的甲烷排放隐忧",
+      "summary": "AI算力扩张正推动大型科技公司采用可能显著增加甲烷排放的燃气发动机，涉及Anthropic、Google、Meta和OpenAI的数据中心项目。投资者需关注：能源与排放正成为数据中心运营的新监管与成本变量，可能影响大厂资本开支节奏及ESG风险定价。",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "source": "MIT Technology Review"
     },
     {
-      "date": "2026-12-18",
-      "title": "Mistral 推出两款新模型，挑战中国开源 AI 主导地位",
-      "summary": "法国 AI 初创公司 Mistral 发布两款更小但能力较强的开源权重模型，在性能与效率上对标中国竞争对手，并瞄准 AI 前沿领导地位。对投资者而言，这意味着开源大语言模型竞争格局与定价基准可能被重塑，低价高性能模型或压缩闭源厂商的溢价空间，需关注其对 API 定价和企业采用率的影响。",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch"
+      "date": "2026-12-19",
+      "title": "Mistral推新开源权重模型，以低价挑战中国对手",
+      "summary": "法国AI实验室Mistral发布新开源权重模型，性能不及中国同类产品，但公司称价格优势可弥补差距。投资者需关注：欧洲厂商以价格战切入中美开源模型竞争，可能压低推理成本曲线并改变开源模型竞争格局。",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "source": "Wired"
     },
     {
-      "date": "2026-12-18",
-      "title": "前 AI 研究员指控 OpenAI 与 Anthropic 为竞争放松安全标准",
-      "summary": "前 OpenAI 与 Anthropic 研究员的宣誓证词引发质疑：商业压力、员工财务激励与激烈竞争是否削弱了公司自我监管 AI 安全实践的能力。对投资者而言，这可能带来监管审查与诉讼风险，并影响两家公司的估值与合规叙事，需关注后续调查进展及对融资、企业客户信任的潜在冲击。",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Muse 登陆美国 Meta AI 眼镜，支持跨设备对话",
-      "summary": "Meta 在美国市场为 AI 眼镜推送 Muse 升级，用户可访问 Muse 连接的应用与服务、跨设备延续对话，并设置自定义唤醒词。这是消费级 AI 硬件商业化的重要进展，投资者可关注智能眼镜出货量、AI 智能体使用频次及 Meta 在可穿戴 AI 生态中的变现路径。",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "OpenAI 认为 AI 智能体需要走向简化",
-      "summary": "随着 AI 智能体热度上升，行业逐年主题从构思、实验、部署转向真正处理现实任务。OpenAI 智能体负责人 Thibault Sottiaux 表示智能体需要更简单。对投资者而言，这反映行业重心从复杂演示转向可靠落地，Agent 赛道的投资逻辑将更看重稳定性、成本与可规模化交付能力。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "date": "2026-12-19",
+      "title": "Anthropic悬赏1亿美元，邀科学家验证Claude生物学发现",
+      "summary": "Anthropic称其Claude AI智能体已生成数万项潜在生物学发现，现提供最高1亿美元资助，邀请人类科学家在现实世界验证这些“猜想”。投资者需关注：这是AI深入科研工作流、争夺生命科学入口的重要信号，也意味着AI公司开始为科学验证环节投入真金白银。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "source": "The Verge"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "OpenAI为ChatGPT加入实时视频对话功能",
+      "summary": "ChatGPT新增实时视频对话，用户可通过手机摄像头展示周围环境并获得基于所见内容的回答。投资者需关注：多模态交互从文本走向实时视觉，可能重塑AI助手产品竞争格局，并推高实时推理与算力需求。",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "英伟达董事会明年将就芯片走私问题公开作证",
+      "summary": "美国议员要求英伟达董事会就涉嫌AI芯片走私至中国的角色公开作证，听证程序定于明年。投资者需关注：出口管制与合规风险进入国会公开审查阶段，可能影响英伟达中国收入预期及供应链估值。",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch"
     }
   ]
 }

@@ -1,31 +1,6 @@
 {
   "runs": [
     {
-      "date": "2026-12-03",
-      "status": "skipped",
-      "startedAt": "2026-12-03T00:15:24Z",
-      "finishedAt": "2026-12-03T00:15:24Z",
-      "candidateCount": 0,
-      "selectedCount": 0,
-      "aiCandidateCount": 0,
-      "aiSelectedCount": 0,
-      "geopoliticsCandidateCount": 0,
-      "geopoliticsSelectedCount": 0,
-      "sourcesAvailable": 0,
-      "llmModel": "",
-      "generated": false,
-      "pushed": true,
-      "committed": true,
-      "schemaValid": true,
-      "warnings": [],
-      "errors": [],
-      "trigger": "external_scheduler",
-      "scheduleSlot": "fallback",
-      "workflowRunId": "47001727492",
-      "pushAttempted": false,
-      "pushSkippedReason": "already_pushed"
-    },
-    {
       "date": "2026-12-04",
       "status": "success",
       "startedAt": "2026-12-03T23:45:35Z",
@@ -923,6 +898,31 @@
       "serverchanEndpointType": "sct",
       "pushId": "76257600",
       "digestHash": "3e5a7e12c17f9298a2087364e3110423c354d1c4"
+    },
+    {
+      "date": "2026-12-18",
+      "status": "skipped",
+      "startedAt": "2026-12-18T00:15:25Z",
+      "finishedAt": "2026-12-18T00:15:25Z",
+      "candidateCount": 0,
+      "selectedCount": 0,
+      "aiCandidateCount": 0,
+      "aiSelectedCount": 0,
+      "geopoliticsCandidateCount": 0,
+      "geopoliticsSelectedCount": 0,
+      "sourcesAvailable": 0,
+      "llmModel": "",
+      "generated": false,
+      "pushed": true,
+      "committed": true,
+      "schemaValid": true,
+      "warnings": [],
+      "errors": [],
+      "trigger": "external_scheduler",
+      "scheduleSlot": "fallback",
+      "workflowRunId": "50190604114",
+      "pushAttempted": false,
+      "pushSkippedReason": "already_pushed"
     }
   ]
 }

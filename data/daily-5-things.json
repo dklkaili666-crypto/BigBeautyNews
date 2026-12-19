@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-18T23:45:54Z",
+  "exportedAt": "2026-12-19T23:45:55Z",
   "items": [
     {
-      "date": "2026-12-19",
-      "title": "数据中心热潮背后的甲烷排放隐忧",
-      "summary": "AI算力扩张正推动大型科技公司采用可能显著增加甲烷排放的燃气发动机，涉及Anthropic、Google、Meta和OpenAI的数据中心项目。投资者需关注：能源与排放正成为数据中心运营的新监管与成本变量，可能影响大厂资本开支节奏及ESG风险定价。",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "source": "MIT Technology Review"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Mistral推新开源权重模型，以低价挑战中国对手",
-      "summary": "法国AI实验室Mistral发布新开源权重模型，性能不及中国同类产品，但公司称价格优势可弥补差距。投资者需关注：欧洲厂商以价格战切入中美开源模型竞争，可能压低推理成本曲线并改变开源模型竞争格局。",
-      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "source": "Wired"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Anthropic悬赏1亿美元，邀科学家验证Claude生物学发现",
-      "summary": "Anthropic称其Claude AI智能体已生成数万项潜在生物学发现，现提供最高1亿美元资助，邀请人类科学家在现实世界验证这些“猜想”。投资者需关注：这是AI深入科研工作流、争夺生命科学入口的重要信号，也意味着AI公司开始为科学验证环节投入真金白银。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "date": "2026-12-20",
+      "title": "Meta 巨型 AI 数据中心考验美国新许可法",
+      "summary": "Meta 在路易斯安那州农村规划的数据中心需配套七座燃气电厂，当地公用事业公司 Entergy 正寻求批准。此事凸显高耗能 AI 基础设施可能推高居民电费，并直接测试美国新许可法。投资者需关注 AI 算力扩张与电力供应链、监管审批及成本转嫁之间的张力，这可能影响数据中心建设节奏与相关公用事业资产回报。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-19",
-      "title": "OpenAI为ChatGPT加入实时视频对话功能",
-      "summary": "ChatGPT新增实时视频对话，用户可通过手机摄像头展示周围环境并获得基于所见内容的回答。投资者需关注：多模态交互从文本走向实时视觉，可能重塑AI助手产品竞争格局，并推高实时推理与算力需求。",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "date": "2026-12-20",
+      "title": "AI 芯片“远程熔断”或成安全噩梦",
+      "summary": "美国政府正考虑强制要求 AI 芯片在进入黑名单地区时被远程禁用，安全专家与 $NVDA 英伟达均反对。若该政策落地，将重塑 AI 芯片出口合规、供应链追踪与客户信任机制，并可能增加芯片厂商的合规成本与地缘政治风险。投资者需评估其对英伟达等芯片股出口收入、估值倍数及全球 AI 基础设施部署的潜在影响。",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "source": "Wired"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Anthropic 主张放缓 AI 发展，华尔街押注加速",
+      "summary": "华尔街预计 Anthropic 可实现万亿美元级收入，但该公司与安全研究者、立法者正推动限制更强 AI 模型的发展速度。这一分歧反映头部模型公司在商业化加速与安全监管之间的博弈。投资者需关注 Anthropic 的收入预期是否依赖更快的模型迭代，以及潜在监管约束对其估值叙事、企业客户采用和竞争格局的影响。",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-19",
-      "title": "英伟达董事会明年将就芯片走私问题公开作证",
-      "summary": "美国议员要求英伟达董事会就涉嫌AI芯片走私至中国的角色公开作证，听证程序定于明年。投资者需关注：出口管制与合规风险进入国会公开审查阶段，可能影响英伟达中国收入预期及供应链估值。",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "source": "TechCrunch"
+      "date": "2026-12-20",
+      "title": "ChatGPT 的 Skydive 语音控制登陆 Windows",
+      "summary": "OpenAI 将 Skydive 语音控制模式从 macOS 扩展至 Windows 版 ChatGPT 桌面应用，并暂时向更低价套餐开放；该功能最初仅面向 Pro 套餐。此举是 OpenAI 扩大产品分发、提升付费转化的重要动作，可能利好订阅收入扩张。投资者需关注语音交互功能的用户采用率、套餐下放对 ARPU 的影响，以及桌面端竞争格局变化。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Anthropic 正成为科学自由的一大威胁",
+      "summary": "Hacker News 高热讨论叠加 TechCrunch 对 Anthropic 限制研究的质疑，显示其安全策略正引发开发者生态与竞争格局争议。该信号尚属社区弱信号，但值得投资者跟踪：若 Anthropic 的研究访问与使用限制趋严，可能影响开发者采用、开源生态合作及企业客户对其平台开放性的评价，进而影响其商业化扩张与估值叙事。",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News"
     }
   ]
 }

@@ -1,124 +1,26 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-19T23:45:55Z",
-  "dailyTheme": "AI 基建与芯片监管成为今日主线：Meta 数据中心能源压力、AI 芯片熔断提案与 Anthropic 安全减速立场，共同指向算力扩张与监管博弈对估值的影响。",
-  "geopoliticsTheme": "今日主线是台海军事平衡与中美贸易摩擦延续，同时中国通过军事合作制度化和拉美关键矿产供应链布局扩展战略纵深；日本央行加息则构成全球金融条件的重要变量。",
+  "exportedAt": "2026-12-20T23:45:47Z",
+  "dailyTheme": "今日主线是 OpenAI 在数学推理与 Agent 产品上的能力跃迁，同时 Anthropic 面临安全限制与数据爬取争议，AI 竞争正从模型能力延伸到合规与生态控制权。",
+  "geopoliticsTheme": "今日主线是中美科技与军事竞争同步升级：美国推进芯片出口管制，中国展示航母远程反舰能力，日本提前强化防卫战略，美加关系亦因贸易战与象征性政策摩擦升温。",
   "items": [
     {
-      "id": "1de7e7a0-1cb2-51b6-8aa1-8332fc29e299",
-      "date": "2026-12-20",
-      "title": "Meta 巨型 AI 数据中心考验美国新许可法",
-      "summary": "Meta 在路易斯安那州农村规划的数据中心需配套七座燃气电厂，当地公用事业公司 Entergy 正寻求批准。此事凸显高耗能 AI 基础设施可能推高居民电费，并直接测试美国新许可法。投资者需关注 AI 算力扩张与电力供应链、监管审批及成本转嫁之间的张力，这可能影响数据中心建设节奏与相关公用事业资产回报。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "canonicalUrl": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "The Verge",
-      "sourceTier": "tier2",
-      "isPrimarySource": false,
-      "tags": [
-        "大厂战略",
-        "AI基建",
-        "能源"
-      ],
-      "rank": 1,
-      "eventId": "3c547f0b7f135c4a1555ed2263afc812cbc62f0a",
-      "eventType": "capex",
-      "entities": [
-        "Meta"
-      ],
-      "tickers": [],
-      "sourceCredibilityScore": 3.0,
-      "marketImpactScore": 4.0,
-      "noveltyScore": 4.0,
-      "timelinessScore": 5.0,
-      "entityImportanceScore": 3.0,
-      "confidenceScore": 3.0,
-      "totalScore": 3.75,
-      "whyItMatters": "",
-      "investmentImplication": "",
-      "riskNote": "",
-      "originalTitle": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "published": "2026-12-18T02:01:55Z",
-      "mergedSources": [
-        "The Verge"
-      ],
-      "relatedUrls": [],
-      "primarySource": "The Verge",
-      "selectionReason": "Meta 超大规模 AI 数据中心配套七座燃气电厂，直接测试新许可法并影响电力成本与 AI 基建扩张节奏，是算力供应链与监管交叉的关键信号。",
-      "promptVersion": "",
-      "modelUsed": "",
-      "rawPayloadHash": "",
-      "warnings": [],
-      "regions": [],
-      "geopoliticsEventTypes": [],
-      "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-19T23:45:55Z"
-    },
-    {
-      "id": "b99f8874-78e2-5eba-87e5-9ba22798a9a9",
-      "date": "2026-12-20",
-      "title": "AI 芯片“远程熔断”或成安全噩梦",
-      "summary": "美国政府正考虑强制要求 AI 芯片在进入黑名单地区时被远程禁用，安全专家与 $NVDA 英伟达均反对。若该政策落地，将重塑 AI 芯片出口合规、供应链追踪与客户信任机制，并可能增加芯片厂商的合规成本与地缘政治风险。投资者需评估其对英伟达等芯片股出口收入、估值倍数及全球 AI 基础设施部署的潜在影响。",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "canonicalUrl": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
-      "source": "Wired",
-      "sourceTier": "tier2",
-      "isPrimarySource": false,
-      "tags": [
-        "芯片供应链",
-        "监管",
-        "英伟达"
-      ],
-      "rank": 2,
-      "eventId": "28dbed8936f9faf32312d4028e8ee29cb41b4af2",
-      "eventType": "unknown",
-      "entities": [
-        "NVIDIA"
-      ],
-      "tickers": [],
-      "sourceCredibilityScore": 3.0,
-      "marketImpactScore": 3.0,
-      "noveltyScore": 4.0,
-      "timelinessScore": 5.0,
-      "entityImportanceScore": 3.0,
-      "confidenceScore": 3.0,
-      "totalScore": 3.4,
-      "whyItMatters": "",
-      "investmentImplication": "",
-      "riskNote": "",
-      "originalTitle": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "published": "2026-12-18T16:00:00Z",
-      "mergedSources": [
-        "Wired"
-      ],
-      "relatedUrls": [],
-      "primarySource": "Wired",
-      "selectionReason": "美国考虑强制 AI 芯片“远程熔断”，若落地将重塑英伟达等芯片出口合规与供应链风险，对芯片股估值有实质影响。",
-      "promptVersion": "",
-      "modelUsed": "",
-      "rawPayloadHash": "",
-      "warnings": [],
-      "regions": [],
-      "geopoliticsEventTypes": [],
-      "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-19T23:45:55Z"
-    },
-    {
-      "id": "0350b741-5c89-519a-8b02-47ffd6cc9b20",
-      "date": "2026-12-20",
-      "title": "Anthropic 主张放缓 AI 发展，华尔街押注加速",
-      "summary": "华尔街预计 Anthropic 可实现万亿美元级收入，但该公司与安全研究者、立法者正推动限制更强 AI 模型的发展速度。这一分歧反映头部模型公司在商业化加速与安全监管之间的博弈。投资者需关注 Anthropic 的收入预期是否依赖更快的模型迭代，以及潜在监管约束对其估值叙事、企业客户采用和竞争格局的影响。",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "canonicalUrl": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "id": "76da7203-9c88-5a62-baed-20d56602bc4e",
+      "date": "2026-12-21",
+      "title": "Anthropic限制AI研究：安全考量还是打压竞争对手？",
+      "summary": "Anthropic以安全为由限制外部研究，引发业界质疑其是否意在削弱竞争对手。投资者需关注：若该做法被解读为以安全之名行竞争之实，可能影响前沿模型竞争格局与监管叙事，并对其估值及行业地位产生直接影响。",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "canonicalUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
       "source": "TechCrunch",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
         "Anthropic",
-        "融资估值",
-        "监管"
+        "竞争格局",
+        "AI安全"
       ],
-      "rank": 3,
-      "eventId": "9f0d3f442dfe37f685659e9eedaa8790589877ed",
+      "rank": 1,
+      "eventId": "aa9e12a8db37552a571dff56edfdeb03c8417422",
       "eventType": "unknown",
       "entities": [
         "Anthropic"
@@ -134,14 +36,14 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "published": "2026-12-18T20:48:26Z",
+      "originalTitle": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "published": "2026-12-19T20:05:57Z",
       "mergedSources": [
         "TechCrunch"
       ],
       "relatedUrls": [],
       "primarySource": "TechCrunch",
-      "selectionReason": "Anthropic 安全减速立场与华尔街万亿收入预期正面冲突，反映头部模型公司商业化节奏与监管博弈，影响估值叙事。",
+      "selectionReason": "Anthropic 被质疑以安全为名限制外部研究，可能改变前沿模型竞争与监管叙事，直接影响其估值与行业格局。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -149,26 +51,26 @@
       "regions": [],
       "geopoliticsEventTypes": [],
       "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-19T23:45:55Z"
+      "createdAt": "2026-12-20T23:45:47Z"
     },
     {
-      "id": "46c2937e-feb3-5c2b-a027-ae9a41600aaa",
-      "date": "2026-12-20",
-      "title": "ChatGPT 的 Skydive 语音控制登陆 Windows",
-      "summary": "OpenAI 将 Skydive 语音控制模式从 macOS 扩展至 Windows 版 ChatGPT 桌面应用，并暂时向更低价套餐开放；该功能最初仅面向 Pro 套餐。此举是 OpenAI 扩大产品分发、提升付费转化的重要动作，可能利好订阅收入扩张。投资者需关注语音交互功能的用户采用率、套餐下放对 ARPU 的影响，以及桌面端竞争格局变化。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "canonicalUrl": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "id": "9a0ef807-f62f-54a8-aac3-5c270696f538",
+      "date": "2026-12-21",
+      "title": "OpenAI宣称解决又一著名千禧年数学难题",
+      "summary": "OpenAI称已解决数学领域最棘手的开放问题之一，该难题困扰顶尖数学家数十年。若获验证，将成为OpenAI在推理与科学发现能力上的标志性突破，强化其技术护城河与商业化想象空间，投资者需关注验证进展及其对竞争格局的影响。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "canonicalUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "source": "The Verge",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
         "OpenAI",
-        "产品发布",
-        "语音交互"
+        "技术突破",
+        "数学推理"
       ],
-      "rank": 4,
-      "eventId": "82bc50aa2dbacbaf1f578026de9dacbe79a22b81",
-      "eventType": "product_launch",
+      "rank": 2,
+      "eventId": "545becd5e76bc1ebb01f102b7d4a812d84057a60",
+      "eventType": "unknown",
       "entities": [
         "OpenAI"
       ],
@@ -183,14 +85,14 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "ChatGPT’s Skydive voice control is now on Windows",
-      "published": "2026-12-18T23:04:08Z",
+      "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "published": "2026-12-20T11:59:15Z",
       "mergedSources": [
         "The Verge"
       ],
       "relatedUrls": [],
       "primarySource": "The Verge",
-      "selectionReason": "OpenAI 将语音控制扩展到 Windows 并下放至更低价套餐，是产品分发与付费转化的重要动作，利好其订阅收入扩张。",
+      "selectionReason": "若获验证，将是 OpenAI 在推理与科学发现能力上的标志性突破，强化其技术护城河与商业化想象空间。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -198,25 +100,74 @@
       "regions": [],
       "geopoliticsEventTypes": [],
       "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-19T23:45:55Z"
+      "createdAt": "2026-12-20T23:45:47Z"
     },
     {
-      "id": "822a15d1-1528-56e4-9cad-05811fe706db",
-      "date": "2026-12-20",
-      "title": "Anthropic 正成为科学自由的一大威胁",
-      "summary": "Hacker News 高热讨论叠加 TechCrunch 对 Anthropic 限制研究的质疑，显示其安全策略正引发开发者生态与竞争格局争议。该信号尚属社区弱信号，但值得投资者跟踪：若 Anthropic 的研究访问与使用限制趋严，可能影响开发者采用、开源生态合作及企业客户对其平台开放性的评价，进而影响其商业化扩张与估值叙事。",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "canonicalUrl": "https://twitter.com/mark_k/status/2134189805395120497",
+      "id": "2fad1e43-a55a-5934-9b47-617fb4f8ee3d",
+      "date": "2026-12-21",
+      "title": "实测OpenAI Skydive：iPhone上跨应用执行任务快得惊人",
+      "summary": "OpenAI桌面AI智能体实测可玩《Candy Crush》、回复TikTok私信并就Doc Martens鞋款砍价，速度惊人并省下20美元。这标志AI从聊天向代理执行的产品化拐点，投资者需关注其跨应用任务执行能力对软件生态与商业模式的潜在重塑。",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "canonicalUrl": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+      "source": "Wired",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "OpenAI",
+        "AI Agent",
+        "产品发布"
+      ],
+      "rank": 3,
+      "eventId": "ea4826a9b62f62a1efc30b7d076fcd13a1abb563",
+      "eventType": "unknown",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 3.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 3.0,
+      "confidenceScore": 3.0,
+      "totalScore": 3.4,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "published": "2026-12-20T10:30:00Z",
+      "mergedSources": [
+        "Wired"
+      ],
+      "relatedUrls": [],
+      "primarySource": "Wired",
+      "selectionReason": "OpenAI 桌面/手机端 agent 的实测显示其已能跨应用执行任务，标志 AI 从聊天向代理执行的产品化拐点。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [],
+      "geopoliticsEventTypes": [],
+      "geopoliticsRuleScore": 0.0,
+      "createdAt": "2026-12-20T23:45:47Z"
+    },
+    {
+      "id": "eb7125c5-dd1e-55cf-8f62-a91f7f2061b3",
+      "date": "2026-12-21",
+      "title": "网站主呼吁屏蔽Anthropic爬虫流量",
+      "summary": "Hacker News高热讨论反映网站主对Anthropic爬虫与数据使用的抵制情绪。投资者需关注：若抵制扩大，可能推高训练数据获取成本并增加合规风险，进而影响大语言模型厂商的数据供应链与成本结构。",
+      "url": "https://github.com/LEXUGE/robotic",
+      "canonicalUrl": "https://github.com/LEXUGE/robotic",
       "source": "Hacker News",
       "sourceTier": "tier3",
       "isPrimarySource": false,
       "tags": [
         "Anthropic",
-        "开源生态",
+        "数据合规",
         "社区趋势"
       ],
-      "rank": 5,
-      "eventId": "aee85e0259da2b1c5180e65a2db9593d74c40f6e",
+      "rank": 4,
+      "eventId": "6bf404be6fed421f6c35feadd986c28c0624d36d",
       "eventType": "unknown",
       "entities": [
         "Anthropic"
@@ -232,14 +183,14 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "published": "2026-12-19T14:06:24Z",
+      "originalTitle": "Block Anthropic traffic from your websites",
+      "published": "2026-12-20T12:37:23Z",
       "mergedSources": [
         "Hacker News"
       ],
       "relatedUrls": [],
       "primarySource": "Hacker News",
-      "selectionReason": "HN 高热讨论（1854 分）叠加 TechCrunch 对 Anthropic 限制研究的质疑，显示其安全策略正引发开发者生态与竞争格局争议，值得作为社区弱信号占位。",
+      "selectionReason": "HN 高热度讨论反映网站主对 Anthropic 爬虫与数据使用的抵制情绪，可能影响训练数据获取成本与合规风险。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -247,27 +198,74 @@
       "regions": [],
       "geopoliticsEventTypes": [],
       "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-19T23:45:55Z"
+      "createdAt": "2026-12-20T23:45:47Z"
+    },
+    {
+      "id": "9ee850c1-2726-57ac-8e53-42a3c7678f47",
+      "date": "2026-12-21",
+      "title": "FAA举报人称AI仓促上线令空管人员困惑沮丧",
+      "summary": "美国联邦航空管理局一名空管人员称，AI工具SMART系统的“仓促整合”令同事“困惑且沮丧”。投资者需关注：AI在关键基础设施的仓促落地正引发监管与安全争议，提示企业级AI部署的合规与声誉风险。",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "canonicalUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "source": "TechCrunch",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "AI监管",
+        "企业AI",
+        "安全风险"
+      ],
+      "rank": 5,
+      "eventId": "db3842156396b615935ce90f60e7d6544cbf441d",
+      "eventType": "unknown",
+      "entities": [],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 2.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 2.0,
+      "confidenceScore": 3.0,
+      "totalScore": 2.9,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "published": "2026-12-19T20:43:28Z",
+      "mergedSources": [
+        "TechCrunch"
+      ],
+      "relatedUrls": [],
+      "primarySource": "TechCrunch",
+      "selectionReason": "AI 在关键基础设施的仓促落地引发监管与安全争议，提示企业级 AI 部署的合规与声誉风险。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [],
+      "geopoliticsEventTypes": [],
+      "geopoliticsRuleScore": 0.0,
+      "createdAt": "2026-12-20T23:45:47Z"
     }
   ],
   "geopoliticsItems": [
     {
-      "id": "5705f1fe-56ef-535b-a110-01b6c254a45f",
-      "date": "2026-12-20",
-      "title": "美对台无人机“地狱景观”构想仍受产业与组织瓶颈制约",
-      "summary": "美国海军上将 Samuel Paparo 于2024年6月提出将台湾海峡变为“无人地狱景观”的构想，设想以数千架无人机、无人水面艇和水下无人器迟滞大陆对台军事行动，为美军争取时间。两年多后，华盛顿在产业产能、技术成熟度和组织协调方面仍面临挑战，构想尚未落地。该进展关系台海军事平衡与中美安全博弈，也涉及无人系统产业链需求预期。",
-      "url": "https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational",
-      "canonicalUrl": "https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational",
-      "source": "SCMP China",
+      "id": "a85fb128-ecf8-5a61-ac45-f1747ca38331",
+      "date": "2026-12-21",
+      "title": "美参议院通过新芯片出口管制法案",
+      "summary": "美国参议院通过新的芯片出口管制法案，众议院可能于周一审议。该法案进一步收紧对华半导体出口限制，涉及美国立法机构与半导体产业链。若最终成法，可能加剧中美科技摩擦，并冲击全球半导体供应链与相关企业营收预期，市场需关注众议院表决进度及后续实施细则。",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "canonicalUrl": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+      "source": "TechCrunch",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
         "中美关系",
-        "台海安全",
-        "军事能力"
+        "出口管制",
+        "供应链"
       ],
       "rank": 1,
-      "eventId": "b9b4a1ce08ab8a623d90127b34ae686666be6fe3",
+      "eventId": "bf6839663c61665bc2191f8b3618f8dd0eb3190a",
       "eventType": "unknown",
       "entities": [],
       "tickers": [],
@@ -281,99 +279,45 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational",
-      "published": "2026-12-19T00:00:11Z",
+      "originalTitle": "US Senate passes new chip export controls",
+      "published": "2026-12-20T21:05:06Z",
       "mergedSources": [
-        "SCMP China"
+        "TechCrunch"
       ],
       "relatedUrls": [],
-      "primarySource": "SCMP China",
-      "selectionReason": "美国对台无人机“地狱景观”构想仍受产业与组织瓶颈制约，直接影响台海军事平衡与中美安全博弈。",
+      "primarySource": "TechCrunch",
+      "selectionReason": "美国参议院通过新的芯片出口管制法案，直接升级对华科技遏制并可能冲击全球半导体供应链。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
       "warnings": [],
       "regions": [
-        "china",
         "us"
       ],
       "geopoliticsEventTypes": [
         "geopolitics",
-        "supply_chain"
+        "policy"
       ],
-      "geopoliticsRuleScore": 7.0,
-      "createdAt": "2026-12-19T23:45:55Z"
+      "geopoliticsRuleScore": 5.5,
+      "createdAt": "2026-12-20T23:45:47Z"
     },
     {
-      "id": "c75286d6-57f2-52b9-889c-a8c7b305cfc5",
-      "date": "2026-12-20",
-      "title": "中国延长对美欧韩合成橡胶反倾销税五年",
-      "summary": "中国商务部宣布，将对原产于美国、欧盟和韩国的三元乙丙橡胶（EPDM）反倾销税再延长五年。该材料因耐候、耐低温特性广泛用于汽车制造、建筑及电线电缆。首轮五年关税于2020年实施，此次延期系应国内产业申请作出。此举延续中美贸易摩擦背景下的关键工业材料贸易保护政策，或影响相关进口成本与供应链安排。",
-      "url": "https://www.scmp.com/economy/global-economy/article/3378708/china-extend-anti-dumping-duties-synthetic-rubber-us-eu-korea-5-years",
-      "canonicalUrl": "https://www.scmp.com/economy/global-economy/article/3378708/china-extend-anti-dumping-duties-synthetic-rubber-us-eu-korea-5-years",
-      "source": "SCMP Global Economy",
-      "sourceTier": "tier2",
-      "isPrimarySource": false,
-      "tags": [
-        "中美关系",
-        "贸易",
-        "反倾销"
-      ],
-      "rank": 2,
-      "eventId": "81d5b3f478aa8924932dbae25e17e46485cf8d02",
-      "eventType": "unknown",
-      "entities": [],
-      "tickers": [],
-      "sourceCredibilityScore": 3.0,
-      "marketImpactScore": 2.0,
-      "noveltyScore": 4.0,
-      "timelinessScore": 5.0,
-      "entityImportanceScore": 2.0,
-      "confidenceScore": 3.0,
-      "totalScore": 2.9,
-      "whyItMatters": "",
-      "investmentImplication": "",
-      "riskNote": "",
-      "originalTitle": "China to extend anti-dumping duties on synthetic rubber from US, EU, Korea by 5 years",
-      "published": "2026-12-19T09:30:53Z",
-      "mergedSources": [
-        "SCMP Global Economy"
-      ],
-      "relatedUrls": [],
-      "primarySource": "SCMP Global Economy",
-      "selectionReason": "中国延长对美欧韩合成橡胶反倾销税，属于中美贸易摩擦与关键工业材料供应链的延续性政策信号。",
-      "promptVersion": "",
-      "modelUsed": "",
-      "rawPayloadHash": "",
-      "warnings": [],
-      "regions": [
-        "china",
-        "us",
-        "global"
-      ],
-      "geopoliticsEventTypes": [
-        "geopolitics"
-      ],
-      "geopoliticsRuleScore": 6.0,
-      "createdAt": "2026-12-19T23:45:55Z"
-    },
-    {
-      "id": "072100e7-446b-5457-a479-750059b18ee0",
-      "date": "2026-12-20",
-      "title": "中国首次出台与外军联合训练法规",
-      "summary": "中国国家主席习近平签署《中外联合军事训练规定》，将于1月1日生效，这是中国首部规范与外军联合训练的法规。规定明确了联合演习从筹划、执行到后续各环节的职责与程序，旨在深化解放军国际合作并提升战备水平。该制度化举措影响地区安全秩序与军事外交走向，值得关注解放军对外军事合作机制的常态化进展。",
-      "url": "https://www.scmp.com/news/china/military/article/3378715/china-issues-first-rules-joint-military-training-foreign-forces",
-      "canonicalUrl": "https://www.scmp.com/news/china/military/article/3378715/china-issues-first-rules-joint-military-training-foreign-forces",
+      "id": "c9bd10db-6d48-5d0d-b050-18946b19ca2a",
+      "date": "2026-12-21",
+      "title": "福建舰舰载机配备鹰击-15超音速反舰导弹",
+      "summary": "据央视12月10日画面，J-15T舰载战斗机挂载YJ-15超音速反舰导弹，显示中国航母舰载机或已开始列装该型导弹。此举有望扩展解放军海军航母舰载机的远程反舰打击范围，增强反介入与区域拒止能力。潜在影响包括西太平洋海上力量平衡变化及地区安全风险上升，需关注后续部署规模与训练动态。",
+      "url": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
+      "canonicalUrl": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
       "source": "SCMP China",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
         "中国",
-        "军事外交",
-        "安全秩序"
+        "军事",
+        "中美关系"
       ],
-      "rank": 3,
-      "eventId": "c95d3f4b95dcc7bba42f8f3ebf2bdda0762f78e2",
+      "rank": 2,
+      "eventId": "e7601fc175286e459b0ff946fda1b7e5d59b30ae",
       "eventType": "unknown",
       "entities": [],
       "tickers": [],
@@ -387,14 +331,14 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "China issues first rules for joint military training with foreign forces",
-      "published": "2026-12-19T10:29:56Z",
+      "originalTitle": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile",
+      "published": "2026-12-19T14:00:10Z",
       "mergedSources": [
         "SCMP China"
       ],
       "relatedUrls": [],
       "primarySource": "SCMP China",
-      "selectionReason": "中国首次出台与外军联合训练法规，标志解放军对外军事合作制度化，影响地区安全秩序与军事外交。",
+      "selectionReason": "中国福建舰舰载机开始配备鹰击-15超音速反舰导弹，显著扩展解放军海军远程打击与反介入能力。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -403,29 +347,28 @@
         "china"
       ],
       "geopoliticsEventTypes": [
-        "geopolitics",
-        "policy"
+        "geopolitics"
       ],
-      "geopoliticsRuleScore": 5.5,
-      "createdAt": "2026-12-19T23:45:55Z"
+      "geopoliticsRuleScore": 4.0,
+      "createdAt": "2026-12-20T23:45:47Z"
     },
     {
-      "id": "d405e9f5-dbaa-5ca1-9b8e-95348d5dea89",
-      "date": "2026-12-20",
-      "title": "中国在秘鲁打通矿到港供应链直通通道",
-      "summary": "秘鲁钱凯港（Chancay）在习近平与秘鲁时任总统 Dina Boluarte 视频指令下开港，中远海运船舶驶入太平洋。秘鲁为全球第二大白银和锌生产国，其资源基础可为中资13亿美元钱凯港项目提供部分支撑，该项目属“一带一路”倡议。此举打通从矿山到港口的直通物流通道，强化中国关键矿产获取与拉美物流布局，具供应链与地缘经济意义。",
-      "url": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals",
-      "canonicalUrl": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals",
-      "source": "SCMP Global Economy",
+      "id": "c18bfe6b-b64f-5046-8f3d-ec8822393370",
+      "date": "2026-12-21",
+      "title": "日本提前修订安保与防卫战略",
+      "summary": "日本内阁周五批准新版《国家安全战略》《国家防卫战略》和《防卫力整备计划》，较原定2027年底提前一年完成修订。新战略强调提升远程打击能力的生存性、扩大无人系统运用，并具备支撑长期冲突的能力。此举或加剧中日安全紧张，并推动日本防务开支与军工需求上升，市场可关注相关防务产业链及地区地缘风险溢价。",
+      "url": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china",
+      "canonicalUrl": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china",
+      "source": "SCMP China",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
-        "中国",
-        "关键矿产",
-        "供应链"
+        "日本",
+        "军事",
+        "中国"
       ],
-      "rank": 4,
-      "eventId": "1929b658f49b1a6683b6e1d79e67cdca6855115d",
+      "rank": 3,
+      "eventId": "934e3b169cccce2a7567ba268eaa8612a1792cb7",
       "eventType": "unknown",
       "entities": [],
       "tickers": [],
@@ -439,14 +382,117 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "China’s mine-to-port supply chain in Peru opens direct channel for major minerals",
-      "published": "2026-12-19T22:00:09Z",
+      "originalTitle": "From missile subs to Pacific defence: how Japan’s military overhaul could challenge China",
+      "published": "2026-12-19T02:00:16Z",
       "mergedSources": [
-        "SCMP Global Economy"
+        "SCMP China"
       ],
       "relatedUrls": [],
-      "primarySource": "SCMP Global Economy",
-      "selectionReason": "中国在秘鲁打通矿到港供应链直通通道，强化关键矿产获取与拉美物流布局，具有供应链与地缘经济意义。",
+      "primarySource": "SCMP China",
+      "selectionReason": "日本提前一年修订安保与防卫战略，强化远程打击和无人系统，将加剧中日安全紧张。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [
+        "china",
+        "global"
+      ],
+      "geopoliticsEventTypes": [
+        "geopolitics"
+      ],
+      "geopoliticsRuleScore": 4.0,
+      "createdAt": "2026-12-20T23:45:47Z"
+    },
+    {
+      "id": "15a12926-881d-58ea-ba05-fe7ea58958e3",
+      "date": "2026-12-21",
+      "title": "特朗普政府改名安大略湖遭纽约地方政府起诉",
+      "summary": "纽约州北部两个地方政府起诉特朗普政府，反对其将安大略湖改名为“Lake America”，称此举“琐碎且违法”。特朗普于8月签署行政令，要求内政部在30天内完成改名，背景是其发起的对加贸易战升级。事件反映美加关系与政策摩擦加剧，可能影响双边贸易谈判氛围及跨境地区政策不确定性。",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "canonicalUrl": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "source": "The Guardian World",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "美国",
+        "贸易",
+        "地缘政治"
+      ],
+      "rank": 4,
+      "eventId": "a6481140cdf3237ebae67f9ba4293d2735a09e74",
+      "eventType": "unknown",
+      "entities": [],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 2.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 2.0,
+      "confidenceScore": 3.0,
+      "totalScore": 2.9,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "published": "2026-12-20T23:07:02Z",
+      "mergedSources": [
+        "The Guardian World"
+      ],
+      "relatedUrls": [],
+      "primarySource": "The Guardian World",
+      "selectionReason": "特朗普政府将安大略湖改名引发纽约地方政府诉讼，叠加美加贸易战，反映美国对外关系与政策摩擦升级。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [
+        "us"
+      ],
+      "geopoliticsEventTypes": [
+        "geopolitics",
+        "policy"
+      ],
+      "geopoliticsRuleScore": 5.5,
+      "createdAt": "2026-12-20T23:45:47Z"
+    },
+    {
+      "id": "7ad674e4-e0f0-55c0-aabf-705c0b9cf98b",
+      "date": "2026-12-21",
+      "title": "研究称疑似中国军用卫星与太空岩石碰撞后仍存续",
+      "summary": "西安交通大学研究人员称，疑似中国军用卫星Yaogan-50 02与太空岩石碰撞后仍存续，此前有报道称其已解体。研究估计碰撞发生在8月前后，卫星脱落62块小碎片，多来自外壳；美国太空军9月首次披露该事件。该事件涉及中美太空态势感知与军事航天安全，或引发对在轨卫星生存能力及太空碎片风险的关注。",
+      "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
+      "canonicalUrl": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
+      "source": "SCMP China",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "中美关系",
+        "太空安全"
+      ],
+      "rank": 5,
+      "eventId": "319095bb14ec09386b79aac150755a6f3f68a35a",
+      "eventType": "unknown",
+      "entities": [],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 2.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 2.0,
+      "confidenceScore": 3.0,
+      "totalScore": 2.9,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "Suspected Chinese spy satellite survived collision with space rock, study says",
+      "published": "2026-12-20T14:00:08Z",
+      "mergedSources": [
+        "SCMP China"
+      ],
+      "relatedUrls": [],
+      "primarySource": "SCMP China",
+      "selectionReason": "疑似中国军用卫星与太空岩石碰撞后仍存续，涉及中美太空态势感知与军事航天安全。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -456,64 +502,10 @@
         "us"
       ],
       "geopoliticsEventTypes": [
-        "supply_chain"
+        "geopolitics"
       ],
-      "geopoliticsRuleScore": 5.0,
-      "createdAt": "2026-12-19T23:45:55Z"
-    },
-    {
-      "id": "30e2fa89-3c44-5f74-875f-95a32ca28971",
-      "date": "2026-12-20",
-      "title": "日本央行年内第三次加息，创1989年以来最多",
-      "summary": "日本央行（BoJ）再次上调利率，为年内第三次加息，也是1989年以来加息次数最多的一年，背景是央行持续应对通胀控制问题。该政策动向影响全球套息交易规模、日元汇率走势及主要央行政策预期，需关注其对跨境资金流动和风险资产估值的潜在传导。",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceTier": "tier2",
-      "isPrimarySource": false,
-      "tags": [
-        "日本央行",
-        "货币政策",
-        "金融风险"
-      ],
-      "rank": 5,
-      "eventId": "c16495c164763ded2acd276389477f72534b0359",
-      "eventType": "unknown",
-      "entities": [
-        "Apple"
-      ],
-      "tickers": [],
-      "sourceCredibilityScore": 3.0,
-      "marketImpactScore": 2.0,
-      "noveltyScore": 4.0,
-      "timelinessScore": 5.0,
-      "entityImportanceScore": 3.0,
-      "confidenceScore": 3.0,
-      "totalScore": 3.05,
-      "whyItMatters": "",
-      "investmentImplication": "",
-      "riskNote": "",
-      "originalTitle": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "published": "2026-12-18T08:12:12Z",
-      "mergedSources": [
-        "BBC Business"
-      ],
-      "relatedUrls": [],
-      "primarySource": "BBC Business",
-      "selectionReason": "日本央行年内第三次加息并创1989年以来最多加息，影响全球套息交易、日元与主要央行政策预期。",
-      "promptVersion": "",
-      "modelUsed": "",
-      "rawPayloadHash": "",
-      "warnings": [],
-      "regions": [
-        "global"
-      ],
-      "geopoliticsEventTypes": [
-        "policy",
-        "macro"
-      ],
-      "geopoliticsRuleScore": 3.75,
-      "createdAt": "2026-12-19T23:45:55Z"
+      "geopoliticsRuleScore": 6.0,
+      "createdAt": "2026-12-20T23:45:47Z"
     }
   ]
 }

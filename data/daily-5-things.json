@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-19T23:45:55Z",
+  "exportedAt": "2026-12-20T23:45:47Z",
   "items": [
     {
-      "date": "2026-12-20",
-      "title": "Meta 巨型 AI 数据中心考验美国新许可法",
-      "summary": "Meta 在路易斯安那州农村规划的数据中心需配套七座燃气电厂，当地公用事业公司 Entergy 正寻求批准。此事凸显高耗能 AI 基础设施可能推高居民电费，并直接测试美国新许可法。投资者需关注 AI 算力扩张与电力供应链、监管审批及成本转嫁之间的张力，这可能影响数据中心建设节奏与相关公用事业资产回报。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "The Verge"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "AI 芯片“远程熔断”或成安全噩梦",
-      "summary": "美国政府正考虑强制要求 AI 芯片在进入黑名单地区时被远程禁用，安全专家与 $NVDA 英伟达均反对。若该政策落地，将重塑 AI 芯片出口合规、供应链追踪与客户信任机制，并可能增加芯片厂商的合规成本与地缘政治风险。投资者需评估其对英伟达等芯片股出口收入、估值倍数及全球 AI 基础设施部署的潜在影响。",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "source": "Wired"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Anthropic 主张放缓 AI 发展，华尔街押注加速",
-      "summary": "华尔街预计 Anthropic 可实现万亿美元级收入，但该公司与安全研究者、立法者正推动限制更强 AI 模型的发展速度。这一分歧反映头部模型公司在商业化加速与安全监管之间的博弈。投资者需关注 Anthropic 的收入预期是否依赖更快的模型迭代，以及潜在监管约束对其估值叙事、企业客户采用和竞争格局的影响。",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "date": "2026-12-21",
+      "title": "Anthropic限制AI研究：安全考量还是打压竞争对手？",
+      "summary": "Anthropic以安全为由限制外部研究，引发业界质疑其是否意在削弱竞争对手。投资者需关注：若该做法被解读为以安全之名行竞争之实，可能影响前沿模型竞争格局与监管叙事，并对其估值及行业地位产生直接影响。",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-20",
-      "title": "ChatGPT 的 Skydive 语音控制登陆 Windows",
-      "summary": "OpenAI 将 Skydive 语音控制模式从 macOS 扩展至 Windows 版 ChatGPT 桌面应用，并暂时向更低价套餐开放；该功能最初仅面向 Pro 套餐。此举是 OpenAI 扩大产品分发、提升付费转化的重要动作，可能利好订阅收入扩张。投资者需关注语音交互功能的用户采用率、套餐下放对 ARPU 的影响，以及桌面端竞争格局变化。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "date": "2026-12-21",
+      "title": "OpenAI宣称解决又一著名千禧年数学难题",
+      "summary": "OpenAI称已解决数学领域最棘手的开放问题之一，该难题困扰顶尖数学家数十年。若获验证，将成为OpenAI在推理与科学发现能力上的标志性突破，强化其技术护城河与商业化想象空间，投资者需关注验证进展及其对竞争格局的影响。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-20",
-      "title": "Anthropic 正成为科学自由的一大威胁",
-      "summary": "Hacker News 高热讨论叠加 TechCrunch 对 Anthropic 限制研究的质疑，显示其安全策略正引发开发者生态与竞争格局争议。该信号尚属社区弱信号，但值得投资者跟踪：若 Anthropic 的研究访问与使用限制趋严，可能影响开发者采用、开源生态合作及企业客户对其平台开放性的评价，进而影响其商业化扩张与估值叙事。",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "date": "2026-12-21",
+      "title": "实测OpenAI Skydive：iPhone上跨应用执行任务快得惊人",
+      "summary": "OpenAI桌面AI智能体实测可玩《Candy Crush》、回复TikTok私信并就Doc Martens鞋款砍价，速度惊人并省下20美元。这标志AI从聊天向代理执行的产品化拐点，投资者需关注其跨应用任务执行能力对软件生态与商业模式的潜在重塑。",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "source": "Wired"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "网站主呼吁屏蔽Anthropic爬虫流量",
+      "summary": "Hacker News高热讨论反映网站主对Anthropic爬虫与数据使用的抵制情绪。投资者需关注：若抵制扩大，可能推高训练数据获取成本并增加合规风险，进而影响大语言模型厂商的数据供应链与成本结构。",
+      "url": "https://github.com/LEXUGE/robotic",
       "source": "Hacker News"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "FAA举报人称AI仓促上线令空管人员困惑沮丧",
+      "summary": "美国联邦航空管理局一名空管人员称，AI工具SMART系统的“仓促整合”令同事“困惑且沮丧”。投资者需关注：AI在关键基础设施的仓促落地正引发监管与安全争议，提示企业级AI部署的合规与声誉风险。",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch"
     }
   ]
 }

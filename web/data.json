@@ -1,27 +1,81 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-20T23:45:47Z",
-  "dailyTheme": "今日主线是 OpenAI 在数学推理与 Agent 产品上的能力跃迁，同时 Anthropic 面临安全限制与数据爬取争议，AI 竞争正从模型能力延伸到合规与生态控制权。",
-  "geopoliticsTheme": "今日主线是中美科技与军事竞争同步升级：美国推进芯片出口管制，中国展示航母远程反舰能力，日本提前强化防卫战略，美加关系亦因贸易战与象征性政策摩擦升温。",
+  "exportedAt": "2026-12-21T23:46:16Z",
+  "dailyTheme": "今日主线是AI芯片出口管制升级与前沿模型竞争加速：美国收紧对华芯片出口，Anthropic与OpenAI密集推进新模型，华为算力替代方案成为供应链焦点。",
+  "geopoliticsTheme": "今日全球政经主线是中美科技与制度竞争同步升级：美国以芯片出口管制和国防预算博弈强化对华压制，中国则在能源进口与多边海洋治理上巩固战略空间；同时美国对古巴的军事施压增添区域安全不确定性。",
   "items": [
     {
-      "id": "76da7203-9c88-5a62-baed-20d56602bc4e",
-      "date": "2026-12-21",
-      "title": "Anthropic限制AI研究：安全考量还是打压竞争对手？",
-      "summary": "Anthropic以安全为由限制外部研究，引发业界质疑其是否意在削弱竞争对手。投资者需关注：若该做法被解读为以安全之名行竞争之实，可能影响前沿模型竞争格局与监管叙事，并对其估值及行业地位产生直接影响。",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "canonicalUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-      "source": "TechCrunch",
+      "id": "754a13fd-09bb-5033-85eb-1aa2cb7d54f9",
+      "date": "2026-12-22",
+      "title": "美参议院通过出口管制法案，英伟达对华销售承压",
+      "summary": "美国参议院通过出口管制立法，赋予国会监督先进芯片出口的权力，要求企业追踪芯片流向以打击走私，并施压盟友限制对华芯片制造设备销售，包括ASML的DUV浸没式光刻机。该法案预计周一提交众议院审议。投资者需关注：英伟达中国收入预期面临直接收紧风险，ASML设备出口亦受波及，AI芯片供应链政策不确定性上升。",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "canonicalUrl": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "source": "The Guardian World",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "英伟达",
+        "芯片供应链",
+        "出口管制"
+      ],
+      "rank": 1,
+      "eventId": "3d8ef78a00ea9fdb69112f9d9ea64be25e8814a3",
+      "eventType": "capex",
+      "entities": [
+        "NVIDIA"
+      ],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 5.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 3.0,
+      "confidenceScore": 3.0,
+      "totalScore": 4.1,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "US Senate passes export-control bill amid Nvidia concerns",
+      "published": "2026-12-21T00:19:42Z",
+      "mergedSources": [
+        "The Guardian World"
+      ],
+      "relatedUrls": [],
+      "primarySource": "The Guardian World",
+      "selectionReason": "美国参议院通过芯片出口管制法案，直接收紧英伟达对华销售并波及ASML设备出口，是改变AI芯片供应链与英伟达中国收入预期的重大政策变量。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [
+        "china",
+        "us"
+      ],
+      "geopoliticsEventTypes": [
+        "policy"
+      ],
+      "geopoliticsRuleScore": 5.5,
+      "createdAt": "2026-12-21T23:46:16Z"
+    },
+    {
+      "id": "d22d5f2e-403a-52f4-81fe-21cf17496a51",
+      "date": "2026-12-22",
+      "title": "Anthropic发布新模型，限制AI研究用途引争议",
+      "summary": "Anthropic推出Claude Opus 5.6与Claude Sonnet 5.6，定位为面向日常编程与专业工作的更智能模型。但更受关注的是，该公司正限制模型协助更多类型的AI研究。投资者需关注：头部实验室对研究生态收紧的战略信号，可能影响前沿模型竞争格局与开发者生态，并引发关于AI研究开放性的行业讨论。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "canonicalUrl": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
         "Anthropic",
-        "竞争格局",
-        "AI安全"
+        "大模型",
+        "竞争格局"
       ],
-      "rank": 1,
-      "eventId": "aa9e12a8db37552a571dff56edfdeb03c8417422",
-      "eventType": "unknown",
+      "rank": 2,
+      "eventId": "3ae9edafa4bb5b0272756542aa3ecc277b8e486b",
+      "eventType": "model_release",
       "entities": [
         "Anthropic"
       ],
@@ -36,63 +90,14 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "published": "2026-12-19T20:05:57Z",
-      "mergedSources": [
-        "TechCrunch"
-      ],
-      "relatedUrls": [],
-      "primarySource": "TechCrunch",
-      "selectionReason": "Anthropic 被质疑以安全为名限制外部研究，可能改变前沿模型竞争与监管叙事，直接影响其估值与行业格局。",
-      "promptVersion": "",
-      "modelUsed": "",
-      "rawPayloadHash": "",
-      "warnings": [],
-      "regions": [],
-      "geopoliticsEventTypes": [],
-      "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-20T23:45:47Z"
-    },
-    {
-      "id": "9a0ef807-f62f-54a8-aac3-5c270696f538",
-      "date": "2026-12-21",
-      "title": "OpenAI宣称解决又一著名千禧年数学难题",
-      "summary": "OpenAI称已解决数学领域最棘手的开放问题之一，该难题困扰顶尖数学家数十年。若获验证，将成为OpenAI在推理与科学发现能力上的标志性突破，强化其技术护城河与商业化想象空间，投资者需关注验证进展及其对竞争格局的影响。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "canonicalUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge",
-      "sourceTier": "tier2",
-      "isPrimarySource": false,
-      "tags": [
-        "OpenAI",
-        "技术突破",
-        "数学推理"
-      ],
-      "rank": 2,
-      "eventId": "545becd5e76bc1ebb01f102b7d4a812d84057a60",
-      "eventType": "unknown",
-      "entities": [
-        "OpenAI"
-      ],
-      "tickers": [],
-      "sourceCredibilityScore": 3.0,
-      "marketImpactScore": 3.0,
-      "noveltyScore": 4.0,
-      "timelinessScore": 5.0,
-      "entityImportanceScore": 3.0,
-      "confidenceScore": 3.0,
-      "totalScore": 3.4,
-      "whyItMatters": "",
-      "investmentImplication": "",
-      "riskNote": "",
-      "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "published": "2026-12-20T11:59:15Z",
+      "originalTitle": "Anthropic debuts new models with controversial restrictions on AI research",
+      "published": "2026-12-21T19:00:00Z",
       "mergedSources": [
         "The Verge"
       ],
       "relatedUrls": [],
       "primarySource": "The Verge",
-      "selectionReason": "若获验证，将是 OpenAI 在推理与科学发现能力上的标志性突破，强化其技术护城河与商业化想象空间。",
+      "selectionReason": "Anthropic同时发布Claude Opus 5.6与Sonnet 5.6并限制模型用于AI研究，既影响前沿模型竞争格局，也释放出头部实验室对研究生态收紧的战略信号。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -100,26 +105,26 @@
       "regions": [],
       "geopoliticsEventTypes": [],
       "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-20T23:45:47Z"
+      "createdAt": "2026-12-21T23:46:16Z"
     },
     {
-      "id": "2fad1e43-a55a-5934-9b47-617fb4f8ee3d",
-      "date": "2026-12-21",
-      "title": "实测OpenAI Skydive：iPhone上跨应用执行任务快得惊人",
-      "summary": "OpenAI桌面AI智能体实测可玩《Candy Crush》、回复TikTok私信并就Doc Martens鞋款砍价，速度惊人并省下20美元。这标志AI从聊天向代理执行的产品化拐点，投资者需关注其跨应用任务执行能力对软件生态与商业模式的潜在重塑。",
-      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "canonicalUrl": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
-      "source": "Wired",
+      "id": "3a50460d-dc18-5e19-84e6-a729796335fd",
+      "date": "2026-12-22",
+      "title": "OpenAI为未发布强模型GPT-Ada招募合作伙伴",
+      "summary": "OpenAI正招募合作方对未发布的强模型GPT-Ada进行测试。投资者需关注：这预示下一代旗舰产品进入外部测试阶段，是判断OpenAI商业化节奏、产品迭代速度与算力需求的关键前瞻信号，也可能影响其与竞争对手的模型能力对比预期。",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "canonicalUrl": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "source": "TechCrunch",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
         "OpenAI",
-        "AI Agent",
+        "大模型",
         "产品发布"
       ],
       "rank": 3,
-      "eventId": "ea4826a9b62f62a1efc30b7d076fcd13a1abb563",
-      "eventType": "unknown",
+      "eventId": "eaa4c0dca80d1816595c950025414bf28716e8a6",
+      "eventType": "model_release",
       "entities": [
         "OpenAI"
       ],
@@ -134,14 +139,64 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "published": "2026-12-20T10:30:00Z",
+      "originalTitle": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "published": "2026-12-21T18:05:35Z",
+      "mergedSources": [
+        "TechCrunch"
+      ],
+      "relatedUrls": [],
+      "primarySource": "TechCrunch",
+      "selectionReason": "OpenAI为未发布的强模型GPT-Ada招募合作方，预示下一代旗舰产品进入外部测试阶段，是判断其商业化节奏与算力需求的关键前瞻信号。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [],
+      "geopoliticsEventTypes": [],
+      "geopoliticsRuleScore": 0.0,
+      "createdAt": "2026-12-21T23:46:16Z"
+    },
+    {
+      "id": "78ccf17c-abad-5a96-8e85-b07e24e6ebbd",
+      "date": "2026-12-22",
+      "title": "华为Atlas 950对标英伟达，配套自研AI模型",
+      "summary": "华为Atlas 950是中国在AI算力竞赛中追赶英伟达的最新尝试，并配套开发了定制AI模型以帮助企业使用该平台。投资者需关注：若该方案形成可用替代，将重塑中国AI算力供应链与全球芯片竞争格局，对英伟达在华市场份额及国产算力产业链预期构成重要变量。",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "canonicalUrl": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950",
+      "source": "Wired",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "华为",
+        "算力",
+        "竞争格局"
+      ],
+      "rank": 4,
+      "eventId": "732574e92474f9c873dacc07cb1095789132bb5d",
+      "eventType": "model_release",
+      "entities": [
+        "NVIDIA",
+        "Huawei"
+      ],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 3.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 4.0,
+      "confidenceScore": 3.0,
+      "totalScore": 3.55,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "published": "2026-12-21T10:45:00Z",
       "mergedSources": [
         "Wired"
       ],
       "relatedUrls": [],
       "primarySource": "Wired",
-      "selectionReason": "OpenAI 桌面/手机端 agent 的实测显示其已能跨应用执行任务，标志 AI 从聊天向代理执行的产品化拐点。",
+      "selectionReason": "华为Atlas 950搭配自研AI模型对标英伟达，若形成可用替代方案将重塑中国AI算力供应链与全球芯片竞争格局。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -149,95 +204,48 @@
       "regions": [],
       "geopoliticsEventTypes": [],
       "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-20T23:45:47Z"
+      "createdAt": "2026-12-21T23:46:16Z"
     },
     {
-      "id": "eb7125c5-dd1e-55cf-8f62-a91f7f2061b3",
-      "date": "2026-12-21",
-      "title": "网站主呼吁屏蔽Anthropic爬虫流量",
-      "summary": "Hacker News高热讨论反映网站主对Anthropic爬虫与数据使用的抵制情绪。投资者需关注：若抵制扩大，可能推高训练数据获取成本并增加合规风险，进而影响大语言模型厂商的数据供应链与成本结构。",
-      "url": "https://github.com/LEXUGE/robotic",
-      "canonicalUrl": "https://github.com/LEXUGE/robotic",
-      "source": "Hacker News",
-      "sourceTier": "tier3",
-      "isPrimarySource": false,
-      "tags": [
-        "Anthropic",
-        "数据合规",
-        "社区趋势"
-      ],
-      "rank": 4,
-      "eventId": "6bf404be6fed421f6c35feadd986c28c0624d36d",
-      "eventType": "unknown",
-      "entities": [
-        "Anthropic"
-      ],
-      "tickers": [],
-      "sourceCredibilityScore": 2.0,
-      "marketImpactScore": 3.0,
-      "noveltyScore": 4.0,
-      "timelinessScore": 5.0,
-      "entityImportanceScore": 3.0,
-      "confidenceScore": 2.0,
-      "totalScore": 3.2,
-      "whyItMatters": "",
-      "investmentImplication": "",
-      "riskNote": "",
-      "originalTitle": "Block Anthropic traffic from your websites",
-      "published": "2026-12-20T12:37:23Z",
-      "mergedSources": [
-        "Hacker News"
-      ],
-      "relatedUrls": [],
-      "primarySource": "Hacker News",
-      "selectionReason": "HN 高热度讨论反映网站主对 Anthropic 爬虫与数据使用的抵制情绪，可能影响训练数据获取成本与合规风险。",
-      "promptVersion": "",
-      "modelUsed": "",
-      "rawPayloadHash": "",
-      "warnings": [],
-      "regions": [],
-      "geopoliticsEventTypes": [],
-      "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-20T23:45:47Z"
-    },
-    {
-      "id": "9ee850c1-2726-57ac-8e53-42a3c7678f47",
-      "date": "2026-12-21",
-      "title": "FAA举报人称AI仓促上线令空管人员困惑沮丧",
-      "summary": "美国联邦航空管理局一名空管人员称，AI工具SMART系统的“仓促整合”令同事“困惑且沮丧”。投资者需关注：AI在关键基础设施的仓促落地正引发监管与安全争议，提示企业级AI部署的合规与声誉风险。",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "canonicalUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "id": "66035bac-bb07-52aa-b332-a1213ac7f35a",
+      "date": "2026-12-22",
+      "title": "微软CEO批评AI实验室制造并变现网络安全危机",
+      "summary": "微软CEO Satya Nadella在个人博客撰文，批评AI实验室不仅制造了网络安全危机，还从中获利。投资者需关注：这反映大型科技公司与前沿AI实验室在安全责任与商业利益上的分歧，可能影响监管走向与行业合作，并加大AI安全合规成本的不确定性。",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "canonicalUrl": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
       "source": "TechCrunch",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
-        "AI监管",
-        "企业AI",
-        "安全风险"
+        "微软",
+        "AI安全",
+        "大厂动态"
       ],
       "rank": 5,
-      "eventId": "db3842156396b615935ce90f60e7d6544cbf441d",
+      "eventId": "492832cb324edc32c07f3a0e78a1b5617828ff0f",
       "eventType": "unknown",
-      "entities": [],
+      "entities": [
+        "Microsoft"
+      ],
       "tickers": [],
       "sourceCredibilityScore": 3.0,
-      "marketImpactScore": 2.0,
+      "marketImpactScore": 3.0,
       "noveltyScore": 4.0,
       "timelinessScore": 5.0,
-      "entityImportanceScore": 2.0,
+      "entityImportanceScore": 3.0,
       "confidenceScore": 3.0,
-      "totalScore": 2.9,
+      "totalScore": 3.4,
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "published": "2026-12-19T20:43:28Z",
+      "originalTitle": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "published": "2026-12-21T21:55:48Z",
       "mergedSources": [
         "TechCrunch"
       ],
       "relatedUrls": [],
       "primarySource": "TechCrunch",
-      "selectionReason": "AI 在关键基础设施的仓促落地引发监管与安全争议，提示企业级 AI 部署的合规与声誉风险。",
+      "selectionReason": "微软CEO公开批评AI实验室制造并变现网络安全危机，反映大厂与前沿实验室在安全责任与商业利益上的分歧，可能影响监管与行业合作走向。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -245,27 +253,137 @@
       "regions": [],
       "geopoliticsEventTypes": [],
       "geopoliticsRuleScore": 0.0,
-      "createdAt": "2026-12-20T23:45:47Z"
+      "createdAt": "2026-12-21T23:46:16Z"
     }
   ],
   "geopoliticsItems": [
     {
-      "id": "a85fb128-ecf8-5a61-ac45-f1747ca38331",
-      "date": "2026-12-21",
-      "title": "美参议院通过新芯片出口管制法案",
-      "summary": "美国参议院通过新的芯片出口管制法案，众议院可能于周一审议。该法案进一步收紧对华半导体出口限制，涉及美国立法机构与半导体产业链。若最终成法，可能加剧中美科技摩擦，并冲击全球半导体供应链与相关企业营收预期，市场需关注众议院表决进度及后续实施细则。",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "canonicalUrl": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
-      "source": "TechCrunch",
+      "id": "a46df494-e940-590e-92c5-1be5b1ee3f08",
+      "date": "2026-12-22",
+      "title": "美国国会通过全面芯片出口管制法案，待特朗普签署",
+      "summary": "美国国会通过《2026年出口管制现代化法案》，众议院一致通过，法案已送交总统特朗普签署。该法案将收紧对华先进芯片出口管制，并要求盟友对齐相关限制。事件发生在围绕Nvidia及芯片转运至中国指控的紧张局势升级之际。若签署生效，将进一步限制中国获取先进半导体，影响全球芯片供应链及中美科技竞争格局。",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+      "canonicalUrl": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+      "source": "SCMP China",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
         "中美关系",
         "出口管制",
-        "供应链"
+        "半导体"
       ],
       "rank": 1,
-      "eventId": "bf6839663c61665bc2191f8b3618f8dd0eb3190a",
+      "eventId": "e15f5821a1fc57973154661aadeff2403a787283",
+      "eventType": "unknown",
+      "entities": [
+        "NVIDIA"
+      ],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 3.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 3.0,
+      "confidenceScore": 3.0,
+      "totalScore": 3.4,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
+      "published": "2026-12-21T22:41:37Z",
+      "mergedSources": [
+        "SCMP China"
+      ],
+      "relatedUrls": [],
+      "primarySource": "SCMP China",
+      "selectionReason": "美国国会通过全面芯片出口管制法案并送交特朗普签署，直接升级对华半导体限制，是中美科技竞争与供应链安全的核心事件。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [
+        "china",
+        "us"
+      ],
+      "geopoliticsEventTypes": [
+        "geopolitics",
+        "policy"
+      ],
+      "geopoliticsRuleScore": 7.5,
+      "createdAt": "2026-12-21T23:46:16Z"
+    },
+    {
+      "id": "ecd89578-ba30-5098-be78-f665b6225fc9",
+      "date": "2026-12-22",
+      "title": "美参议院否决1.15万亿美元国防授权法案，或打破65年惯例",
+      "summary": "美国参议院以56比42否决推进1.15万亿美元《国防授权法案》（NDAA）的动议，该法案在本届国会几乎确定夭折，为65年来首次。法案因围绕伊朗战争资金的党派僵局而受阻，此前已多次遭拒。其失败将影响美军人员薪资发放及涉华条款，反映美国财政与安全政策重大变化，并可能加剧国防预算不确定性。",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378905/us-senate-fails-pass-defence-policy-budget-set-break-65-year-streak",
+      "canonicalUrl": "https://www.scmp.com/news/china/diplomacy/article/3378905/us-senate-fails-pass-defence-policy-budget-set-break-65-year-streak",
+      "source": "SCMP China",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "美国政策",
+        "国防预算",
+        "中美关系"
+      ],
+      "rank": 2,
+      "eventId": "4bf3faa9ab1fd4f0957407b854a3355695b711d9",
+      "eventType": "funding",
+      "entities": [],
+      "tickers": [],
+      "sourceCredibilityScore": 3.0,
+      "marketImpactScore": 2.0,
+      "noveltyScore": 4.0,
+      "timelinessScore": 5.0,
+      "entityImportanceScore": 2.0,
+      "confidenceScore": 3.0,
+      "totalScore": 2.9,
+      "whyItMatters": "",
+      "investmentImplication": "",
+      "riskNote": "",
+      "originalTitle": "US Senate fails to pass defence policy budget, set to break 65-year streak",
+      "published": "2026-12-21T21:24:38Z",
+      "mergedSources": [
+        "SCMP China"
+      ],
+      "relatedUrls": [],
+      "primarySource": "SCMP China",
+      "selectionReason": "美国参议院否决1.15万亿美元国防授权法案，打破65年惯例，影响军费、军人薪资及涉华条款，是美国重大财政与安全政策变化。",
+      "promptVersion": "",
+      "modelUsed": "",
+      "rawPayloadHash": "",
+      "warnings": [],
+      "regions": [
+        "china",
+        "us",
+        "global"
+      ],
+      "geopoliticsEventTypes": [
+        "geopolitics",
+        "policy"
+      ],
+      "geopoliticsRuleScore": 7.5,
+      "createdAt": "2026-12-21T23:46:16Z"
+    },
+    {
+      "id": "d894d7b1-074e-52f8-bff0-ca29fe0b638d",
+      "date": "2026-12-22",
+      "title": "美国升级对古巴威胁并增派部队，引发突袭担忧",
+      "summary": "美国在实施新制裁的同时加强对古巴军事姿态，向关塔那摩湾增派包括海军陆战队在内的数百名士兵进行训练。批评者担忧，特朗普可能在假期期间下令对古巴发动类似1月针对委内瑞拉马杜罗的突袭行动，以推翻古巴政府。此举加剧地区安全紧张，涉及全球安全秩序与地缘政治风险。",
+      "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+      "canonicalUrl": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+      "source": "The Guardian World",
+      "sourceTier": "tier2",
+      "isPrimarySource": false,
+      "tags": [
+        "美国",
+        "古巴",
+        "军事风险",
+        "制裁"
+      ],
+      "rank": 3,
+      "eventId": "6050936d3d3cff5fd8921d8f27d6ad525ec54afa",
       "eventType": "unknown",
       "entities": [],
       "tickers": [],
@@ -279,14 +397,14 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "US Senate passes new chip export controls",
-      "published": "2026-12-20T21:05:06Z",
+      "originalTitle": "Escalating US threats against Cuba raise fears of surprise attack",
+      "published": "2026-12-21T10:00:31Z",
       "mergedSources": [
-        "TechCrunch"
+        "The Guardian World"
       ],
       "relatedUrls": [],
-      "primarySource": "TechCrunch",
-      "selectionReason": "美国参议院通过新的芯片出口管制法案，直接升级对华科技遏制并可能冲击全球半导体供应链。",
+      "primarySource": "The Guardian World",
+      "selectionReason": "美国对古巴军事姿态升级并增派部队至关塔那摩，叠加新制裁，存在突发军事行动风险，涉及全球安全秩序。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -295,29 +413,29 @@
         "us"
       ],
       "geopoliticsEventTypes": [
-        "geopolitics",
-        "policy"
+        "geopolitics"
       ],
-      "geopoliticsRuleScore": 5.5,
-      "createdAt": "2026-12-20T23:45:47Z"
+      "geopoliticsRuleScore": 4.0,
+      "createdAt": "2026-12-21T23:46:16Z"
     },
     {
-      "id": "c9bd10db-6d48-5d0d-b050-18946b19ca2a",
-      "date": "2026-12-21",
-      "title": "福建舰舰载机配备鹰击-15超音速反舰导弹",
-      "summary": "据央视12月10日画面，J-15T舰载战斗机挂载YJ-15超音速反舰导弹，显示中国航母舰载机或已开始列装该型导弹。此举有望扩展解放军海军航母舰载机的远程反舰打击范围，增强反介入与区域拒止能力。潜在影响包括西太平洋海上力量平衡变化及地区安全风险上升，需关注后续部署规模与训练动态。",
-      "url": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
-      "canonicalUrl": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
-      "source": "SCMP China",
+      "id": "f252ab1a-bb3b-5af8-aa4d-2b23abd80aa1",
+      "date": "2026-12-22",
+      "title": "中国11月自海湾原油进口创年内新高，沙特供应增59.5%",
+      "summary": "中国海关数据显示，11月中国自波斯湾七个国家（不含伊朗）的原油进口环比增长近29%至2534万吨，创年内月度新高，为连续第五个月增长；沙特供应增长59.5%。作为全球最大原油进口国，中国在伊朗战争推高全球油价数月后加速补充国内库存。该趋势反映能源补库需求与中东供应格局变化，对油价和供应链有直接影响。",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378804/chinas-oil-imports-gulf-hit-year-high-saudi-shipments-595",
+      "canonicalUrl": "https://www.scmp.com/economy/china-economy/article/3378804/chinas-oil-imports-gulf-hit-year-high-saudi-shipments-595",
+      "source": "SCMP Global Economy",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
         "中国",
-        "军事",
-        "中美关系"
+        "能源",
+        "供应链",
+        "中东"
       ],
-      "rank": 2,
-      "eventId": "e7601fc175286e459b0ff946fda1b7e5d59b30ae",
+      "rank": 4,
+      "eventId": "f3fbe19b08ed2ce5bc852932bd4c4451c81c09ef",
       "eventType": "unknown",
       "entities": [],
       "tickers": [],
@@ -331,65 +449,14 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile",
-      "published": "2026-12-19T14:00:10Z",
+      "originalTitle": "China’s oil imports from Gulf hit year high, with Saudi shipments up 59.5%",
+      "published": "2026-12-21T05:00:11Z",
       "mergedSources": [
-        "SCMP China"
+        "SCMP Global Economy"
       ],
       "relatedUrls": [],
-      "primarySource": "SCMP China",
-      "selectionReason": "中国福建舰舰载机开始配备鹰击-15超音速反舰导弹，显著扩展解放军海军远程打击与反介入能力。",
-      "promptVersion": "",
-      "modelUsed": "",
-      "rawPayloadHash": "",
-      "warnings": [],
-      "regions": [
-        "china"
-      ],
-      "geopoliticsEventTypes": [
-        "geopolitics"
-      ],
-      "geopoliticsRuleScore": 4.0,
-      "createdAt": "2026-12-20T23:45:47Z"
-    },
-    {
-      "id": "c18bfe6b-b64f-5046-8f3d-ec8822393370",
-      "date": "2026-12-21",
-      "title": "日本提前修订安保与防卫战略",
-      "summary": "日本内阁周五批准新版《国家安全战略》《国家防卫战略》和《防卫力整备计划》，较原定2027年底提前一年完成修订。新战略强调提升远程打击能力的生存性、扩大无人系统运用，并具备支撑长期冲突的能力。此举或加剧中日安全紧张，并推动日本防务开支与军工需求上升，市场可关注相关防务产业链及地区地缘风险溢价。",
-      "url": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china",
-      "canonicalUrl": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china",
-      "source": "SCMP China",
-      "sourceTier": "tier2",
-      "isPrimarySource": false,
-      "tags": [
-        "日本",
-        "军事",
-        "中国"
-      ],
-      "rank": 3,
-      "eventId": "934e3b169cccce2a7567ba268eaa8612a1792cb7",
-      "eventType": "unknown",
-      "entities": [],
-      "tickers": [],
-      "sourceCredibilityScore": 3.0,
-      "marketImpactScore": 2.0,
-      "noveltyScore": 4.0,
-      "timelinessScore": 5.0,
-      "entityImportanceScore": 2.0,
-      "confidenceScore": 3.0,
-      "totalScore": 2.9,
-      "whyItMatters": "",
-      "investmentImplication": "",
-      "riskNote": "",
-      "originalTitle": "From missile subs to Pacific defence: how Japan’s military overhaul could challenge China",
-      "published": "2026-12-19T02:00:16Z",
-      "mergedSources": [
-        "SCMP China"
-      ],
-      "relatedUrls": [],
-      "primarySource": "SCMP China",
-      "selectionReason": "日本提前一年修订安保与防卫战略，强化远程打击和无人系统，将加剧中日安全紧张。",
+      "primarySource": "SCMP Global Economy",
+      "selectionReason": "中国11月自海湾原油进口创年内新高、沙特供应大增，反映能源补库与中东供应格局变化，对油价和供应链有直接影响。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -399,79 +466,29 @@
         "global"
       ],
       "geopoliticsEventTypes": [
-        "geopolitics"
-      ],
-      "geopoliticsRuleScore": 4.0,
-      "createdAt": "2026-12-20T23:45:47Z"
-    },
-    {
-      "id": "15a12926-881d-58ea-ba05-fe7ea58958e3",
-      "date": "2026-12-21",
-      "title": "特朗普政府改名安大略湖遭纽约地方政府起诉",
-      "summary": "纽约州北部两个地方政府起诉特朗普政府，反对其将安大略湖改名为“Lake America”，称此举“琐碎且违法”。特朗普于8月签署行政令，要求内政部在30天内完成改名，背景是其发起的对加贸易战升级。事件反映美加关系与政策摩擦加剧，可能影响双边贸易谈判氛围及跨境地区政策不确定性。",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-      "canonicalUrl": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-      "source": "The Guardian World",
-      "sourceTier": "tier2",
-      "isPrimarySource": false,
-      "tags": [
-        "美国",
-        "贸易",
-        "地缘政治"
-      ],
-      "rank": 4,
-      "eventId": "a6481140cdf3237ebae67f9ba4293d2735a09e74",
-      "eventType": "unknown",
-      "entities": [],
-      "tickers": [],
-      "sourceCredibilityScore": 3.0,
-      "marketImpactScore": 2.0,
-      "noveltyScore": 4.0,
-      "timelinessScore": 5.0,
-      "entityImportanceScore": 2.0,
-      "confidenceScore": 3.0,
-      "totalScore": 2.9,
-      "whyItMatters": "",
-      "investmentImplication": "",
-      "riskNote": "",
-      "originalTitle": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-      "published": "2026-12-20T23:07:02Z",
-      "mergedSources": [
-        "The Guardian World"
-      ],
-      "relatedUrls": [],
-      "primarySource": "The Guardian World",
-      "selectionReason": "特朗普政府将安大略湖改名引发纽约地方政府诉讼，叠加美加贸易战，反映美国对外关系与政策摩擦升级。",
-      "promptVersion": "",
-      "modelUsed": "",
-      "rawPayloadHash": "",
-      "warnings": [],
-      "regions": [
-        "us"
-      ],
-      "geopoliticsEventTypes": [
         "geopolitics",
-        "policy"
+        "supply_chain"
       ],
-      "geopoliticsRuleScore": 5.5,
-      "createdAt": "2026-12-20T23:45:47Z"
+      "geopoliticsRuleScore": 5.0,
+      "createdAt": "2026-12-21T23:46:16Z"
     },
     {
-      "id": "7ad674e4-e0f0-55c0-aabf-705c0b9cf98b",
-      "date": "2026-12-21",
-      "title": "研究称疑似中国军用卫星与太空岩石碰撞后仍存续",
-      "summary": "西安交通大学研究人员称，疑似中国军用卫星Yaogan-50 02与太空岩石碰撞后仍存续，此前有报道称其已解体。研究估计碰撞发生在8月前后，卫星脱落62块小碎片，多来自外壳；美国太空军9月首次披露该事件。该事件涉及中美太空态势感知与军事航天安全，或引发对在轨卫星生存能力及太空碎片风险的关注。",
-      "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
-      "canonicalUrl": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
+      "id": "f9c8b627-999d-512c-a5bf-5ac4412b5da3",
+      "date": "2026-12-22",
+      "title": "中国智库指责美方支持智利与比利时秘密谈判争夺公海条约秘书处",
+      "summary": "中国自然资源部下属中国海洋事务研究所发布报告，指责智利与比利时通过“秘密谈判”达成联合提案，争夺《公海条约》秘书处主办权，并称该提案“几乎等同于公开宣示”。此举强化北京对美国支持竞标方案的批评，该方案与中国厦门竞争。事件反映中美在多边海洋治理机构中的竞争升温。",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378909/chinese-state-think-tank-accuses-us-backed-rivals-secret-talks-over-high-seas-treaty",
+      "canonicalUrl": "https://www.scmp.com/news/china/diplomacy/article/3378909/chinese-state-think-tank-accuses-us-backed-rivals-secret-talks-over-high-seas-treaty",
       "source": "SCMP China",
       "sourceTier": "tier2",
       "isPrimarySource": false,
       "tags": [
         "中美关系",
-        "太空安全"
+        "海洋治理",
+        "多边外交"
       ],
       "rank": 5,
-      "eventId": "319095bb14ec09386b79aac150755a6f3f68a35a",
+      "eventId": "7eb78aa43051a64c108bbcb08d42c04b11ab895f",
       "eventType": "unknown",
       "entities": [],
       "tickers": [],
@@ -485,14 +502,14 @@
       "whyItMatters": "",
       "investmentImplication": "",
       "riskNote": "",
-      "originalTitle": "Suspected Chinese spy satellite survived collision with space rock, study says",
-      "published": "2026-12-20T14:00:08Z",
+      "originalTitle": "Chinese state think tank accuses US-backed rivals of secret talks over High Seas Treaty",
+      "published": "2026-12-21T22:42:02Z",
       "mergedSources": [
         "SCMP China"
       ],
       "relatedUrls": [],
       "primarySource": "SCMP China",
-      "selectionReason": "疑似中国军用卫星与太空岩石碰撞后仍存续，涉及中美太空态势感知与军事航天安全。",
+      "selectionReason": "中国智库指责美方支持智利与比利时秘密谈判争夺《公海条约》秘书处，中美在多边海洋治理机构的竞争升温。",
       "promptVersion": "",
       "modelUsed": "",
       "rawPayloadHash": "",
@@ -505,7 +522,7 @@
         "geopolitics"
       ],
       "geopoliticsRuleScore": 6.0,
-      "createdAt": "2026-12-20T23:45:47Z"
+      "createdAt": "2026-12-21T23:46:16Z"
     }
   ]
 }

@@ -1,40 +1,40 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-20T23:45:47Z",
+  "exportedAt": "2026-12-21T23:46:16Z",
   "items": [
     {
-      "date": "2026-12-21",
-      "title": "Anthropic限制AI研究：安全考量还是打压竞争对手？",
-      "summary": "Anthropic以安全为由限制外部研究，引发业界质疑其是否意在削弱竞争对手。投资者需关注：若该做法被解读为以安全之名行竞争之实，可能影响前沿模型竞争格局与监管叙事，并对其估值及行业地位产生直接影响。",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch"
+      "date": "2026-12-22",
+      "title": "美参议院通过出口管制法案，英伟达对华销售承压",
+      "summary": "美国参议院通过出口管制立法，赋予国会监督先进芯片出口的权力，要求企业追踪芯片流向以打击走私，并施压盟友限制对华芯片制造设备销售，包括ASML的DUV浸没式光刻机。该法案预计周一提交众议院审议。投资者需关注：英伟达中国收入预期面临直接收紧风险，ASML设备出口亦受波及，AI芯片供应链政策不确定性上升。",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "source": "The Guardian World"
     },
     {
-      "date": "2026-12-21",
-      "title": "OpenAI宣称解决又一著名千禧年数学难题",
-      "summary": "OpenAI称已解决数学领域最棘手的开放问题之一，该难题困扰顶尖数学家数十年。若获验证，将成为OpenAI在推理与科学发现能力上的标志性突破，强化其技术护城河与商业化想象空间，投资者需关注验证进展及其对竞争格局的影响。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "date": "2026-12-22",
+      "title": "Anthropic发布新模型，限制AI研究用途引争议",
+      "summary": "Anthropic推出Claude Opus 5.6与Claude Sonnet 5.6，定位为面向日常编程与专业工作的更智能模型。但更受关注的是，该公司正限制模型协助更多类型的AI研究。投资者需关注：头部实验室对研究生态收紧的战略信号，可能影响前沿模型竞争格局与开发者生态，并引发关于AI研究开放性的行业讨论。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-21",
-      "title": "实测OpenAI Skydive：iPhone上跨应用执行任务快得惊人",
-      "summary": "OpenAI桌面AI智能体实测可玩《Candy Crush》、回复TikTok私信并就Doc Martens鞋款砍价，速度惊人并省下20美元。这标志AI从聊天向代理执行的产品化拐点，投资者需关注其跨应用任务执行能力对软件生态与商业模式的潜在重塑。",
-      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "date": "2026-12-22",
+      "title": "OpenAI为未发布强模型GPT-Ada招募合作伙伴",
+      "summary": "OpenAI正招募合作方对未发布的强模型GPT-Ada进行测试。投资者需关注：这预示下一代旗舰产品进入外部测试阶段，是判断OpenAI商业化节奏、产品迭代速度与算力需求的关键前瞻信号，也可能影响其与竞争对手的模型能力对比预期。",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "华为Atlas 950对标英伟达，配套自研AI模型",
+      "summary": "华为Atlas 950是中国在AI算力竞赛中追赶英伟达的最新尝试，并配套开发了定制AI模型以帮助企业使用该平台。投资者需关注：若该方案形成可用替代，将重塑中国AI算力供应链与全球芯片竞争格局，对英伟达在华市场份额及国产算力产业链预期构成重要变量。",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
       "source": "Wired"
     },
     {
-      "date": "2026-12-21",
-      "title": "网站主呼吁屏蔽Anthropic爬虫流量",
-      "summary": "Hacker News高热讨论反映网站主对Anthropic爬虫与数据使用的抵制情绪。投资者需关注：若抵制扩大，可能推高训练数据获取成本并增加合规风险，进而影响大语言模型厂商的数据供应链与成本结构。",
-      "url": "https://github.com/LEXUGE/robotic",
-      "source": "Hacker News"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "FAA举报人称AI仓促上线令空管人员困惑沮丧",
-      "summary": "美国联邦航空管理局一名空管人员称，AI工具SMART系统的“仓促整合”令同事“困惑且沮丧”。投资者需关注：AI在关键基础设施的仓促落地正引发监管与安全争议，提示企业级AI部署的合规与声誉风险。",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "date": "2026-12-22",
+      "title": "微软CEO批评AI实验室制造并变现网络安全危机",
+      "summary": "微软CEO Satya Nadella在个人博客撰文，批评AI实验室不仅制造了网络安全危机，还从中获利。投资者需关注：这反映大型科技公司与前沿AI实验室在安全责任与商业利益上的分歧，可能影响监管走向与行业合作，并加大AI安全合规成本的不确定性。",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "source": "TechCrunch"
     }
   ]

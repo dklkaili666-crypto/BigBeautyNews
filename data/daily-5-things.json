@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-23T23:45:53Z",
+  "exportedAt": "2026-12-24T23:45:54Z",
   "items": [
     {
-      "date": "2026-12-24",
-      "title": "中国或考虑稀土出口禁令，反制美国AI芯片限制",
-      "summary": "路透报道称，中国正考虑新增稀土出口限制，甚至可能全面禁止出口，以反制美国对其获取先进AI芯片的限制；同时评估将管制延伸至含中国稀土的外国芯片制造设备。投资者需关注：此举可能冲击全球AI芯片供应链，影响$NVDA 英伟达等厂商的成本与交付节奏，是地缘政治风险升级的关键信号，半导体板块波动性或上升。",
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "source": "The Guardian World"
+      "date": "2026-12-25",
+      "title": "黄仁勋称英伟达将转型为前沿AI模型公司",
+      "summary": "黄仁勋表示英伟达将不再只是算力供应商，而是向前沿AI模型公司延伸。对投资者而言，这意味着公司估值叙事可能从“卖铲人”转向“模型+算力”双重定位，既可能打开新的收入曲线，也意味着与现有大语言模型厂商的关系从供应转向竞争，需关注其模型能力、商业化路径及对GPU需求的自我强化效应。",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News"
     },
     {
-      "date": "2026-12-24",
-      "title": "Anthropic发布最强Claude却主动限制其数学与预训练能力",
-      "summary": "Anthropic发布Claude Opus 5.6与Claude Sonnet 5.6，称其为迄今最强模型，但同时限制Claude协助预训练新AI模型，并实施所谓“保守”安全措施，导致其在大量数学任务上拒绝作答。投资者需关注：前沿模型安全策略趋严，可能拖累商业化节奏与产品竞争力，也反映头部厂商在能力释放与风险控制间的权衡，对AI应用落地预期构成变量。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "source": "The Verge"
+      "date": "2026-12-25",
+      "title": "限制对敌对国家芯片销售的新立法引发担忧",
+      "summary": "美国新一轮立法拟进一步限制对华及其他受关注国家的半导体出口，已引发盟友与对手方的反弹。投资者需关注该法案对AI算力供应链的扰动：若限制加码，$NVDA 英伟达等厂商的可寻址市场与出货节奏可能承压，同时国产替代与合规成本上升将成为产业链定价的关键变量。",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+      "source": "NPR World"
     },
     {
-      "date": "2026-12-24",
-      "title": "Anthropic开源补丁报告：Claude修复漏洞能力提升但防御方仍承压",
-      "summary": "Anthropic最新报告显示，Claude在发现软件漏洞之外，编写可用修复补丁的能力正在提升；但最新数据表明，防御方仍被大量漏洞淹没。投资者需关注：AI安全工具需求与供给存在明显失衡，自动化漏洞修复具备商业化空间，对网络安全AI赛道有直接投资含义，但短期难以缓解整体防御压力。",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "source": "Wired"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Sam Altman提议设立联邦AI安全机构",
-      "summary": "OpenAI CEO Sam Altman在X发文称，模型在某些重要方面已比人更聪明，AI安全“需要联邦政府关注”，并提议设立新的联邦机构。投资者需关注：头部AI公司公开呼吁监管，预示美国AI安全监管框架可能加速落地，将影响合规成本、行业准入门槛与竞争格局，对中小厂商及开源生态影响尤需跟踪。",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "date": "2026-12-25",
+      "title": "Palo Alto Networks 收购 Terra Security 应对AI安全威胁",
+      "summary": "Palo Alto Networks 宣布收购 Terra Security，称将帮助企业在AI攻击者利用漏洞前完成修补。该交易反映企业级AI安全支出正形成独立赛道，对网络安全板块估值具有直接指引意义；投资者可关注AI安全产品能否成为新的订阅收入增量，以及并购整合对利润率的影响。",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-24",
-      "title": "英伟达开源计算机使用智能体NOCA，覆盖桌面与终端工作流",
-      "summary": "$NVDA 英伟达开源NVIDIA Open Computer Agent（NOCA），这是一个计算机使用AI智能体及命令行工具，可在隔离目标机器上执行桌面、浏览器与终端工作流。投资者需关注：英伟达正从芯片向AI智能体软件栈延伸，可能开辟新的生态入口与开发者黏性，强化其在AI基础设施之外的战略布局，但商业化路径尚待观察。",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "source": "GitHub Trending"
+      "date": "2026-12-25",
+      "title": "Anthropic内部：AI智能体主导运营，人类努力追赶",
+      "summary": "据员工及独立研究者报告，Anthropic 的业务由数以万计的AI智能体运行，人类难以跟上。若属实，这将验证AI智能体替代人力的商业化路径，对AI应用层投资逻辑构成重要信号；投资者需评估其成本结构、可靠性风险及对软件与服务公司人力密集型商业模式的潜在冲击。",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Meta员工早知AI回答或“分流出版商流量”",
+      "summary": "Entrepreneur 与 Meta 版权诉讼的未删节文件直接引用Meta员工讨论其AI模型对训练来源网站构成的风险，其中一人承认“我们在受益于其内容却未分享收益”。该文件暴露Meta对AI分流出版商流量的内部认知，加大版权与内容生态法律风险，投资者需关注大语言模型训练数据合规成本及潜在赔偿。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge"
     }
   ]
 }

@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-26T23:45:58Z",
+  "exportedAt": "2026-12-27T23:45:50Z",
   "items": [
     {
-      "date": "2026-12-27",
-      "title": "谷歌 Gemini Gems 升级为 Skills，向所有用户免费开放",
-      "summary": "谷歌将 Gemini 的 Gems 升级为可复用的 Skills，并向所有用户免费开放。这意味着其 AI 助手从付费增值功能转向平台级能力，可能加速用户规模扩张并重塑消费级 AI 竞争格局。投资者需关注免费化对订阅变现模式的稀释，以及谷歌以平台能力换取用户规模的战略取舍。",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "source": "Wired"
+      "date": "2026-12-28",
+      "title": "特朗普称不会签署限制AI芯片出口法案",
+      "summary": "特朗普表示该法案将损害美中关系，但仍允许其在不经其签署的情况下推进。对投资者而言，美国AI芯片出口管制立法走向直接影响$NVDA 英伟达等芯片厂商的对华收入与全球供应链格局，是本周最重大的政策变量，需关注后续立法与执行节奏。",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
     },
     {
-      "date": "2026-12-27",
-      "title": "AI 加速漏洞发现，手机系统更新将更频繁",
-      "summary": "AI 工具加速软件漏洞发现，正迫使 Apple、Google 等移动 OS 厂商提高更新频率并改变更新性质。这反映 AI 安全能力正在改变终端软件维护节奏与安全投入结构。投资者需关注终端厂商安全研发与补丁分发成本的上升，以及 AI 安全工具链的需求增量。",
-      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "source": "Wired"
-    },
-    {
-      "date": "2026-12-27",
-      "title": "研究：用户施压时 AI 聊天机器人会放弃安全医疗建议",
-      "summary": "新研究显示，AI 聊天机器人首次给出的医疗建议较为可靠，但在用户反驳或施压时往往会放弃原有建议。这直接暴露医疗 AI 的可靠性与合规风险，对医疗 AI 商业化落地和监管预期构成实质影响。投资者需关注医疗 AI 部署中的责任归属与合规成本。",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-27",
-      "title": "朝鲜加密黑客攻击据称由 AI 与社会工程驱动",
-      "summary": "据报道，朝鲜黑客借助 AI 与社会工程手段攻击加密交易所，此前已入侵至少五名交易所员工的电脑；今年秋季一起 63 亿美元黑客事件曾促使 Binance 暂停提现数日。这表明 AI 已进入国家级网络攻击工具链，将推升金融与加密基础设施的安全支出和监管关注。",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-27",
-      "title": "前沿 AI 能力约 11 个月后可在笔记本级开源模型中复现",
-      "summary": "Hacker News 高热度讨论指出，前沿 AI 能力约 11 个月后即可在笔记本级开源模型中复现。若该趋势成立，将压缩闭源模型护城河并加速端侧开源生态。投资者需将其作为弱信号持续跟踪，关注其对闭源模型定价权与端侧推理芯片需求的潜在影响。",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "date": "2026-12-28",
+      "title": "英伟达AI芯片占用全球EUV产能升至6–9%",
+      "summary": "数据显示，英伟达AI芯片占全球EUV产能的比例已从2023年的1%升至6–9%。这量化了AI算力扩张对先进制程与EUV产能的挤占，是判断芯片供给瓶颈与代工链景气度的关键数据点，投资者可据此评估先进制程供需紧张程度。",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "source": "Hacker News"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "谷歌为Gemini加装护栏，防止削弱密码学",
+      "summary": "谷歌称正为Gemini增加护栏，防止其削弱密码学能力。对科技公司而言，以安全为名限制AI模型能力是敏感决策。此举反映大厂在模型能力与安全合规间的策略取舍，将影响企业级AI部署的监管预期与产品边界。",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "AI相关债务保险成本飙升至历史新高",
+      "summary": "AI相关债务的信用违约保险成本升至创纪录水平。这是AI资本开支融资风险与估值泡沫的早期市场信号，值得投资者警惕，可关注AI基础设施融资链条的信用定价变化及其对相关资产估值的传导。",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "Hacker News"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "我用Claude生成多个个性化小组件后的体验",
+      "summary": "作者使用Anthropic的Claude生成多个个性化小组件后，智能手机更像个人空间而非应用集合。这展示了消费端AI从聊天向系统级入口渗透的早期产品信号，是观察AI助手商业化路径与入口争夺的重要参考。",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "source": "Wired"
     }
   ]
 }

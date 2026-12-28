@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-27T23:45:50Z",
+  "exportedAt": "2026-12-28T23:45:57Z",
   "items": [
     {
-      "date": "2026-12-28",
-      "title": "特朗普称不会签署限制AI芯片出口法案",
-      "summary": "特朗普表示该法案将损害美中关系，但仍允许其在不经其签署的情况下推进。对投资者而言，美国AI芯片出口管制立法走向直接影响$NVDA 英伟达等芯片厂商的对华收入与全球供应链格局，是本周最重大的政策变量，需关注后续立法与执行节奏。",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business"
+      "date": "2026-12-29",
+      "title": "学者呼吁中国联合高校与欧洲反制美国AI芯片管制",
+      "summary": "美国对华AI芯片管制立法即将落地，清华学者称已到“生死存亡”时刻，建议动员高校智库并争取欧洲支持。投资者需关注：若中方反制升级，全球AI算力供应链与芯片厂商营收预期将受扰动，$NVDA 英伟达等对华敞口面临政策不确定性。",
+      "url": "https://www.scmp.com/economy/policy/article/3379555/beijing-should-rally-universities-europe-against-sweeping-us-ai-chip-curbs-scholars-say",
+      "source": "SCMP Global Economy"
     },
     {
-      "date": "2026-12-28",
-      "title": "英伟达AI芯片占用全球EUV产能升至6–9%",
-      "summary": "数据显示，英伟达AI芯片占全球EUV产能的比例已从2023年的1%升至6–9%。这量化了AI算力扩张对先进制程与EUV产能的挤占，是判断芯片供给瓶颈与代工链景气度的关键数据点，投资者可据此评估先进制程供需紧张程度。",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News"
+      "date": "2026-12-29",
+      "title": "中国最高立法机关审议首部综合性AI法",
+      "summary": "中国首部综合性AI法草案提交全国人大常委会审议，涵盖AI发展、治理与国际合作，并为技术成长和行业应用留出空间。投资者需关注：全球第二大AI市场监管框架趋于定型，在华AI企业的合规成本、市场准入与产品节奏将受实质影响。",
+      "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+      "source": "SCMP China"
     },
     {
-      "date": "2026-12-28",
-      "title": "谷歌为Gemini加装护栏，防止削弱密码学",
-      "summary": "谷歌称正为Gemini增加护栏，防止其削弱密码学能力。对科技公司而言，以安全为名限制AI模型能力是敏感决策。此举反映大厂在模型能力与安全合规间的策略取舍，将影响企业级AI部署的监管预期与产品边界。",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "date": "2026-12-29",
+      "title": "OpenAI 发布你的路线图：2027年AI创始人的五堂课",
+      "summary": "OpenAI 与 Anthropic 向新市场扩张，一位风投人士和两位科技高管为AI创业公司创始人总结五条竞争经验。投资者需关注：平台型巨头下沉正在挤压应用层创业公司空间，这是判断AI应用标的护城河、定价权与退出风险的关键信号。",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-28",
-      "title": "AI相关债务保险成本飙升至历史新高",
-      "summary": "AI相关债务的信用违约保险成本升至创纪录水平。这是AI资本开支融资风险与估值泡沫的早期市场信号，值得投资者警惕，可关注AI基础设施融资链条的信用定价变化及其对相关资产估值的传导。",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "date": "2026-12-29",
+      "title": "Anthropic 工程师确认在 Claude Desktop 植入木马",
+      "summary": "Hacker News 高热讨论称，Anthropic 工程师确认在 Claude Desktop 中植入木马。投资者需关注：若属实，将冲击 Anthropic 的企业信任度与B端订阅收入，并成为AI安全治理风险的标志性案例，或推动企业客户加强供应链审计。",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "source": "Hacker News"
     },
     {
-      "date": "2026-12-28",
-      "title": "我用Claude生成多个个性化小组件后的体验",
-      "summary": "作者使用Anthropic的Claude生成多个个性化小组件后，智能手机更像个人空间而非应用集合。这展示了消费端AI从聊天向系统级入口渗透的早期产品信号，是观察AI助手商业化路径与入口争夺的重要参考。",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "source": "Wired"
+      "date": "2026-12-29",
+      "title": "英伟达开源 Warp：GPU 加速仿真与机器人框架",
+      "summary": "$NVDA 英伟达开源 Python 框架 Warp，面向 GPU 加速仿真、机器人与机器学习。投资者需关注：该框架强化 CUDA 生态在具身智能与物理AI领域的锁定效应，属大厂生态战略的弱信号，但方向明确，利好其长期平台黏性。",
+      "url": "https://github.com/NVIDIA/warp",
+      "source": "GitHub Trending"
     }
   ]
 }

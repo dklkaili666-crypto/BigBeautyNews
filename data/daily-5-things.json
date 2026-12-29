@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-28T23:45:57Z",
+  "exportedAt": "2026-12-29T23:45:55Z",
   "items": [
     {
-      "date": "2026-12-29",
-      "title": "学者呼吁中国联合高校与欧洲反制美国AI芯片管制",
-      "summary": "美国对华AI芯片管制立法即将落地，清华学者称已到“生死存亡”时刻，建议动员高校智库并争取欧洲支持。投资者需关注：若中方反制升级，全球AI算力供应链与芯片厂商营收预期将受扰动，$NVDA 英伟达等对华敞口面临政策不确定性。",
-      "url": "https://www.scmp.com/economy/policy/article/3379555/beijing-should-rally-universities-europe-against-sweeping-us-ai-chip-curbs-scholars-say",
-      "source": "SCMP Global Economy"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "中国最高立法机关审议首部综合性AI法",
-      "summary": "中国首部综合性AI法草案提交全国人大常委会审议，涵盖AI发展、治理与国际合作，并为技术成长和行业应用留出空间。投资者需关注：全球第二大AI市场监管框架趋于定型，在华AI企业的合规成本、市场准入与产品节奏将受实质影响。",
-      "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
-      "source": "SCMP China"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "OpenAI 发布你的路线图：2027年AI创始人的五堂课",
-      "summary": "OpenAI 与 Anthropic 向新市场扩张，一位风投人士和两位科技高管为AI创业公司创始人总结五条竞争经验。投资者需关注：平台型巨头下沉正在挤压应用层创业公司空间，这是判断AI应用标的护城河、定价权与退出风险的关键信号。",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "date": "2026-12-30",
+      "title": "2027年AI使用更便宜、建设更昂贵",
+      "summary": "AI投资者与创始人预计，2027年智能成本下降、基础设施整合加速，前沿实验室定价权承压。对投资者而言，关键变量是推理成本下行与算力集中度上升如何重塑AI公司竞争格局及回报分布。",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-29",
-      "title": "Anthropic 工程师确认在 Claude Desktop 植入木马",
-      "summary": "Hacker News 高热讨论称，Anthropic 工程师确认在 Claude Desktop 中植入木马。投资者需关注：若属实，将冲击 Anthropic 的企业信任度与B端订阅收入，并成为AI安全治理风险的标志性案例，或推动企业客户加强供应链审计。",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "source": "Hacker News"
+      "date": "2026-12-30",
+      "title": "英伟达2023年以来最大初创投资版图",
+      "summary": "英伟达利用丰厚资金投资100多家AI初创公司，覆盖AI实验室与机器人等方向。投资者需关注其通过资本布局巩固算力生态、拓展新增长曲线的战略意图，以及这些投资对生态锁定和长期回报的影响。",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch"
     },
     {
-      "date": "2026-12-29",
-      "title": "英伟达开源 Warp：GPU 加速仿真与机器人框架",
-      "summary": "$NVDA 英伟达开源 Python 框架 Warp，面向 GPU 加速仿真、机器人与机器学习。投资者需关注：该框架强化 CUDA 生态在具身智能与物理AI领域的锁定效应，属大厂生态战略的弱信号，但方向明确，利好其长期平台黏性。",
-      "url": "https://github.com/NVIDIA/warp",
-      "source": "GitHub Trending"
+      "date": "2026-12-30",
+      "title": "2027年网络安全四大预测",
+      "summary": "2026年末，软件更新相关故障频发，部分为修复AI发现的漏洞，微软、AWS、苹果等大厂均受影响。投资者需关注网络安全支出上升与AI安全治理需求增强，这将直接影响相关基础设施投资逻辑。",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Claude办公套件迈向工作流平台",
+      "summary": "Anthropic将Claude延伸至办公套件，意味着AI助手从对话工具向工作流平台演进。投资者需评估其对企业软件竞争格局的潜在重塑，以及AI助手嵌入文档协作后对现有办公软件厂商的替代与互补关系。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Anthropic移除Claude静默扫描设备功能",
+      "summary": "Claude Desktop被曝含未披露的“Umber Finch”模块，静默收集部分用户设备信息，遭批为“间谍软件”后被移除。投资者需关注AI产品隐私合规风险，及其对企业客户信任与Anthropic采用节奏的影响。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge"
     }
   ]
 }

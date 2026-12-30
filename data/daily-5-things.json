@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-29T23:45:55Z",
+  "exportedAt": "2026-12-30T23:46:05Z",
   "items": [
     {
-      "date": "2026-12-30",
-      "title": "2027年AI使用更便宜、建设更昂贵",
-      "summary": "AI投资者与创始人预计，2027年智能成本下降、基础设施整合加速，前沿实验室定价权承压。对投资者而言，关键变量是推理成本下行与算力集中度上升如何重塑AI公司竞争格局及回报分布。",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "英伟达2023年以来最大初创投资版图",
-      "summary": "英伟达利用丰厚资金投资100多家AI初创公司，覆盖AI实验室与机器人等方向。投资者需关注其通过资本布局巩固算力生态、拓展新增长曲线的战略意图，以及这些投资对生态锁定和长期回报的影响。",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "2027年网络安全四大预测",
-      "summary": "2026年末，软件更新相关故障频发，部分为修复AI发现的漏洞，微软、AWS、苹果等大厂均受影响。投资者需关注网络安全支出上升与AI安全治理需求增强，这将直接影响相关基础设施投资逻辑。",
-      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "source": "MIT Technology Review"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Claude办公套件迈向工作流平台",
-      "summary": "Anthropic将Claude延伸至办公套件，意味着AI助手从对话工具向工作流平台演进。投资者需评估其对企业软件竞争格局的潜在重塑，以及AI助手嵌入文档协作后对现有办公软件厂商的替代与互补关系。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "date": "2026-12-31",
+      "title": "英伟达扶持的AI算力租赁商或面临2027年动荡",
+      "summary": "英伟达曾向CoreWeave、Crusoe、Lambda、Nebius等Neocloud算力租赁商提供资本支持，这些公司购买英伟达芯片并向AI模型开发与运行企业出租算力。报道称该行业2027年可能面临动荡，英伟达的支持或退潮。投资者需关注AI算力供应链的融资依赖度及相关公司估值风险。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-30",
-      "title": "Anthropic移除Claude静默扫描设备功能",
-      "summary": "Claude Desktop被曝含未披露的“Umber Finch”模块，静默收集部分用户设备信息，遭批为“间谍软件”后被移除。投资者需关注AI产品隐私合规风险，及其对企业客户信任与Anthropic采用节奏的影响。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "date": "2026-12-31",
+      "title": "谷歌Gemini AI代码遭窃，FBI介入调查",
+      "summary": "据报道，FBI正调查针对谷歌的网络攻击，黑客窃取了两款近期发布的Gemini AI模型代码。谷歌正与FBI合作处理该事件，但Gemini 4等模型被窃取的具体范围尚不明确。此事涉及谷歌核心AI资产安全与监管风险，可能影响市场对大型科技公司AI信任度的评估。",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "source": "The Verge"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Meta首席AI官私下对AI社会影响的表态与公开叙事背离",
+      "summary": "Meta首席AI官Alexandr Wang私下对AI社会影响的表态，与公司公开描绘的乐观叙事存在差异。报道反映大型科技公司在AI战略沟通上的张力，并提示人才与治理层面的潜在风险。投资者可关注此类内部表态对AI监管预期及公司声誉的影响。",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "索尼被曝长期用PlayStation用户数据训练AI",
+      "summary": "报道称，索尼可能已连续数月使用从PlayStation账户自动收集的个人数据训练AI系统，而直到上周才通知用户隐私政策变更。该事件凸显消费级AI的数据合规风险与监管压力，投资者需关注用户数据使用授权、隐私诉讼及品牌信任度对索尼的影响。",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "红队自主黑客AI智能体Decepticon登上GitHub趋势榜",
+      "summary": "BitterSecurity/Decepticon是一个面向红队的自主黑客AI智能体，登上GitHub Trending且日增星超2000。该信号显示AI安全智能体在社区层面的落地热度上升，投资者可关注AI安全工具链、红队自动化及企业安全支出相关机会与风险。",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending"
     }
   ]
 }

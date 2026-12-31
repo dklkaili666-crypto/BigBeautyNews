@@ -1,41 +1,41 @@
 {
   "project": "daily-ai-5",
-  "exportedAt": "2026-12-30T23:46:05Z",
+  "exportedAt": "2026-12-31T23:45:50Z",
   "items": [
     {
-      "date": "2026-12-31",
-      "title": "英伟达扶持的AI算力租赁商或面临2027年动荡",
-      "summary": "英伟达曾向CoreWeave、Crusoe、Lambda、Nebius等Neocloud算力租赁商提供资本支持，这些公司购买英伟达芯片并向AI模型开发与运行企业出租算力。报道称该行业2027年可能面临动荡，英伟达的支持或退潮。投资者需关注AI算力供应链的融资依赖度及相关公司估值风险。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "date": "2027-01-01",
+      "title": "Meta 27亿美元AI数据中心凸显电力瓶颈",
+      "summary": "Meta在路易斯安那州农村的新AI数据中心预计年耗电量达新奥尔良市的三倍，当地公用事业公司Entergy拟新建三座燃气电厂以满足这一27亿美元项目的能源需求。投资者需关注：算力扩张正遭遇电力供给约束，数据中心配套能源投资将直接影响AI基础设施成本与能源供应链定价，电力可得性或成为AI产能扩张的关键变量。",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
       "source": "The Verge"
     },
     {
-      "date": "2026-12-31",
-      "title": "谷歌Gemini AI代码遭窃，FBI介入调查",
-      "summary": "据报道，FBI正调查针对谷歌的网络攻击，黑客窃取了两款近期发布的Gemini AI模型代码。谷歌正与FBI合作处理该事件，但Gemini 4等模型被窃取的具体范围尚不明确。此事涉及谷歌核心AI资产安全与监管风险，可能影响市场对大型科技公司AI信任度的评估。",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "source": "The Verge"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Meta首席AI官私下对AI社会影响的表态与公开叙事背离",
-      "summary": "Meta首席AI官Alexandr Wang私下对AI社会影响的表态，与公司公开描绘的乐观叙事存在差异。报道反映大型科技公司在AI战略沟通上的张力，并提示人才与治理层面的潜在风险。投资者可关注此类内部表态对AI监管预期及公司声誉的影响。",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "date": "2027-01-01",
+      "title": "AI坟场：失败与延期项目持续清单",
+      "summary": "该清单系统梳理了苹果多次延期的Siri AI、OpenAI混乱的“超级应用”发布等未能达预期或已关停的AI项目。对投资者而言，这是对AI产品落地风险与估值泡沫的反向校验：高调宣传与商业兑现之间存在显著落差，需警惕AI叙事驱动估值与实际交付能力脱节的风险。",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-31",
-      "title": "索尼被曝长期用PlayStation用户数据训练AI",
-      "summary": "报道称，索尼可能已连续数月使用从PlayStation账户自动收集的个人数据训练AI系统，而直到上周才通知用户隐私政策变更。该事件凸显消费级AI的数据合规风险与监管压力，投资者需关注用户数据使用授权、隐私诉讼及品牌信任度对索尼的影响。",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source": "The Verge"
+      "date": "2027-01-01",
+      "title": "中国反间谍新规覆盖AI与无人机并扩权查金融资产",
+      "summary": "中国发布反间谍法实施细则，明确执法程序并扩大情报机构法定权限，新规覆盖AI与无人机领域，并赋予检查金融资产的权力，将于2月1日生效。投资者需关注：跨境AI投资、数据合规与技术合作面临更高的监管不确定性，涉及AI与无人机的在华业务需重新评估合规成本与政策风险。",
+      "url": "https://www.scmp.com/news/china/politics/article/3379931/chinas-new-anti-spy-rules-target-ai-and-drones-codify-powers-inspect-financial-assets",
+      "source": "SCMP China"
     },
     {
-      "date": "2026-12-31",
-      "title": "红队自主黑客AI智能体Decepticon登上GitHub趋势榜",
-      "summary": "BitterSecurity/Decepticon是一个面向红队的自主黑客AI智能体，登上GitHub Trending且日增星超2000。该信号显示AI安全智能体在社区层面的落地热度上升，投资者可关注AI安全工具链、红队自动化及企业安全支出相关机会与风险。",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "source": "GitHub Trending"
+      "date": "2027-01-01",
+      "title": "AI自主提出连专家都感到陌生的数学概念",
+      "summary": "报道称AI或已能自主产生新想法，包括一种令专家感到陌生的新型数学。投资者需关注：若此类AI自主发现可被复现，将影响AI研发范式与长期技术护城河的判断，可能改变对基础模型能力边界及研发投入回报的评估逻辑。",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "谷歌再下架一款高调宣传的Pixel AI功能",
+      "summary": "谷歌宣布将于1月31日从Pixel 10与Pixel 11的相机应用中自动移除此前高调宣传的Camera Coach拍照辅助功能。投资者需关注：消费级AI功能的留存与商业化兑现承压，此类反复下架对谷歌AI产品叙事构成负面信号，或影响市场对其AI功能变现节奏的预期。",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge"
     }
   ]
 }
